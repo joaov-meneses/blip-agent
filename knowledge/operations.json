@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-08",
+  "purpose": "Localizador de operações; não concede acesso nem executa chamadas. Domínios sem receita usam descoberta documentada.",
+  "operations": [
+    {
+      "id": "builder.inspect",
+      "title": "Inspecionar ou comparar fluxo",
+      "skill": "blip-builder",
+      "keywords": {
+        "fluxo": 3,
+        "builder": 3,
+        "inspecionar": 6,
+        "comparar": 5,
+        "analisar": 2,
+        "json": 2
+      },
+      "references": [
+        "knowledge/guides/builder-json.md"
+      ],
+      "tools": [
+        "python scripts/flow_tools.py inspect <export.json>",
+        "python scripts/flow_tools.py diff <antes.json> <depois.json>"
+      ],
+      "effect": "local",
+      "readiness": "local-tool",
+      "coverage": "Ferramentas locais; obtenção remota usa o principal disponível.",
+      "verify": "Comparar estados/documentos sem alterar o arquivo."
+    },
+    {
+      "id": "builder.edit",
+      "title": "Criar ou alterar fluxo",
+      "skill": "blip-builder",
+      "keywords": {
+        "fluxo": 3,
+        "builder": 3,
+        "criar": 5,
+        "alterar": 5,
+        "desenvolver": 6,
+        "construir": 5,
+        "bloco": 5
+      },
+      "references": [
+        "knowledge/guides/builder-json.md",
+        "knowledge/guides/builder-actions.md"
+      ],
+      "tools": [
+        "python scripts/check_flow.py <export.json>"
+      ],
+      "effect": "mutation-or-local",
+      "readiness": "procedure",
+      "coverage": "Geração e rascunho de laboratório ensaiados; não é compilador universal.",
+      "verify": "Validar grafo, três documentos, readback se gravado e jornada."
+    },
+    {
+      "id": "builder.import",
+      "title": "Verificar export completo, importar ou restaurar subfluxos",
+      "skill": "blip-builder",
+      "keywords": {
+        "importar": 8,
+        "importacao": 8,
+        "subfluxo": 6,
+        "subflow": 6,
+        "export completo": 9,
+        "restaurar": 5,
+        "pacote": 3,
+        "integridade": 4
+      },
+      "references": [
+        "knowledge/guides/builder-subflow-integrity.md",
+        "knowledge/guides/publication.md"
+      ],
+      "tools": [
+        "python scripts/check_flow.py <pacote.json> --for-import"
+      ],
+      "effect": "mutation-or-local",
+      "readiness": "procedure",
+      "coverage": "Consulte a skill e as referências para os limites de evidência e execução.",
+      "verify": "Pacote completo, dependências remotas e novo histórico; distinguir snapshot, rascunho e runtime."
+    },
+    {
+      "id": "builder.publish",
+      "title": "Publicar, versionar ou reverter Builder",
+      "skill": "blip-publish",
+      "keywords": {
+        "publicar": 8,
+        "fluxo": 3,
+        "builder": 3,
+        "versao": 4,
+        "reverter": 6,
+        "rollback": 8
+      },
+      "references": [
+        "knowledge/guides/publication.md"
+      ],
+      "tools": [],
+      "effect": "mutation",
+      "readiness": "procedure",
+      "coverage": "Consulte a skill e as referências para os limites de evidência e execução.",
+      "verify": "Confirmar runtime, buckets, histórico e comportamento; timeout pede reconciliação."
+    },
+    {
+      "id": "builder.scripts",
+      "title": "Script 2.0 e integrações no bloco",
+      "skill": "blip-scripts",
+      "keywords": {
+        "script": 9,
+        "javascript": 8,
+        "async": 5,
+        "executar": 1,
+        "contexto": 2
+      },
+      "references": [
+        "knowledge/guides/scripts-2.md"
+      ],
+      "tools": [],
+      "effect": "mutation-or-local",
+      "readiness": "procedure",
+      "coverage": "Script 2.0 e exemplos de contexto ensaiados no laboratório.",
+      "verify": "Testar entradas ausentes/erro e saída no runtime."
+    },
+    {
+      "id": "figma.journey",
+      "title": "Figma para router e sub-bots",
+      "skill": "blip-figma",
+      "keywords": {
+        "figma": 12,
+        "quadrante": 8,
+        "desenho": 4
+      },
+      "references": [
+        "knowledge/guides/figma-to-blip.md"
+      ],
+      "tools": [],
+      "effect": "read-or-local",
+      "readiness": "procedure",
+      "coverage": "Consulta visual e geração local mapeadas; implantação é etapa distinta.",
+      "verify": "Mapear textos/setas e um sub-bot por quadrante funcional."
+    },
+    {
+      "id": "router.services",
+      "title": "Router, serviços, vínculos e clone",
+      "skill": "blip-router",
+      "keywords": {
+        "roteador": 5,
+        "router": 5,
+        "servico": 7,
+        "subbot": 5,
+        "redirecionar": 7,
+        "clone": 4,
+        "clonar": 4
+      },
+      "references": [
+        "knowledge/guides/portal.md",
+        "knowledge/guides/sdk.md"
+      ],
+      "tools": [],
+      "effect": "read-or-mutation",
+      "readiness": "procedure",
+      "coverage": "Consulte a skill e as referências para os limites de evidência e execução.",
+      "verify": "Validar Application, identidade, vínculos e conteúdo dos filhos separadamente."
+    },
+    {
+      "id": "portal.accounts",
+      "title": "Bots, contrato e permissões",
+      "skill": "blip-portal",
+      "keywords": {
+        "contrato": 2,
+        "bot": 1,
+        "listar": 4,
+        "admin": 6,
+        "permissao": 8,
+        "acesso": 6,
+        "conta": 4
+      },
+      "references": [
+        "knowledge/guides/portal-permissions.md"
+      ],
+      "tools": [],
+      "effect": "read-or-mutation",
+      "readiness": "procedure",
+      "coverage": "Consulte a skill e as referências para os limites de evidência e execução.",
+      "verify": "Confirmar contrato, perfil e acesso à operação; lista não concede acesso."
+    },
+    {
+      "id": "analytics.custom",
+      "title": "Analisar relatórios personalizados",
+      "skill": "blip-analytics",
+      "keywords": {
+        "relatorio": 3,
+        "personalizado": 10,
+        "grafico": 5,
+        "curadoria": 4
+      },
+      "references": [
+        "knowledge/guides/analytics.md"
+      ],
+      "tools": [
+        "python scripts/analytics_catalog.py --tab reports"
+      ],
+      "effect": "read",
+      "readiness": "procedure",
+      "coverage": "Metadados, gráficos e fontes observados; replay por principal a validar.",
+      "verify": "Obter dados de cada gráfico com período, fonte e paginação."
+    },
+    {
+      "id": "analytics.active",
+      "title": "Relatório de mensagens ativas",
+      "skill": "blip-analytics",
+      "keywords": {
+        "relatorio": 3,
+        "mensagem": 2,
+        "ativa": 10,
+        "campanha": 2,
+        "disparo": 2
+      },
+      "references": [
+        "knowledge/guides/analytics.md"
+      ],
+      "tools": [
+        "python scripts/analytics_catalog.py --tab overview --contains active-messages"
+      ],
+      "effect": "read",
+      "readiness": "procedure-with-gap",
+      "coverage": "Métricas da Visão Geral observadas; nova UI de Mensagens ativas pendente.",
+      "verify": "Distinguir métrica agregada, campanha e recibos; registrar cobertura."
+    },
+    {
+      "id": "analytics.overview",
+      "title": "Dashboard e métricas gerais",
+      "skill": "blip-analytics",
+      "keywords": {
+        "dashboard": 10,
+        "metrica": 5,
+        "volume": 5,
+        "recorrencia": 7,
+        "engajamento": 6,
+        "visao geral": 10
+      },
+      "references": [
+        "knowledge/guides/analytics.md"
+      ],
+      "tools": [
+        "python scripts/analytics_catalog.py --tab dashboard"
+      ],
+      "effect": "read",
+      "readiness": "procedure",
+      "coverage": "Queries/schemas observados em Portal; filtros não exaustivos.",
+      "verify": "Manter denominadores, unidade, período, fuso e granularidade."
+    },
+    {
+      "id": "analytics.journey",
+      "title": "Jornada de contatos e funil",
+      "skill": "blip-analytics",
+      "keywords": {
+        "jornada": 6,
+        "contato": 2,
+        "funil": 7,
+        "abandono": 5,
+        "conversao": 5
+      },
+      "references": [
+        "knowledge/guides/analytics.md"
+      ],
+      "tools": [
+        "python scripts/analytics_catalog.py --tab contactsJourney"
+      ],
+      "effect": "read",
+      "readiness": "procedure",
+      "coverage": "Grafo observado; filtros e listar contatos não exaustivos.",
+      "verify": "Relatar limites de passos/nós e fonte; não inferir causalidade."
+    },
+    {
+      "id": "analytics.exports",
+      "title": "Gerenciador, jobs e exportação de relatórios",
+      "skill": "blip-analytics",
+      "keywords": {
+        "gerenciador": 10,
+        "extracao": 7,
+        "extrair": 6,
+        "exportar": 4,
+        "relatorio": 4,
+        "job": 8,
+        "download": 3
+      },
+      "references": [
+        "knowledge/guides/analytics.md"
+      ],
+      "tools": [
+        "python scripts/analytics_catalog.py --tab dataExtractor"
+      ],
+      "effect": "read-or-mutation",
+      "readiness": "investigation",
+      "coverage": "Leitura inicial observada; gerar job/download não ensaiados; tela grava bucket.",
+      "verify": "Classificar efeito, acompanhar job autorizado e conferir arquivo entregue."
+    },
+    {
+      "id": "desk.reports",
+      "title": "Relatórios de atendimento e produtividade",
+      "skill": "blip-analytics",
+      "keywords": {
+        "relatorio": 3,
+        "atendimento": 4,
+        "produtividade": 10,
+        "tma": 10,
+        "tme": 10,
+        "atendente": 5,
+        "sla": 7
+      },
+      "references": [
+        "knowledge/guides/analytics.md"
+      ],
+      "tools": [],
+      "effect": "read",
+      "readiness": "investigation",
+      "coverage": "Documentação indexada; execução completa de relatórios Desk pendente.",
+      "verify": "Usar blip-desk para dono/túnel/tickets e validar unidades e paginação."
+    },
+    {
+      "id": "desk.manage",
+      "title": "Filas, atendentes, regras, tickets e transbordo",
+      "skill": "blip-desk",
+      "keywords": {
+        "fila": 8,
+        "atendente": 8,
+        "regra de atendimento": 10,
+        "renomear": 6,
+        "ticket": 8,
+        "transbordo": 9,
+        "desk": 6,
+        "transferir": 5,
+        "humano": 4
+      },
+      "references": [
+        "knowledge/guides/desk-queues-agents-rules.md",
+        "knowledge/guides/builder-actions.md"
+      ],
+      "tools": [],
+      "effect": "read-or-mutation",
+      "readiness": "procedure",
+      "coverage": "Filas, cadastro e associações Desk, regras de atendimento/priorização inativas, tags, duplicação e renomeação validadas em 2026-10-30. UI preserva IDs da fila; a extensão recria regras na sequência manual. Sem ensaio de roteamento com conversa real; configuração de encerramento não vazia somente simulada.",
+      "verify": "Comparar filas, regras e atendentes antes/depois. Renomear exige atualizar referências por nome; Gestão de atendentes não é Equipe do bot. Não fechar ticket ao apenas consultar."
+    },
+    {
+      "id": "whatsapp.messages",
+      "title": "WhatsApp, templates, campanhas e número",
+      "skill": "blip-whatsapp",
+      "keywords": {
+        "whatsapp": 5,
+        "template": 10,
+        "campanha": 5,
+        "enviar": 7,
+        "numero": 6,
+        "telefone": 6,
+        "waba": 8
+      },
+      "references": [
+        "knowledge/guides/portal-permissions.md"
+      ],
+      "tools": [],
+      "effect": "read-or-mutation",
+      "readiness": "procedure",
+      "coverage": "Número e operações selecionadas observados; regras do canal exigem consulta atual.",
+      "verify": "Conferir canal, parâmetros, destinatários e status efetivo."
+    },
+    {
+      "id": "whatsapp.flows",
+      "title": "Formulários WhatsApp Flows",
+      "skill": "blip-whatsapp",
+      "keywords": {
+        "whatsapp flow": 14,
+        "formulario": 9,
+        "meta": 5,
+        "flow meta": 12
+      },
+      "references": [
+        "knowledge/guides/whatsapp-flows-builder.md"
+      ],
+      "tools": [],
+      "effect": "read-or-mutation",
+      "readiness": "procedure-with-gap",
+      "coverage": "Exemplos e integração conhecidos; publicação depende de estado/restrições Meta.",
+      "verify": "Distinguir formulário da Meta de fluxo Builder e verificar status de publicação."
+    },
+    {
+      "id": "bucket.documents",
+      "title": "Buckets e recursos",
+      "skill": "blip-bucket",
+      "keywords": {
+        "bucket": 12,
+        "recurso": 6,
+        "documento": 3,
+        "persistencia": 5
+      },
+      "references": [
+        "knowledge/guides/transports.md"
+      ],
+      "tools": [],
+      "effect": "read-or-mutation",
+      "readiness": "procedure",
+      "coverage": "Runner limitado e buckets laboratório validados.",
+      "verify": "Preservar namespace, MIME e estado anterior; verificar por GET."
+    },
+    {
+      "id": "plugins.manage",
+      "title": "Plugins e extensões iframe",
+      "skill": "blip-plugins",
+      "keywords": {
+        "plugin": 11,
+        "extensao": 9,
+        "iframe": 12,
+        "proxy": 9,
+        "instalar": 4
+      },
+      "references": [
+        "knowledge/guides/plugins.md",
+        "knowledge/guides/portal-permissions.md"
+      ],
+      "tools": [],
+      "effect": "read-or-mutation",
+      "readiness": "procedure",
+      "coverage": "Proxy, permissões e instalação têm evidências distintas.",
+      "verify": "Conferir contexto, origem, permissões e carregamento; instalação não é diagnóstico."
+    },
+    {
+      "id": "ai.manage",
+      "title": "IA, modelos e assistentes",
+      "skill": "blip-ai",
+      "keywords": {
+        "ia": 7,
+        "intencao": 10,
+        "entidade": 9,
+        "modelo": 10,
+        "assistente": 8,
+        "ai answers": 14,
+        "treinar": 7
+      },
+      "references": [],
+      "tools": [],
+      "effect": "read-or-mutation",
+      "readiness": "investigation",
+      "coverage": "Documentação clássica indexada; assistentes atuais exigem inspeção específica.",
+      "verify": "Distinguir publicação do modelo, fluxo e integração externa."
+    },
+    {
+      "id": "contacts.history",
+      "title": "Contatos, histórico e identidade",
+      "skill": "blip-commands",
+      "keywords": {
+        "contato": 6,
+        "historico": 5,
+        "conversa": 5,
+        "identidade": 5,
+        "crm": 8
+      },
+      "references": [
+        "knowledge/guides/transports.md"
+      ],
+      "tools": [],
+      "effect": "read-or-mutation",
+      "readiness": "procedure",
+      "coverage": "APIs indexadas; cruzamento router/túnel depende do recurso.",
+      "verify": "Resolver identidade e proprietário; minimizar histórico e não excluir para investigar."
+    },
+    {
+      "id": "commands.transport",
+      "title": "Executar command e escolher HTTP/SDK",
+      "skill": "blip-commands",
+      "keywords": {
+        "command": 12,
+        "http": 8,
+        "sdk": 11,
+        "autenticacao": 10,
+        "envelope": 9,
+        "uri": 7,
+        "key": 6
+      },
+      "references": [
+        "knowledge/guides/transports.md",
+        "knowledge/guides/sdk.md"
+      ],
+      "tools": [],
+      "effect": "read-or-mutation",
+      "readiness": "procedure",
+      "coverage": "HTTP selecionado validado; SDK tem código/ensaios offline e limites documentados.",
+      "verify": "Conferir principal, destino, correlação, efeito e readback."
+    },
+    {
+      "id": "websocket.investigate",
+      "title": "Investigar WebSocket e chamadas do Portal",
+      "skill": "blip-websocket",
+      "keywords": {
+        "websocket": 12,
+        "socket": 12,
+        "captura": 8,
+        "frame": 9,
+        "handshake": 9
+      },
+      "references": [
+        "knowledge/guides/websocket-capture.md"
+      ],
+      "tools": [],
+      "effect": "read-or-mutation",
+      "readiness": "procedure",
+      "coverage": "Coletor funcional; páginas e workers não exaustivos.",
+      "verify": "Armar antes do reload, correlacionar conexão/ID e separar ruído de operação."
+    }
+  ]
+}

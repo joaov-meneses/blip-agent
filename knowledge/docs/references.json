@@ -1,0 +1,2648 @@
+[
+  {
+    "id": "doc-001",
+    "title": "Introduction",
+    "path": "Introduction",
+    "url": "https://docs.blip.ai/#introduction"
+  },
+  {
+    "id": "doc-002",
+    "title": "Concepts",
+    "path": "Concepts",
+    "url": "https://docs.blip.ai/#concepts"
+  },
+  {
+    "id": "doc-003",
+    "title": "Addressing",
+    "path": "Concepts > Addressing",
+    "url": "https://docs.blip.ai/#addressing"
+  },
+  {
+    "id": "doc-004",
+    "title": "Channels",
+    "path": "Concepts > Channels",
+    "url": "https://docs.blip.ai/#channels"
+  },
+  {
+    "id": "doc-005",
+    "title": "Messages",
+    "path": "Concepts > Messages",
+    "url": "https://docs.blip.ai/#messages"
+  },
+  {
+    "id": "doc-006",
+    "title": "Sending messages",
+    "path": "Concepts > Messages > Sending messages",
+    "url": "https://docs.blip.ai/#sending-messages"
+  },
+  {
+    "id": "doc-007",
+    "title": "Receiving messages",
+    "path": "Concepts > Messages > Receiving messages",
+    "url": "https://docs.blip.ai/#receiving-messages"
+  },
+  {
+    "id": "doc-008",
+    "title": "Notifications",
+    "path": "Concepts > Notifications",
+    "url": "https://docs.blip.ai/#notifications"
+  },
+  {
+    "id": "doc-009",
+    "title": "Sending notifications",
+    "path": "Concepts > Notifications > Sending notifications",
+    "url": "https://docs.blip.ai/#sending-notifications"
+  },
+  {
+    "id": "doc-010",
+    "title": "Receiving notifications",
+    "path": "Concepts > Notifications > Receiving notifications",
+    "url": "https://docs.blip.ai/#receiving-notifications"
+  },
+  {
+    "id": "doc-011",
+    "title": "Commands",
+    "path": "Concepts > Commands",
+    "url": "https://docs.blip.ai/#commands"
+  },
+  {
+    "id": "doc-012",
+    "title": "Sending commands",
+    "path": "Concepts > Commands > Sending commands",
+    "url": "https://docs.blip.ai/#sending-commands"
+  },
+  {
+    "id": "doc-013",
+    "title": "Result codes for requests",
+    "path": "Concepts > Commands > Sending commands > Result codes for requests",
+    "url": "https://docs.blip.ai/#result-codes-for-requests"
+  },
+  {
+    "id": "doc-014",
+    "title": "Payments",
+    "path": "Concepts > Payments",
+    "url": "https://docs.blip.ai/#payments"
+  },
+  {
+    "id": "doc-015",
+    "title": "Throughputs",
+    "path": "Concepts > Throughputs",
+    "url": "https://docs.blip.ai/#throughputs"
+  },
+  {
+    "id": "doc-016",
+    "title": "Authentication",
+    "path": "Authentication",
+    "url": "https://docs.blip.ai/#authentication"
+  },
+  {
+    "id": "doc-017",
+    "title": "SDKs",
+    "path": "Authentication > SDKs",
+    "url": "https://docs.blip.ai/#sdks"
+  },
+  {
+    "id": "doc-018",
+    "title": "HTTP",
+    "path": "Authentication > HTTP",
+    "url": "https://docs.blip.ai/#http"
+  },
+  {
+    "id": "doc-019",
+    "title": "Auth Samples",
+    "path": "Authentication > Auth Samples",
+    "url": "https://docs.blip.ai/#auth-samples"
+  },
+  {
+    "id": "doc-020",
+    "title": "Getting Started",
+    "path": "Getting Started",
+    "url": "https://docs.blip.ai/#getting-started"
+  },
+  {
+    "id": "doc-021",
+    "title": "Using Builder",
+    "path": "Getting Started > Using Builder",
+    "url": "https://docs.blip.ai/#using-builder"
+  },
+  {
+    "id": "doc-022",
+    "title": "Using SDK CSharp",
+    "path": "Getting Started > Using SDK CSharp",
+    "url": "https://docs.blip.ai/#using-sdk-csharp"
+  },
+  {
+    "id": "doc-023",
+    "title": "1. Starting your bot",
+    "path": "Getting Started > Using SDK CSharp > 1. Starting your bot",
+    "url": "https://docs.blip.ai/#1-starting-your-bot"
+  },
+  {
+    "id": "doc-024",
+    "title": "2. Receiving a message",
+    "path": "Getting Started > Using SDK CSharp > 2. Receiving a message",
+    "url": "https://docs.blip.ai/#2-receiving-a-message"
+  },
+  {
+    "id": "doc-025",
+    "title": "3. Sending a message",
+    "path": "Getting Started > Using SDK CSharp > 3. Sending a message",
+    "url": "https://docs.blip.ai/#3-sending-a-message"
+  },
+  {
+    "id": "doc-026",
+    "title": "4. Sending a command",
+    "path": "Getting Started > Using SDK CSharp > 4. Sending a command",
+    "url": "https://docs.blip.ai/#4-sending-a-command"
+  },
+  {
+    "id": "doc-027",
+    "title": "5. Samples using CSharp",
+    "path": "Getting Started > Using SDK CSharp > 5. Samples using CSharp",
+    "url": "https://docs.blip.ai/#5-samples-using-csharp"
+  },
+  {
+    "id": "doc-028",
+    "title": "Using SDK Javascript",
+    "path": "Getting Started > Using SDK Javascript",
+    "url": "https://docs.blip.ai/#using-sdk-javascript"
+  },
+  {
+    "id": "doc-029",
+    "title": "1. Starting the bot (js)",
+    "path": "Getting Started > Using SDK Javascript > 1. Starting the bot (js)",
+    "url": "https://docs.blip.ai/#1-starting-the-bot-js"
+  },
+  {
+    "id": "doc-030",
+    "title": "2. Receiving a message (js)",
+    "path": "Getting Started > Using SDK Javascript > 2. Receiving a message (js)",
+    "url": "https://docs.blip.ai/#2-receiving-a-message-js"
+  },
+  {
+    "id": "doc-031",
+    "title": "3. Sending a message (js)",
+    "path": "Getting Started > Using SDK Javascript > 3. Sending a message (js)",
+    "url": "https://docs.blip.ai/#3-sending-a-message-js"
+  },
+  {
+    "id": "doc-032",
+    "title": "4. Sending a command (js)",
+    "path": "Getting Started > Using SDK Javascript > 4. Sending a command (js)",
+    "url": "https://docs.blip.ai/#4-sending-a-command-js"
+  },
+  {
+    "id": "doc-033",
+    "title": "5. Samples using Javascript",
+    "path": "Getting Started > Using SDK Javascript > 5. Samples using Javascript",
+    "url": "https://docs.blip.ai/#5-samples-using-javascript"
+  },
+  {
+    "id": "doc-034",
+    "title": "Using SDK Python",
+    "path": "Getting Started > Using SDK Python",
+    "url": "https://docs.blip.ai/#using-sdk-python"
+  },
+  {
+    "id": "doc-035",
+    "title": "1. Starting the bot (python)",
+    "path": "Getting Started > Using SDK Python > 1. Starting the bot (python)",
+    "url": "https://docs.blip.ai/#1-starting-the-bot-python"
+  },
+  {
+    "id": "doc-036",
+    "title": "2. Receiving a message (python)",
+    "path": "Getting Started > Using SDK Python > 2. Receiving a message (python)",
+    "url": "https://docs.blip.ai/#2-receiving-a-message-python"
+  },
+  {
+    "id": "doc-037",
+    "title": "3. Sending a message (python)",
+    "path": "Getting Started > Using SDK Python > 3. Sending a message (python)",
+    "url": "https://docs.blip.ai/#3-sending-a-message-python"
+  },
+  {
+    "id": "doc-038",
+    "title": "4. Sending a command (python)",
+    "path": "Getting Started > Using SDK Python > 4. Sending a command (python)",
+    "url": "https://docs.blip.ai/#4-sending-a-command-python"
+  },
+  {
+    "id": "doc-039",
+    "title": "5. Samples using Python",
+    "path": "Getting Started > Using SDK Python > 5. Samples using Python",
+    "url": "https://docs.blip.ai/#5-samples-using-python"
+  },
+  {
+    "id": "doc-040",
+    "title": "Using HTTP",
+    "path": "Getting Started > Using HTTP",
+    "url": "https://docs.blip.ai/#using-http"
+  },
+  {
+    "id": "doc-041",
+    "title": "1. Receiving messages",
+    "path": "Getting Started > Using HTTP > 1. Receiving messages",
+    "url": "https://docs.blip.ai/#1-receiving-messages"
+  },
+  {
+    "id": "doc-042",
+    "title": "2. Sending messages",
+    "path": "Getting Started > Using HTTP > 2. Sending messages",
+    "url": "https://docs.blip.ai/#2-sending-messages"
+  },
+  {
+    "id": "doc-043",
+    "title": "3. Receiving notification",
+    "path": "Getting Started > Using HTTP > 3. Receiving notification",
+    "url": "https://docs.blip.ai/#3-receiving-notification"
+  },
+  {
+    "id": "doc-044",
+    "title": "4. Sending notifications",
+    "path": "Getting Started > Using HTTP > 4. Sending notifications",
+    "url": "https://docs.blip.ai/#4-sending-notifications"
+  },
+  {
+    "id": "doc-045",
+    "title": "5. Sending commands",
+    "path": "Getting Started > Using HTTP > 5. Sending commands",
+    "url": "https://docs.blip.ai/#5-sending-commands"
+  },
+  {
+    "id": "doc-046",
+    "title": "Aditional informations",
+    "path": "Getting Started > Using HTTP > Aditional informations",
+    "url": "https://docs.blip.ai/#aditional-informations"
+  },
+  {
+    "id": "doc-047",
+    "title": "Postman Collection",
+    "path": "Getting Started > Postman Collection",
+    "url": "https://docs.blip.ai/#postman-collection"
+  },
+  {
+    "id": "doc-048",
+    "title": "Setup",
+    "path": "Getting Started > Postman Collection > Setup",
+    "url": "https://docs.blip.ai/#setup"
+  },
+  {
+    "id": "doc-049",
+    "title": "Configure",
+    "path": "Getting Started > Postman Collection > Configure",
+    "url": "https://docs.blip.ai/#configure"
+  },
+  {
+    "id": "doc-050",
+    "title": "Testing",
+    "path": "Getting Started > Postman Collection > Testing",
+    "url": "https://docs.blip.ai/#testing"
+  },
+  {
+    "id": "doc-051",
+    "title": "Content Types",
+    "path": "Content Types",
+    "url": "https://docs.blip.ai/#content-types"
+  },
+  {
+    "id": "doc-052",
+    "title": "Metadata",
+    "path": "Content Types > Metadata",
+    "url": "https://docs.blip.ai/#metadata"
+  },
+  {
+    "id": "doc-053",
+    "title": "Chat state",
+    "path": "Content Types > Chat state",
+    "url": "https://docs.blip.ai/#chat-state"
+  },
+  {
+    "id": "doc-054",
+    "title": "Channel mapping",
+    "path": "Content Types > Chat state > Channel mapping",
+    "url": "https://docs.blip.ai/#channel-mapping"
+  },
+  {
+    "id": "doc-055",
+    "title": "Collection",
+    "path": "Content Types > Collection",
+    "url": "https://docs.blip.ai/#collection"
+  },
+  {
+    "id": "doc-056",
+    "title": "Channel mapping",
+    "path": "Content Types > Collection > Channel mapping",
+    "url": "https://docs.blip.ai/#channel-mapping"
+  },
+  {
+    "id": "doc-057",
+    "title": "Copy and Paste",
+    "path": "Content Types > Copy and Paste",
+    "url": "https://docs.blip.ai/#copy-and-paste"
+  },
+  {
+    "id": "doc-058",
+    "title": "Channel mapping",
+    "path": "Content Types > Copy and Paste > Channel mapping",
+    "url": "https://docs.blip.ai/#channel-mapping"
+  },
+  {
+    "id": "doc-059",
+    "title": "Input",
+    "path": "Content Types > Input",
+    "url": "https://docs.blip.ai/#input"
+  },
+  {
+    "id": "doc-060",
+    "title": "Channel mapping",
+    "path": "Content Types > Input > Channel mapping",
+    "url": "https://docs.blip.ai/#channel-mapping"
+  },
+  {
+    "id": "doc-061",
+    "title": "List",
+    "path": "Content Types > List",
+    "url": "https://docs.blip.ai/#list"
+  },
+  {
+    "id": "doc-062",
+    "title": "Channel support",
+    "path": "Content Types > List > Channel support",
+    "url": "https://docs.blip.ai/#channel-support"
+  },
+  {
+    "id": "doc-063",
+    "title": "Location",
+    "path": "Content Types > Location",
+    "url": "https://docs.blip.ai/#location"
+  },
+  {
+    "id": "doc-064",
+    "title": "Channel mapping",
+    "path": "Content Types > Location > Channel mapping",
+    "url": "https://docs.blip.ai/#channel-mapping"
+  },
+  {
+    "id": "doc-065",
+    "title": "Request Location",
+    "path": "Content Types > Location > Request Location",
+    "url": "https://docs.blip.ai/#request-location"
+  },
+  {
+    "id": "doc-066",
+    "title": "Send Location",
+    "path": "Content Types > Location > Send Location",
+    "url": "https://docs.blip.ai/#send-location"
+  },
+  {
+    "id": "doc-067",
+    "title": "Media link",
+    "path": "Content Types > Media link",
+    "url": "https://docs.blip.ai/#media-link"
+  },
+  {
+    "id": "doc-068",
+    "title": "Channel mapping",
+    "path": "Content Types > Media link > Channel mapping",
+    "url": "https://docs.blip.ai/#channel-mapping"
+  },
+  {
+    "id": "doc-069",
+    "title": "Audio",
+    "path": "Content Types > Media link > Audio",
+    "url": "https://docs.blip.ai/#audio"
+  },
+  {
+    "id": "doc-070",
+    "title": "Document/Files",
+    "path": "Content Types > Media link > Document/Files",
+    "url": "https://docs.blip.ai/#document-files"
+  },
+  {
+    "id": "doc-071",
+    "title": "Gif",
+    "path": "Content Types > Media link > Gif",
+    "url": "https://docs.blip.ai/#gif"
+  },
+  {
+    "id": "doc-072",
+    "title": "Images",
+    "path": "Content Types > Media link > Images",
+    "url": "https://docs.blip.ai/#images"
+  },
+  {
+    "id": "doc-073",
+    "title": "Video",
+    "path": "Content Types > Media link > Video",
+    "url": "https://docs.blip.ai/#video"
+  },
+  {
+    "id": "doc-074",
+    "title": "Voice",
+    "path": "Content Types > Media link > Voice",
+    "url": "https://docs.blip.ai/#voice"
+  },
+  {
+    "id": "doc-075",
+    "title": "Menu",
+    "path": "Content Types > Menu",
+    "url": "https://docs.blip.ai/#menu"
+  },
+  {
+    "id": "doc-076",
+    "title": "Menu with numbered options",
+    "path": "Content Types > Menu > Menu with numbered options",
+    "url": "https://docs.blip.ai/#menu-with-numbered-options"
+  },
+  {
+    "id": "doc-077",
+    "title": "Channel mapping",
+    "path": "Content Types > Menu > Menu with numbered options > Channel mapping",
+    "url": "https://docs.blip.ai/#channel-mapping"
+  },
+  {
+    "id": "doc-078",
+    "title": "Quick Replies",
+    "path": "Content Types > Menu > Quick Replies",
+    "url": "https://docs.blip.ai/#quick-replies"
+  },
+  {
+    "id": "doc-079",
+    "title": "Multimedia menu",
+    "path": "Content Types > Multimedia menu",
+    "url": "https://docs.blip.ai/#multimedia-menu"
+  },
+  {
+    "id": "doc-080",
+    "title": "Carousel",
+    "path": "Content Types > Multimedia menu > Carousel",
+    "url": "https://docs.blip.ai/#carousel"
+  },
+  {
+    "id": "doc-081",
+    "title": "Multimedia Menu Channel mapping",
+    "path": "Content Types > Multimedia menu > Multimedia Menu Channel mapping",
+    "url": "https://docs.blip.ai/#multimedia-menu-channel-mapping"
+  },
+  {
+    "id": "doc-082",
+    "title": "Native Content",
+    "path": "Content Types > Native Content",
+    "url": "https://docs.blip.ai/#native-content"
+  },
+  {
+    "id": "doc-083",
+    "title": "Channel mapping",
+    "path": "Content Types > Native Content > Channel mapping",
+    "url": "https://docs.blip.ai/#channel-mapping"
+  },
+  {
+    "id": "doc-084",
+    "title": "Plain Text",
+    "path": "Content Types > Plain Text",
+    "url": "https://docs.blip.ai/#plain-text"
+  },
+  {
+    "id": "doc-085",
+    "title": "Channel mapping",
+    "path": "Content Types > Plain Text > Channel mapping",
+    "url": "https://docs.blip.ai/#channel-mapping"
+  },
+  {
+    "id": "doc-086",
+    "title": "Reaction",
+    "path": "Content Types > Reaction",
+    "url": "https://docs.blip.ai/#reaction"
+  },
+  {
+    "id": "doc-087",
+    "title": "Lime Protocol",
+    "path": "Content Types > Reaction > Lime Protocol",
+    "url": "https://docs.blip.ai/#lime-protocol"
+  },
+  {
+    "id": "doc-088",
+    "title": "Channel mapping",
+    "path": "Content Types > Reaction > Lime Protocol > Channel mapping",
+    "url": "https://docs.blip.ai/#channel-mapping"
+  },
+  {
+    "id": "doc-089",
+    "title": "Redirect",
+    "path": "Content Types > Redirect",
+    "url": "https://docs.blip.ai/#redirect"
+  },
+  {
+    "id": "doc-090",
+    "title": "Channel mapping",
+    "path": "Content Types > Redirect > Channel mapping",
+    "url": "https://docs.blip.ai/#channel-mapping"
+  },
+  {
+    "id": "doc-091",
+    "title": "Reply",
+    "path": "Content Types > Reply",
+    "url": "https://docs.blip.ai/#reply"
+  },
+  {
+    "id": "doc-092",
+    "title": "Lime Protocol",
+    "path": "Content Types > Reply > Lime Protocol",
+    "url": "https://docs.blip.ai/#lime-protocol"
+  },
+  {
+    "id": "doc-093",
+    "title": "Channel mapping",
+    "path": "Content Types > Reply > Lime Protocol > Channel mapping",
+    "url": "https://docs.blip.ai/#channel-mapping"
+  },
+  {
+    "id": "doc-094",
+    "title": "Resource",
+    "path": "Content Types > Resource",
+    "url": "https://docs.blip.ai/#resource"
+  },
+  {
+    "id": "doc-095",
+    "title": "Channel mapping",
+    "path": "Content Types > Resource > Channel mapping",
+    "url": "https://docs.blip.ai/#channel-mapping"
+  },
+  {
+    "id": "doc-096",
+    "title": "Sensitive information",
+    "path": "Content Types > Sensitive information",
+    "url": "https://docs.blip.ai/#sensitive-information"
+  },
+  {
+    "id": "doc-097",
+    "title": "Web link",
+    "path": "Content Types > Web link",
+    "url": "https://docs.blip.ai/#web-link"
+  },
+  {
+    "id": "doc-098",
+    "title": "Sending a message to a Messenger recipient:",
+    "path": "Content Types > Web link > Sending a message to a Messenger recipient:",
+    "url": "https://docs.blip.ai/#sending-a-message-to-a-messenger-recipient"
+  },
+  {
+    "id": "doc-099",
+    "title": "Channel mapping",
+    "path": "Content Types > Web link > Channel mapping",
+    "url": "https://docs.blip.ai/#channel-mapping"
+  },
+  {
+    "id": "doc-100",
+    "title": "Documents",
+    "path": "Documents",
+    "url": "https://docs.blip.ai/#documents"
+  },
+  {
+    "id": "doc-101",
+    "title": "AccessKey",
+    "path": "Documents > AccessKey",
+    "url": "https://docs.blip.ai/#accesskey"
+  },
+  {
+    "id": "doc-102",
+    "title": "Account",
+    "path": "Documents > Account",
+    "url": "https://docs.blip.ai/#account"
+  },
+  {
+    "id": "doc-103",
+    "title": "AccountContact",
+    "path": "Documents > AccountContact",
+    "url": "https://docs.blip.ai/#accountcontact"
+  },
+  {
+    "id": "doc-104",
+    "title": "AccountKeyRequest",
+    "path": "Documents > AccountKeyRequest",
+    "url": "https://docs.blip.ai/#accountkeyrequest"
+  },
+  {
+    "id": "doc-105",
+    "title": "AgentProductivitySummary",
+    "path": "Documents > AgentProductivitySummary",
+    "url": "https://docs.blip.ai/#agentproductivitysummary"
+  },
+  {
+    "id": "doc-106",
+    "title": "Analysis",
+    "path": "Documents > Analysis",
+    "url": "https://docs.blip.ai/#analysis"
+  },
+  {
+    "id": "doc-107",
+    "title": "AnalysisFeedback",
+    "path": "Documents > AnalysisFeedback",
+    "url": "https://docs.blip.ai/#analysisfeedback"
+  },
+  {
+    "id": "doc-108",
+    "title": "AnalysisRequest",
+    "path": "Documents > AnalysisRequest",
+    "url": "https://docs.blip.ai/#analysisrequest"
+  },
+  {
+    "id": "doc-109",
+    "title": "AnalysisResponse",
+    "path": "Documents > AnalysisResponse",
+    "url": "https://docs.blip.ai/#analysisresponse"
+  },
+  {
+    "id": "doc-110",
+    "title": "Answer",
+    "path": "Documents > Answer",
+    "url": "https://docs.blip.ai/#answer"
+  },
+  {
+    "id": "doc-111",
+    "title": "AttendanceTimeSummary",
+    "path": "Documents > AttendanceTimeSummary",
+    "url": "https://docs.blip.ai/#attendancetimesummary"
+  },
+  {
+    "id": "doc-112",
+    "title": "Attendant",
+    "path": "Documents > Attendant",
+    "url": "https://docs.blip.ai/#attendant"
+  },
+  {
+    "id": "doc-113",
+    "title": "AttendantTeam",
+    "path": "Documents > AttendantTeam",
+    "url": "https://docs.blip.ai/#attendantteam"
+  },
+  {
+    "id": "doc-114",
+    "title": "AttendantTicketsSummary",
+    "path": "Documents > AttendantTicketsSummary",
+    "url": "https://docs.blip.ai/#attendantticketssummary"
+  },
+  {
+    "id": "doc-115",
+    "title": "BillingRule",
+    "path": "Documents > BillingRule",
+    "url": "https://docs.blip.ai/#billingrule"
+  },
+  {
+    "id": "doc-116",
+    "title": "Capability",
+    "path": "Documents > Capability",
+    "url": "https://docs.blip.ai/#capability"
+  },
+  {
+    "id": "doc-117",
+    "title": "Chart",
+    "path": "Documents > Chart",
+    "url": "https://docs.blip.ai/#chart"
+  },
+  {
+    "id": "doc-118",
+    "title": "Comment",
+    "path": "Documents > Comment",
+    "url": "https://docs.blip.ai/#comment"
+  },
+  {
+    "id": "doc-119",
+    "title": "Configuration",
+    "path": "Documents > Configuration",
+    "url": "https://docs.blip.ai/#configuration"
+  },
+  {
+    "id": "doc-120",
+    "title": "ConfusionMatrix",
+    "path": "Documents > ConfusionMatrix",
+    "url": "https://docs.blip.ai/#confusionmatrix"
+  },
+  {
+    "id": "doc-121",
+    "title": "Contact",
+    "path": "Documents > Contact",
+    "url": "https://docs.blip.ai/#contact"
+  },
+  {
+    "id": "doc-122",
+    "title": "CustomReply",
+    "path": "Documents > CustomReply",
+    "url": "https://docs.blip.ai/#customreply"
+  },
+  {
+    "id": "doc-123",
+    "title": "DistributionList",
+    "path": "Documents > DistributionList",
+    "url": "https://docs.blip.ai/#distributionlist"
+  },
+  {
+    "id": "doc-124",
+    "title": "DistributionListMessage",
+    "path": "Documents > DistributionListMessage",
+    "url": "https://docs.blip.ai/#distributionlistmessage"
+  },
+  {
+    "id": "doc-125",
+    "title": "DistributionListNotification",
+    "path": "Documents > DistributionListNotification",
+    "url": "https://docs.blip.ai/#distributionlistnotification"
+  },
+  {
+    "id": "doc-126",
+    "title": "Entity",
+    "path": "Documents > Entity",
+    "url": "https://docs.blip.ai/#entity"
+  },
+  {
+    "id": "doc-127",
+    "title": "Entrypoint",
+    "path": "Documents > Entrypoint",
+    "url": "https://docs.blip.ai/#entrypoint"
+  },
+  {
+    "id": "doc-128",
+    "title": "Event",
+    "path": "Documents > Event",
+    "url": "https://docs.blip.ai/#event"
+  },
+  {
+    "id": "doc-129",
+    "title": "EventTrack",
+    "path": "Documents > EventTrack",
+    "url": "https://docs.blip.ai/#eventtrack"
+  },
+  {
+    "id": "doc-130",
+    "title": "HttpContentDocument",
+    "path": "Documents > HttpContentDocument",
+    "url": "https://docs.blip.ai/#httpcontentdocument"
+  },
+  {
+    "id": "doc-131",
+    "title": "IdentityPerDay",
+    "path": "Documents > IdentityPerDay",
+    "url": "https://docs.blip.ai/#identityperday"
+  },
+  {
+    "id": "doc-132",
+    "title": "IdentityPlan",
+    "path": "Documents > IdentityPlan",
+    "url": "https://docs.blip.ai/#identityplan"
+  },
+  {
+    "id": "doc-133",
+    "title": "IdentitySubscription",
+    "path": "Documents > IdentitySubscription",
+    "url": "https://docs.blip.ai/#identitysubscription"
+  },
+  {
+    "id": "doc-134",
+    "title": "IdentityTotalPerDay",
+    "path": "Documents > IdentityTotalPerDay",
+    "url": "https://docs.blip.ai/#identitytotalperday"
+  },
+  {
+    "id": "doc-135",
+    "title": "IdentityWallet",
+    "path": "Documents > IdentityWallet",
+    "url": "https://docs.blip.ai/#identitywallet"
+  },
+  {
+    "id": "doc-136",
+    "title": "Intention",
+    "path": "Documents > Intention",
+    "url": "https://docs.blip.ai/#intention"
+  },
+  {
+    "id": "doc-137",
+    "title": "MetricIndicators",
+    "path": "Documents > MetricIndicators",
+    "url": "https://docs.blip.ai/#metricindicators"
+  },
+  {
+    "id": "doc-138",
+    "title": "Model",
+    "path": "Documents > Model",
+    "url": "https://docs.blip.ai/#model"
+  },
+  {
+    "id": "doc-139",
+    "title": "ModelSummary",
+    "path": "Documents > ModelSummary",
+    "url": "https://docs.blip.ai/#modelsummary"
+  },
+  {
+    "id": "doc-140",
+    "title": "OAuthToken",
+    "path": "Documents > OAuthToken",
+    "url": "https://docs.blip.ai/#oauthtoken"
+  },
+  {
+    "id": "doc-141",
+    "title": "OpenTicketSummary",
+    "path": "Documents > OpenTicketSummary",
+    "url": "https://docs.blip.ai/#openticketsummary"
+  },
+  {
+    "id": "doc-142",
+    "title": "Payment Intent",
+    "path": "Documents > Payment Intent",
+    "url": "https://docs.blip.ai/#payment-intent"
+  },
+  {
+    "id": "doc-143",
+    "title": "Payment Intent Confirm",
+    "path": "Documents > Payment Intent Confirm",
+    "url": "https://docs.blip.ai/#payment-intent-confirm"
+  },
+  {
+    "id": "doc-144",
+    "title": "Payment Intent Confirm Options",
+    "path": "Documents > Payment Intent Confirm Options",
+    "url": "https://docs.blip.ai/#payment-intent-confirm-options"
+  },
+  {
+    "id": "doc-145",
+    "title": "Payment Method",
+    "path": "Documents > Payment Method",
+    "url": "https://docs.blip.ai/#payment-method"
+  },
+  {
+    "id": "doc-146",
+    "title": "Plan",
+    "path": "Documents > Plan",
+    "url": "https://docs.blip.ai/#plan"
+  },
+  {
+    "id": "doc-147",
+    "title": "Question",
+    "path": "Documents > Question",
+    "url": "https://docs.blip.ai/#question"
+  },
+  {
+    "id": "doc-148",
+    "title": "Report",
+    "path": "Documents > Report",
+    "url": "https://docs.blip.ai/#report"
+  },
+  {
+    "id": "doc-149",
+    "title": "Resource",
+    "path": "Documents > Resource",
+    "url": "https://docs.blip.ai/#resource"
+  },
+  {
+    "id": "doc-150",
+    "title": "ResponseTime",
+    "path": "Documents > ResponseTime",
+    "url": "https://docs.blip.ai/#responsetime"
+  },
+  {
+    "id": "doc-151",
+    "title": "Role",
+    "path": "Documents > Role",
+    "url": "https://docs.blip.ai/#role"
+  },
+  {
+    "id": "doc-152",
+    "title": "RolePermission",
+    "path": "Documents > RolePermission",
+    "url": "https://docs.blip.ai/#rolepermission"
+  },
+  {
+    "id": "doc-153",
+    "title": "Rule",
+    "path": "Documents > Rule",
+    "url": "https://docs.blip.ai/#rule"
+  },
+  {
+    "id": "doc-154",
+    "title": "Schedules",
+    "path": "Documents > Schedules",
+    "url": "https://docs.blip.ai/#schedules"
+  },
+  {
+    "id": "doc-155",
+    "title": "ServiceTimeSummary",
+    "path": "Documents > ServiceTimeSummary",
+    "url": "https://docs.blip.ai/#servicetimesummary"
+  },
+  {
+    "id": "doc-156",
+    "title": "Session",
+    "path": "Documents > Session",
+    "url": "https://docs.blip.ai/#session"
+  },
+  {
+    "id": "doc-157",
+    "title": "Subscription (plan)",
+    "path": "Documents > Subscription (plan)",
+    "url": "https://docs.blip.ai/#subscription-plan"
+  },
+  {
+    "id": "doc-158",
+    "title": "Subscription (resource)",
+    "path": "Documents > Subscription (resource)",
+    "url": "https://docs.blip.ai/#subscription-resource"
+  },
+  {
+    "id": "doc-159",
+    "title": "SubscriptionEvent",
+    "path": "Documents > SubscriptionEvent",
+    "url": "https://docs.blip.ai/#subscriptionevent"
+  },
+  {
+    "id": "doc-160",
+    "title": "SubscriptionItem",
+    "path": "Documents > SubscriptionItem",
+    "url": "https://docs.blip.ai/#subscriptionitem"
+  },
+  {
+    "id": "doc-161",
+    "title": "TagTicketsSummary",
+    "path": "Documents > TagTicketsSummary",
+    "url": "https://docs.blip.ai/#tagticketssummary"
+  },
+  {
+    "id": "doc-162",
+    "title": "Team",
+    "path": "Documents > Team",
+    "url": "https://docs.blip.ai/#team"
+  },
+  {
+    "id": "doc-163",
+    "title": "TeamTicketsSummary",
+    "path": "Documents > TeamTicketsSummary",
+    "url": "https://docs.blip.ai/#teamticketssummary"
+  },
+  {
+    "id": "doc-164",
+    "title": "Tenant",
+    "path": "Documents > Tenant",
+    "url": "https://docs.blip.ai/#tenant"
+  },
+  {
+    "id": "doc-165",
+    "title": "TenantInformation",
+    "path": "Documents > TenantInformation",
+    "url": "https://docs.blip.ai/#tenantinformation"
+  },
+  {
+    "id": "doc-166",
+    "title": "TenantUserInformation",
+    "path": "Documents > TenantUserInformation",
+    "url": "https://docs.blip.ai/#tenantuserinformation"
+  },
+  {
+    "id": "doc-167",
+    "title": "Thread",
+    "path": "Documents > Thread",
+    "url": "https://docs.blip.ai/#thread"
+  },
+  {
+    "id": "doc-168",
+    "title": "ThreadMessage",
+    "path": "Documents > ThreadMessage",
+    "url": "https://docs.blip.ai/#threadmessage"
+  },
+  {
+    "id": "doc-169",
+    "title": "Ticket",
+    "path": "Documents > Ticket",
+    "url": "https://docs.blip.ai/#ticket"
+  },
+  {
+    "id": "doc-170",
+    "title": "TicketsMetricsSummary",
+    "path": "Documents > TicketsMetricsSummary",
+    "url": "https://docs.blip.ai/#ticketsmetricssummary"
+  },
+  {
+    "id": "doc-171",
+    "title": "TicketsSummary",
+    "path": "Documents > TicketsSummary",
+    "url": "https://docs.blip.ai/#ticketssummary"
+  },
+  {
+    "id": "doc-172",
+    "title": "Tunnels",
+    "path": "Documents > Tunnels",
+    "url": "https://docs.blip.ai/#tunnels"
+  },
+  {
+    "id": "doc-173",
+    "title": "User",
+    "path": "Documents > User",
+    "url": "https://docs.blip.ai/#user"
+  },
+  {
+    "id": "doc-174",
+    "title": "UserPermission",
+    "path": "Documents > UserPermission",
+    "url": "https://docs.blip.ai/#userpermission"
+  },
+  {
+    "id": "doc-175",
+    "title": "UsersRequest",
+    "path": "Documents > UsersRequest",
+    "url": "https://docs.blip.ai/#usersrequest"
+  },
+  {
+    "id": "doc-176",
+    "title": "WaitingTicketSummary",
+    "path": "Documents > WaitingTicketSummary",
+    "url": "https://docs.blip.ai/#waitingticketsummary"
+  },
+  {
+    "id": "doc-177",
+    "title": "Wallet",
+    "path": "Documents > Wallet",
+    "url": "https://docs.blip.ai/#wallet"
+  },
+  {
+    "id": "doc-178",
+    "title": "WalletTransaction",
+    "path": "Documents > WalletTransaction",
+    "url": "https://docs.blip.ai/#wallettransaction"
+  },
+  {
+    "id": "doc-179",
+    "title": "Extensions",
+    "path": "Extensions",
+    "url": "https://docs.blip.ai/#extensions"
+  },
+  {
+    "id": "doc-180",
+    "title": "Active Campaign",
+    "path": "Extensions > Active Campaign",
+    "url": "https://docs.blip.ai/#active-campaign"
+  },
+  {
+    "id": "doc-181",
+    "title": "Individual Campaign",
+    "path": "Extensions > Active Campaign > Individual Campaign",
+    "url": "https://docs.blip.ai/#individual-campaign"
+  },
+  {
+    "id": "doc-182",
+    "title": "Batch Campaign",
+    "path": "Extensions > Active Campaign > Batch Campaign",
+    "url": "https://docs.blip.ai/#batch-campaign"
+  },
+  {
+    "id": "doc-183",
+    "title": "Full Campaign v2 (audience through file)",
+    "path": "Extensions > Active Campaign > Full Campaign v2 (audience through file)",
+    "url": "https://docs.blip.ai/#full-campaign-v2-audience-through-file"
+  },
+  {
+    "id": "doc-184",
+    "title": "Phased Campaign (dynamic)",
+    "path": "Extensions > Active Campaign > Phased Campaign (dynamic)",
+    "url": "https://docs.blip.ai/#phased-campaign-dynamic"
+  },
+  {
+    "id": "doc-185",
+    "title": "Set Audience v2",
+    "path": "Extensions > Active Campaign > Set Audience v2",
+    "url": "https://docs.blip.ai/#set-audience-v2"
+  },
+  {
+    "id": "doc-186",
+    "title": "Dispatch a campaign",
+    "path": "Extensions > Active Campaign > Dispatch a campaign",
+    "url": "https://docs.blip.ai/#dispatch-a-campaign"
+  },
+  {
+    "id": "doc-187",
+    "title": "Campaign summary",
+    "path": "Extensions > Active Campaign > Campaign summary",
+    "url": "https://docs.blip.ai/#campaign-summary"
+  },
+  {
+    "id": "doc-188",
+    "title": "Get the summary of a specific campaign",
+    "path": "Extensions > Active Campaign > Get the summary of a specific campaign",
+    "url": "https://docs.blip.ai/#get-the-summary-of-a-specific-campaign"
+  },
+  {
+    "id": "doc-189",
+    "title": "Campaign Audience",
+    "path": "Extensions > Active Campaign > Campaign Audience",
+    "url": "https://docs.blip.ai/#campaign-audience"
+  },
+  {
+    "id": "doc-190",
+    "title": "Campaign Report",
+    "path": "Extensions > Active Campaign > Campaign Report",
+    "url": "https://docs.blip.ai/#campaign-report"
+  },
+  {
+    "id": "doc-191",
+    "title": "Analytics",
+    "path": "Extensions > Analytics",
+    "url": "https://docs.blip.ai/#analytics"
+  },
+  {
+    "id": "doc-192",
+    "title": "Create an event",
+    "path": "Extensions > Analytics > Create an event",
+    "url": "https://docs.blip.ai/#create-an-event"
+  },
+  {
+    "id": "doc-193",
+    "title": "Create event with contact",
+    "path": "Extensions > Analytics > Create event with contact",
+    "url": "https://docs.blip.ai/#create-event-with-contact"
+  },
+  {
+    "id": "doc-194",
+    "title": "Get event categories",
+    "path": "Extensions > Analytics > Get event categories",
+    "url": "https://docs.blip.ai/#get-event-categories"
+  },
+  {
+    "id": "doc-195",
+    "title": "Get event counters",
+    "path": "Extensions > Analytics > Get event counters",
+    "url": "https://docs.blip.ai/#get-event-counters"
+  },
+  {
+    "id": "doc-196",
+    "title": "Get event details",
+    "path": "Extensions > Analytics > Get event details",
+    "url": "https://docs.blip.ai/#get-event-details"
+  },
+  {
+    "id": "doc-197",
+    "title": "Delete an event category",
+    "path": "Extensions > Analytics > Delete an event category",
+    "url": "https://docs.blip.ai/#delete-an-event-category"
+  },
+  {
+    "id": "doc-198",
+    "title": "Create a report",
+    "path": "Extensions > Analytics > Create a report",
+    "url": "https://docs.blip.ai/#create-a-report"
+  },
+  {
+    "id": "doc-199",
+    "title": "Create a chart in a report",
+    "path": "Extensions > Analytics > Create a chart in a report",
+    "url": "https://docs.blip.ai/#create-a-chart-in-a-report"
+  },
+  {
+    "id": "doc-200",
+    "title": "Get all reports",
+    "path": "Extensions > Analytics > Get all reports",
+    "url": "https://docs.blip.ai/#get-all-reports"
+  },
+  {
+    "id": "doc-201",
+    "title": "Get a report",
+    "path": "Extensions > Analytics > Get a report",
+    "url": "https://docs.blip.ai/#get-a-report"
+  },
+  {
+    "id": "doc-202",
+    "title": "Get charts in a report",
+    "path": "Extensions > Analytics > Get charts in a report",
+    "url": "https://docs.blip.ai/#get-charts-in-a-report"
+  },
+  {
+    "id": "doc-203",
+    "title": "Update a chart in a report",
+    "path": "Extensions > Analytics > Update a chart in a report",
+    "url": "https://docs.blip.ai/#update-a-chart-in-a-report"
+  },
+  {
+    "id": "doc-204",
+    "title": "Delete a chart",
+    "path": "Extensions > Analytics > Delete a chart",
+    "url": "https://docs.blip.ai/#delete-a-chart"
+  },
+  {
+    "id": "doc-205",
+    "title": "Delete a report",
+    "path": "Extensions > Analytics > Delete a report",
+    "url": "https://docs.blip.ai/#delete-a-report"
+  },
+  {
+    "id": "doc-206",
+    "title": "Get active messages",
+    "path": "Extensions > Analytics > Get active messages",
+    "url": "https://docs.blip.ai/#get-active-messages"
+  },
+  {
+    "id": "doc-207",
+    "title": "Get active messages per domain",
+    "path": "Extensions > Analytics > Get active messages per domain",
+    "url": "https://docs.blip.ai/#get-active-messages-per-domain"
+  },
+  {
+    "id": "doc-208",
+    "title": "Get active users",
+    "path": "Extensions > Analytics > Get active users",
+    "url": "https://docs.blip.ai/#get-active-users"
+  },
+  {
+    "id": "doc-209",
+    "title": "Get engaged users",
+    "path": "Extensions > Analytics > Get engaged users",
+    "url": "https://docs.blip.ai/#get-engaged-users"
+  },
+  {
+    "id": "doc-210",
+    "title": "Get received messages",
+    "path": "Extensions > Analytics > Get received messages",
+    "url": "https://docs.blip.ai/#get-received-messages"
+  },
+  {
+    "id": "doc-211",
+    "title": "Get sent messages",
+    "path": "Extensions > Analytics > Get sent messages",
+    "url": "https://docs.blip.ai/#get-sent-messages"
+  },
+  {
+    "id": "doc-212",
+    "title": "Artificial Intelligence",
+    "path": "Extensions > Artificial Intelligence",
+    "url": "https://docs.blip.ai/#artificial-intelligence"
+  },
+  {
+    "id": "doc-213",
+    "title": "Analyze a model",
+    "path": "Extensions > Artificial Intelligence > Analyze a model",
+    "url": "https://docs.blip.ai/#analyze-a-model"
+  },
+  {
+    "id": "doc-214",
+    "title": "Analyze a sentence in the last published model",
+    "path": "Extensions > Artificial Intelligence > Analyze a sentence in the last published model",
+    "url": "https://docs.blip.ai/#analyze-a-sentence-in-the-last-published-model"
+  },
+  {
+    "id": "doc-215",
+    "title": "Analyze a sentence with a specific model",
+    "path": "Extensions > Artificial Intelligence > Analyze a sentence with a specific model",
+    "url": "https://docs.blip.ai/#analyze-a-sentence-with-a-specific-model"
+  },
+  {
+    "id": "doc-216",
+    "title": "Associate answers to an intent",
+    "path": "Extensions > Artificial Intelligence > Associate answers to an intent",
+    "url": "https://docs.blip.ai/#associate-answers-to-an-intent"
+  },
+  {
+    "id": "doc-217",
+    "title": "Associate questions to an intent",
+    "path": "Extensions > Artificial Intelligence > Associate questions to an intent",
+    "url": "https://docs.blip.ai/#associate-questions-to-an-intent"
+  },
+  {
+    "id": "doc-218",
+    "title": "Create a confusion matrix",
+    "path": "Extensions > Artificial Intelligence > Create a confusion matrix",
+    "url": "https://docs.blip.ai/#create-a-confusion-matrix"
+  },
+  {
+    "id": "doc-219",
+    "title": "Create an entity",
+    "path": "Extensions > Artificial Intelligence > Create an entity",
+    "url": "https://docs.blip.ai/#create-an-entity"
+  },
+  {
+    "id": "doc-220",
+    "title": "Create an intent",
+    "path": "Extensions > Artificial Intelligence > Create an intent",
+    "url": "https://docs.blip.ai/#create-an-intent"
+  },
+  {
+    "id": "doc-221",
+    "title": "Delete a confusion matrix",
+    "path": "Extensions > Artificial Intelligence > Delete a confusion matrix",
+    "url": "https://docs.blip.ai/#delete-a-confusion-matrix"
+  },
+  {
+    "id": "doc-222",
+    "title": "Delete all entities",
+    "path": "Extensions > Artificial Intelligence > Delete all entities",
+    "url": "https://docs.blip.ai/#delete-all-entities"
+  },
+  {
+    "id": "doc-223",
+    "title": "Delete all intents",
+    "path": "Extensions > Artificial Intelligence > Delete all intents",
+    "url": "https://docs.blip.ai/#delete-all-intents"
+  },
+  {
+    "id": "doc-224",
+    "title": "Delete an intent",
+    "path": "Extensions > Artificial Intelligence > Delete an intent",
+    "url": "https://docs.blip.ai/#delete-an-intent"
+  },
+  {
+    "id": "doc-225",
+    "title": "Delete answer from intent",
+    "path": "Extensions > Artificial Intelligence > Delete answer from intent",
+    "url": "https://docs.blip.ai/#delete-answer-from-intent"
+  },
+  {
+    "id": "doc-226",
+    "title": "Delete question from intent",
+    "path": "Extensions > Artificial Intelligence > Delete question from intent",
+    "url": "https://docs.blip.ai/#delete-question-from-intent"
+  },
+  {
+    "id": "doc-227",
+    "title": "Get a confusion matrix",
+    "path": "Extensions > Artificial Intelligence > Get a confusion matrix",
+    "url": "https://docs.blip.ai/#get-a-confusion-matrix"
+  },
+  {
+    "id": "doc-228",
+    "title": "Get a model",
+    "path": "Extensions > Artificial Intelligence > Get a model",
+    "url": "https://docs.blip.ai/#get-a-model"
+  },
+  {
+    "id": "doc-229",
+    "title": "Get a model summary overview",
+    "path": "Extensions > Artificial Intelligence > Get a model summary overview",
+    "url": "https://docs.blip.ai/#get-a-model-summary-overview"
+  },
+  {
+    "id": "doc-230",
+    "title": "Get all entities",
+    "path": "Extensions > Artificial Intelligence > Get all entities",
+    "url": "https://docs.blip.ai/#get-all-entities"
+  },
+  {
+    "id": "doc-231",
+    "title": "Get all intents",
+    "path": "Extensions > Artificial Intelligence > Get all intents",
+    "url": "https://docs.blip.ai/#get-all-intents"
+  },
+  {
+    "id": "doc-232",
+    "title": "Get all models",
+    "path": "Extensions > Artificial Intelligence > Get all models",
+    "url": "https://docs.blip.ai/#get-all-models"
+  },
+  {
+    "id": "doc-233",
+    "title": "Get an entity",
+    "path": "Extensions > Artificial Intelligence > Get an entity",
+    "url": "https://docs.blip.ai/#get-an-entity"
+  },
+  {
+    "id": "doc-234",
+    "title": "Get an intent",
+    "path": "Extensions > Artificial Intelligence > Get an intent",
+    "url": "https://docs.blip.ai/#get-an-intent"
+  },
+  {
+    "id": "doc-235",
+    "title": "Get answers from an intent",
+    "path": "Extensions > Artificial Intelligence > Get answers from an intent",
+    "url": "https://docs.blip.ai/#get-answers-from-an-intent"
+  },
+  {
+    "id": "doc-236",
+    "title": "Get confusion matrices",
+    "path": "Extensions > Artificial Intelligence > Get confusion matrices",
+    "url": "https://docs.blip.ai/#get-confusion-matrices"
+  },
+  {
+    "id": "doc-237",
+    "title": "Get questions from an intent",
+    "path": "Extensions > Artificial Intelligence > Get questions from an intent",
+    "url": "https://docs.blip.ai/#get-questions-from-an-intent"
+  },
+  {
+    "id": "doc-238",
+    "title": "Get the last 10 analysis",
+    "path": "Extensions > Artificial Intelligence > Get the last 10 analysis",
+    "url": "https://docs.blip.ai/#get-the-last-10-analysis"
+  },
+  {
+    "id": "doc-239",
+    "title": "Merge an intent into a base",
+    "path": "Extensions > Artificial Intelligence > Merge an intent into a base",
+    "url": "https://docs.blip.ai/#merge-an-intent-into-a-base"
+  },
+  {
+    "id": "doc-240",
+    "title": "Publish a model",
+    "path": "Extensions > Artificial Intelligence > Publish a model",
+    "url": "https://docs.blip.ai/#publish-a-model"
+  },
+  {
+    "id": "doc-241",
+    "title": "Send a 'rejected' feedback",
+    "path": "Extensions > Artificial Intelligence > Send a 'rejected' feedback",
+    "url": "https://docs.blip.ai/#send-a-39-rejected-39-feedback"
+  },
+  {
+    "id": "doc-242",
+    "title": "Send an 'approved' feedback",
+    "path": "Extensions > Artificial Intelligence > Send an 'approved' feedback",
+    "url": "https://docs.blip.ai/#send-an-39-approved-39-feedback"
+  },
+  {
+    "id": "doc-243",
+    "title": "Send enhancement analysis models by email",
+    "path": "Extensions > Artificial Intelligence > Send enhancement analysis models by email",
+    "url": "https://docs.blip.ai/#send-enhancement-analysis-models-by-email"
+  },
+  {
+    "id": "doc-244",
+    "title": "Send feedbacks into analysis",
+    "path": "Extensions > Artificial Intelligence > Send feedbacks into analysis",
+    "url": "https://docs.blip.ai/#send-feedbacks-into-analysis"
+  },
+  {
+    "id": "doc-245",
+    "title": "Train model",
+    "path": "Extensions > Artificial Intelligence > Train model",
+    "url": "https://docs.blip.ai/#train-model"
+  },
+  {
+    "id": "doc-246",
+    "title": "Get all contents",
+    "path": "Extensions > Artificial Intelligence > Get all contents",
+    "url": "https://docs.blip.ai/#get-all-contents"
+  },
+  {
+    "id": "doc-247",
+    "title": "Create a content analysis",
+    "path": "Extensions > Artificial Intelligence > Create a content analysis",
+    "url": "https://docs.blip.ai/#create-a-content-analysis"
+  },
+  {
+    "id": "doc-248",
+    "title": "Get a content",
+    "path": "Extensions > Artificial Intelligence > Get a content",
+    "url": "https://docs.blip.ai/#get-a-content"
+  },
+  {
+    "id": "doc-249",
+    "title": "Create a content with an id",
+    "path": "Extensions > Artificial Intelligence > Create a content with an id",
+    "url": "https://docs.blip.ai/#create-a-content-with-an-id"
+  },
+  {
+    "id": "doc-250",
+    "title": "Create a content",
+    "path": "Extensions > Artificial Intelligence > Create a content",
+    "url": "https://docs.blip.ai/#create-a-content"
+  },
+  {
+    "id": "doc-251",
+    "title": "Delete a content",
+    "path": "Extensions > Artificial Intelligence > Delete a content",
+    "url": "https://docs.blip.ai/#delete-a-content"
+  },
+  {
+    "id": "doc-252",
+    "title": "Delete all contents",
+    "path": "Extensions > Artificial Intelligence > Delete all contents",
+    "url": "https://docs.blip.ai/#delete-all-contents"
+  },
+  {
+    "id": "doc-253",
+    "title": "Broadcast",
+    "path": "Extensions > Broadcast",
+    "url": "https://docs.blip.ai/#broadcast"
+  },
+  {
+    "id": "doc-254",
+    "title": "Default list",
+    "path": "Extensions > Broadcast > Default list",
+    "url": "https://docs.blip.ai/#default-list"
+  },
+  {
+    "id": "doc-255",
+    "title": "Replacement variables",
+    "path": "Extensions > Broadcast > Replacement variables",
+    "url": "https://docs.blip.ai/#replacement-variables"
+  },
+  {
+    "id": "doc-256",
+    "title": "Availability",
+    "path": "Extensions > Broadcast > Availability",
+    "url": "https://docs.blip.ai/#availability"
+  },
+  {
+    "id": "doc-257",
+    "title": "Create a list",
+    "path": "Extensions > Broadcast > Create a list",
+    "url": "https://docs.blip.ai/#create-a-list"
+  },
+  {
+    "id": "doc-258",
+    "title": "Get all lists",
+    "path": "Extensions > Broadcast > Get all lists",
+    "url": "https://docs.blip.ai/#get-all-lists"
+  },
+  {
+    "id": "doc-259",
+    "title": "Delete a list",
+    "path": "Extensions > Broadcast > Delete a list",
+    "url": "https://docs.blip.ai/#delete-a-list"
+  },
+  {
+    "id": "doc-260",
+    "title": "Add a member to list",
+    "path": "Extensions > Broadcast > Add a member to list",
+    "url": "https://docs.blip.ai/#add-a-member-to-list"
+  },
+  {
+    "id": "doc-261",
+    "title": "Remove members from list",
+    "path": "Extensions > Broadcast > Remove members from list",
+    "url": "https://docs.blip.ai/#remove-members-from-list"
+  },
+  {
+    "id": "doc-262",
+    "title": "Get all members of a list",
+    "path": "Extensions > Broadcast > Get all members of a list",
+    "url": "https://docs.blip.ai/#get-all-members-of-a-list"
+  },
+  {
+    "id": "doc-263",
+    "title": "Send message",
+    "path": "Extensions > Broadcast > Send message",
+    "url": "https://docs.blip.ai/#send-message"
+  },
+  {
+    "id": "doc-264",
+    "title": "Send message with replacement variable",
+    "path": "Extensions > Broadcast > Send message with replacement variable",
+    "url": "https://docs.blip.ai/#send-message-with-replacement-variable"
+  },
+  {
+    "id": "doc-265",
+    "title": "Bucket",
+    "path": "Extensions > Bucket",
+    "url": "https://docs.blip.ai/#bucket"
+  },
+  {
+    "id": "doc-266",
+    "title": "Delete a Document",
+    "path": "Extensions > Bucket > Delete a Document",
+    "url": "https://docs.blip.ai/#delete-a-document"
+  },
+  {
+    "id": "doc-267",
+    "title": "Get a document",
+    "path": "Extensions > Bucket > Get a document",
+    "url": "https://docs.blip.ai/#get-a-document"
+  },
+  {
+    "id": "doc-268",
+    "title": "Get a document collection",
+    "path": "Extensions > Bucket > Get a document collection",
+    "url": "https://docs.blip.ai/#get-a-document-collection"
+  },
+  {
+    "id": "doc-269",
+    "title": "Store a custom document",
+    "path": "Extensions > Bucket > Store a custom document",
+    "url": "https://docs.blip.ai/#store-a-custom-document"
+  },
+  {
+    "id": "doc-270",
+    "title": "Store a JSON document",
+    "path": "Extensions > Bucket > Store a JSON document",
+    "url": "https://docs.blip.ai/#store-a-json-document"
+  },
+  {
+    "id": "doc-271",
+    "title": "Builder",
+    "path": "Extensions > Builder",
+    "url": "https://docs.blip.ai/#builder"
+  },
+  {
+    "id": "doc-272",
+    "title": "Change user state",
+    "path": "Extensions > Builder > Change user state",
+    "url": "https://docs.blip.ai/#change-user-state"
+  },
+  {
+    "id": "doc-273",
+    "title": "Change subflow context of user",
+    "path": "Extensions > Builder > Change subflow context of user",
+    "url": "https://docs.blip.ai/#change-subflow-context-of-user"
+  },
+  {
+    "id": "doc-274",
+    "title": "Create a context variable",
+    "path": "Extensions > Builder > Create a context variable",
+    "url": "https://docs.blip.ai/#create-a-context-variable"
+  },
+  {
+    "id": "doc-275",
+    "title": "Change Builder flow",
+    "path": "Extensions > Builder > Change Builder flow",
+    "url": "https://docs.blip.ai/#change-builder-flow"
+  },
+  {
+    "id": "doc-276",
+    "title": "Change Builder flow of subflow",
+    "path": "Extensions > Builder > Change Builder flow of subflow",
+    "url": "https://docs.blip.ai/#change-builder-flow-of-subflow"
+  },
+  {
+    "id": "doc-277",
+    "title": "Check connectivity",
+    "path": "Extensions > Builder > Check connectivity",
+    "url": "https://docs.blip.ai/#check-connectivity"
+  },
+  {
+    "id": "doc-278",
+    "title": "Delete a context variable",
+    "path": "Extensions > Builder > Delete a context variable",
+    "url": "https://docs.blip.ai/#delete-a-context-variable"
+  },
+  {
+    "id": "doc-279",
+    "title": "Get all user's context variables",
+    "path": "Extensions > Builder > Get all user's context variables",
+    "url": "https://docs.blip.ai/#get-all-user-39-s-context-variables"
+  },
+  {
+    "id": "doc-280",
+    "title": "Get all user's context variables with values",
+    "path": "Extensions > Builder > Get all user's context variables with values",
+    "url": "https://docs.blip.ai/#get-all-user-39-s-context-variables-with-values"
+  },
+  {
+    "id": "doc-281",
+    "title": "Get a specific context variable",
+    "path": "Extensions > Builder > Get a specific context variable",
+    "url": "https://docs.blip.ai/#get-a-specific-context-variable"
+  },
+  {
+    "id": "doc-282",
+    "title": "Get user state",
+    "path": "Extensions > Builder > Get user state",
+    "url": "https://docs.blip.ai/#get-user-state"
+  },
+  {
+    "id": "doc-283",
+    "title": "Reset user state",
+    "path": "Extensions > Builder > Reset user state",
+    "url": "https://docs.blip.ai/#reset-user-state"
+  },
+  {
+    "id": "doc-284",
+    "title": "Calls",
+    "path": "Extensions > Calls",
+    "url": "https://docs.blip.ai/#calls"
+  },
+  {
+    "id": "doc-285",
+    "title": "Get Call Dashboard Detail",
+    "path": "Extensions > Calls > Get Call Dashboard Detail",
+    "url": "https://docs.blip.ai/#get-call-dashboard-detail"
+  },
+  {
+    "id": "doc-286",
+    "title": "Endpoint",
+    "path": "Extensions > Calls > Endpoint",
+    "url": "https://docs.blip.ai/#endpoint"
+  },
+  {
+    "id": "doc-287",
+    "title": "Get Call Reject Reasons",
+    "path": "Extensions > Calls > Get Call Reject Reasons",
+    "url": "https://docs.blip.ai/#get-call-reject-reasons"
+  },
+  {
+    "id": "doc-288",
+    "title": "Endpoint",
+    "path": "Extensions > Calls > Endpoint",
+    "url": "https://docs.blip.ai/#endpoint-2"
+  },
+  {
+    "id": "doc-289",
+    "title": "Parameters",
+    "path": "Extensions > Calls > Parameters",
+    "url": "https://docs.blip.ai/#parameters"
+  },
+  {
+    "id": "doc-290",
+    "title": "Get Call Dashboard Summary",
+    "path": "Extensions > Calls > Get Call Dashboard Summary",
+    "url": "https://docs.blip.ai/#get-call-dashboard-summary"
+  },
+  {
+    "id": "doc-291",
+    "title": "Endpoint GET",
+    "path": "Extensions > Calls > Endpoint GET",
+    "url": "https://docs.blip.ai/#endpoint-get"
+  },
+  {
+    "id": "doc-292",
+    "title": "Get last messages",
+    "path": "Extensions > Calls > Get last messages",
+    "url": "https://docs.blip.ai/#get-last-messages"
+  },
+  {
+    "id": "doc-293",
+    "title": "Get logged messages",
+    "path": "Extensions > Calls > Get logged messages",
+    "url": "https://docs.blip.ai/#get-logged-messages"
+  },
+  {
+    "id": "doc-294",
+    "title": "Get logged notifications",
+    "path": "Extensions > Calls > Get logged notifications",
+    "url": "https://docs.blip.ai/#get-logged-notifications"
+  },
+  {
+    "id": "doc-295",
+    "title": "Get notifications of a message",
+    "path": "Extensions > Calls > Get notifications of a message",
+    "url": "https://docs.blip.ai/#get-notifications-of-a-message"
+  },
+  {
+    "id": "doc-296",
+    "title": "Toggle message and notification logs",
+    "path": "Extensions > Calls > Toggle message and notification logs",
+    "url": "https://docs.blip.ai/#toggle-message-and-notification-logs"
+  },
+  {
+    "id": "doc-297",
+    "title": "Click Tracker",
+    "path": "Extensions > Click Tracker",
+    "url": "https://docs.blip.ai/#click-tracker"
+  },
+  {
+    "id": "doc-298",
+    "title": "Command Structure",
+    "path": "Extensions > Click Tracker > Command Structure",
+    "url": "https://docs.blip.ai/#command-structure"
+  },
+  {
+    "id": "doc-299",
+    "title": "Entrypoint Encode Request",
+    "path": "Extensions > Click Tracker > Entrypoint Encode Request",
+    "url": "https://docs.blip.ai/#entrypoint-encode-request"
+  },
+  {
+    "id": "doc-300",
+    "title": "Response Resource",
+    "path": "Extensions > Click Tracker > Response Resource",
+    "url": "https://docs.blip.ai/#response-resource"
+  },
+  {
+    "id": "doc-301",
+    "title": "Chatbot profile",
+    "path": "Extensions > Chatbot profile",
+    "url": "https://docs.blip.ai/#chatbot-profile"
+  },
+  {
+    "id": "doc-302",
+    "title": "Delete a profile property",
+    "path": "Extensions > Chatbot profile > Delete a profile property",
+    "url": "https://docs.blip.ai/#delete-a-profile-property"
+  },
+  {
+    "id": "doc-303",
+    "title": "Get profile properties",
+    "path": "Extensions > Chatbot profile > Get profile properties",
+    "url": "https://docs.blip.ai/#get-profile-properties"
+  },
+  {
+    "id": "doc-304",
+    "title": "Get profile properties messages",
+    "path": "Extensions > Chatbot profile > Get profile properties messages",
+    "url": "https://docs.blip.ai/#get-profile-properties-messages"
+  },
+  {
+    "id": "doc-305",
+    "title": "Set a start message",
+    "path": "Extensions > Chatbot profile > Set a start message",
+    "url": "https://docs.blip.ai/#set-a-start-message"
+  },
+  {
+    "id": "doc-306",
+    "title": "Set start button",
+    "path": "Extensions > Chatbot profile > Set start button",
+    "url": "https://docs.blip.ai/#set-start-button"
+  },
+  {
+    "id": "doc-307",
+    "title": "Set complex persistent menu",
+    "path": "Extensions > Chatbot profile > Set complex persistent menu",
+    "url": "https://docs.blip.ai/#set-complex-persistent-menu"
+  },
+  {
+    "id": "doc-308",
+    "title": "Set Greeting Message",
+    "path": "Extensions > Chatbot profile > Set Greeting Message",
+    "url": "https://docs.blip.ai/#set-greeting-message"
+  },
+  {
+    "id": "doc-309",
+    "title": "Set simple persistent menu",
+    "path": "Extensions > Chatbot profile > Set simple persistent menu",
+    "url": "https://docs.blip.ai/#set-simple-persistent-menu"
+  },
+  {
+    "id": "doc-310",
+    "title": "Contacts",
+    "path": "Extensions > Contacts",
+    "url": "https://docs.blip.ai/#contacts"
+  },
+  {
+    "id": "doc-311",
+    "title": "Message variable replacement",
+    "path": "Extensions > Contacts > Message variable replacement",
+    "url": "https://docs.blip.ai/#message-variable-replacement"
+  },
+  {
+    "id": "doc-312",
+    "title": "Add a contact",
+    "path": "Extensions > Contacts > Add a contact",
+    "url": "https://docs.blip.ai/#add-a-contact"
+  },
+  {
+    "id": "doc-313",
+    "title": "Update a contact",
+    "path": "Extensions > Contacts > Update a contact",
+    "url": "https://docs.blip.ai/#update-a-contact"
+  },
+  {
+    "id": "doc-314",
+    "title": "Add a comment",
+    "path": "Extensions > Contacts > Add a comment",
+    "url": "https://docs.blip.ai/#add-a-comment"
+  },
+  {
+    "id": "doc-315",
+    "title": "Delete a comment",
+    "path": "Extensions > Contacts > Delete a comment",
+    "url": "https://docs.blip.ai/#delete-a-comment"
+  },
+  {
+    "id": "doc-316",
+    "title": "Get comments",
+    "path": "Extensions > Contacts > Get comments",
+    "url": "https://docs.blip.ai/#get-comments"
+  },
+  {
+    "id": "doc-317",
+    "title": "Get contact",
+    "path": "Extensions > Contacts > Get contact",
+    "url": "https://docs.blip.ai/#get-contact"
+  },
+  {
+    "id": "doc-318",
+    "title": "Get contacts",
+    "path": "Extensions > Contacts > Get contacts",
+    "url": "https://docs.blip.ai/#get-contacts"
+  },
+  {
+    "id": "doc-319",
+    "title": "StartsWith",
+    "path": "Extensions > Contacts > Get contacts > StartsWith",
+    "url": "https://docs.blip.ai/#section-318"
+  },
+  {
+    "id": "doc-320",
+    "title": "Equals",
+    "path": "Extensions > Contacts > Get contacts > Equals",
+    "url": "https://docs.blip.ai/#section-319"
+  },
+  {
+    "id": "doc-321",
+    "title": "Substringof",
+    "path": "Extensions > Contacts > Get contacts > Substringof",
+    "url": "https://docs.blip.ai/#section-320"
+  },
+  {
+    "id": "doc-322",
+    "title": "Less than or equal",
+    "path": "Extensions > Contacts > Get contacts > Less than or equal",
+    "url": "https://docs.blip.ai/#section-321"
+  },
+  {
+    "id": "doc-323",
+    "title": "Greater than or equal",
+    "path": "Extensions > Contacts > Get contacts > Greater than or equal",
+    "url": "https://docs.blip.ai/#section-322"
+  },
+  {
+    "id": "doc-324",
+    "title": "Send message with contact name",
+    "path": "Extensions > Contacts > Send message with contact name",
+    "url": "https://docs.blip.ai/#send-message-with-contact-name"
+  },
+  {
+    "id": "doc-325",
+    "title": "Copilot",
+    "path": "Extensions > Copilot",
+    "url": "https://docs.blip.ai/#copilot"
+  },
+  {
+    "id": "doc-326",
+    "title": "Export Combined Report",
+    "path": "Extensions > Copilot > Export Combined Report",
+    "url": "https://docs.blip.ai/#export-combined-report"
+  },
+  {
+    "id": "doc-327",
+    "title": "Endpoint",
+    "path": "Extensions > Copilot > Endpoint",
+    "url": "https://docs.blip.ai/#endpoint"
+  },
+  {
+    "id": "doc-328",
+    "title": "Get Summary Report",
+    "path": "Extensions > Copilot > Get Summary Report",
+    "url": "https://docs.blip.ai/#get-summary-report"
+  },
+  {
+    "id": "doc-329",
+    "title": "Endpoint",
+    "path": "Extensions > Copilot > Endpoint",
+    "url": "https://docs.blip.ai/#endpoint-2"
+  },
+  {
+    "id": "doc-330",
+    "title": "Get Summary Consolidated Report",
+    "path": "Extensions > Copilot > Get Summary Consolidated Report",
+    "url": "https://docs.blip.ai/#get-summary-consolidated-report"
+  },
+  {
+    "id": "doc-331",
+    "title": "Endpoint",
+    "path": "Extensions > Copilot > Endpoint",
+    "url": "https://docs.blip.ai/#endpoint-3"
+  },
+  {
+    "id": "doc-332",
+    "title": "Get Transcription Report",
+    "path": "Extensions > Copilot > Get Transcription Report",
+    "url": "https://docs.blip.ai/#get-transcription-report"
+  },
+  {
+    "id": "doc-333",
+    "title": "Endpoint",
+    "path": "Extensions > Copilot > Endpoint",
+    "url": "https://docs.blip.ai/#endpoint-4"
+  },
+  {
+    "id": "doc-334",
+    "title": "Get Suggestion Report",
+    "path": "Extensions > Copilot > Get Suggestion Report",
+    "url": "https://docs.blip.ai/#get-suggestion-report"
+  },
+  {
+    "id": "doc-335",
+    "title": "Endpoint",
+    "path": "Extensions > Copilot > Endpoint",
+    "url": "https://docs.blip.ai/#endpoint-5"
+  },
+  {
+    "id": "doc-336",
+    "title": "Desk",
+    "path": "Extensions > Desk",
+    "url": "https://docs.blip.ai/#desk"
+  },
+  {
+    "id": "doc-337",
+    "title": "Add new agents",
+    "path": "Extensions > Desk > Add new agents",
+    "url": "https://docs.blip.ai/#add-new-agents"
+  },
+  {
+    "id": "doc-338",
+    "title": "Add custom replies to a category",
+    "path": "Extensions > Desk > Add custom replies to a category",
+    "url": "https://docs.blip.ai/#add-custom-replies-to-a-category"
+  },
+  {
+    "id": "doc-339",
+    "title": "Add ticket tags",
+    "path": "Extensions > Desk > Add ticket tags",
+    "url": "https://docs.blip.ai/#add-ticket-tags"
+  },
+  {
+    "id": "doc-340",
+    "title": "Get tags",
+    "path": "Extensions > Desk > Get tags",
+    "url": "https://docs.blip.ai/#get-tags"
+  },
+  {
+    "id": "doc-341",
+    "title": "Assign a ticket to an agent",
+    "path": "Extensions > Desk > Assign a ticket to an agent",
+    "url": "https://docs.blip.ai/#assign-a-ticket-to-an-agent"
+  },
+  {
+    "id": "doc-342",
+    "title": "Close a ticket as attendant",
+    "path": "Extensions > Desk > Close a ticket as attendant",
+    "url": "https://docs.blip.ai/#close-a-ticket-as-attendant"
+  },
+  {
+    "id": "doc-343",
+    "title": "Close a ticket as user",
+    "path": "Extensions > Desk > Close a ticket as user",
+    "url": "https://docs.blip.ai/#close-a-ticket-as-user"
+  },
+  {
+    "id": "doc-344",
+    "title": "Create a new ticket",
+    "path": "Extensions > Desk > Create a new ticket",
+    "url": "https://docs.blip.ai/#create-a-new-ticket"
+  },
+  {
+    "id": "doc-345",
+    "title": "Create a new ticket for an attendance",
+    "path": "Extensions > Desk > Create a new ticket for an attendance",
+    "url": "https://docs.blip.ai/#create-a-new-ticket-for-an-attendance"
+  },
+  {
+    "id": "doc-346",
+    "title": "Create a new ticket directly to an agent and team",
+    "path": "Extensions > Desk > Create a new ticket directly to an agent and team",
+    "url": "https://docs.blip.ai/#create-a-new-ticket-directly-to-an-agent-and-team"
+  },
+  {
+    "id": "doc-347",
+    "title": "Create an attendance queue",
+    "path": "Extensions > Desk > Create an attendance queue",
+    "url": "https://docs.blip.ai/#create-an-attendance-queue"
+  },
+  {
+    "id": "doc-348",
+    "title": "Create an attendance rule",
+    "path": "Extensions > Desk > Create an attendance rule",
+    "url": "https://docs.blip.ai/#create-an-attendance-rule"
+  },
+  {
+    "id": "doc-349",
+    "title": "Create an attendance priority rule",
+    "path": "Extensions > Desk > Create an attendance priority rule",
+    "url": "https://docs.blip.ai/#create-an-attendance-priority-rule"
+  },
+  {
+    "id": "doc-350",
+    "title": "Delete a custom reply category",
+    "path": "Extensions > Desk > Delete a custom reply category",
+    "url": "https://docs.blip.ai/#delete-a-custom-reply-category"
+  },
+  {
+    "id": "doc-351",
+    "title": "Delete a rule",
+    "path": "Extensions > Desk > Delete a rule",
+    "url": "https://docs.blip.ai/#delete-a-rule"
+  },
+  {
+    "id": "doc-352",
+    "title": "Delete a priority rule",
+    "path": "Extensions > Desk > Delete a priority rule",
+    "url": "https://docs.blip.ai/#delete-a-priority-rule"
+  },
+  {
+    "id": "doc-353",
+    "title": "Delete an agent",
+    "path": "Extensions > Desk > Delete an agent",
+    "url": "https://docs.blip.ai/#delete-an-agent"
+  },
+  {
+    "id": "doc-354",
+    "title": "Finishing a tickets previously closed by customer",
+    "path": "Extensions > Desk > Finishing a tickets previously closed by customer",
+    "url": "https://docs.blip.ai/#finishing-a-tickets-previously-closed-by-customer"
+  },
+  {
+    "id": "doc-355",
+    "title": "Forwarding received messages from a human agent to a final user",
+    "path": "Extensions > Desk > Forwarding received messages from a human agent to a final user",
+    "url": "https://docs.blip.ai/#forwarding-received-messages-from-a-human-agent-to-a-final-user"
+  },
+  {
+    "id": "doc-356",
+    "title": "Forwarding received messages to a human agent",
+    "path": "Extensions > Desk > Forwarding received messages to a human agent",
+    "url": "https://docs.blip.ai/#forwarding-received-messages-to-a-human-agent"
+  },
+  {
+    "id": "doc-357",
+    "title": "Get a custom reply category",
+    "path": "Extensions > Desk > Get a custom reply category",
+    "url": "https://docs.blip.ai/#get-a-custom-reply-category"
+  },
+  {
+    "id": "doc-358",
+    "title": "Get a report about agents",
+    "path": "Extensions > Desk > Get a report about agents",
+    "url": "https://docs.blip.ai/#get-a-report-about-agents"
+  },
+  {
+    "id": "doc-359",
+    "title": "Get a report about attendance time",
+    "path": "Extensions > Desk > Get a report about attendance time",
+    "url": "https://docs.blip.ai/#get-a-report-about-attendance-time"
+  },
+  {
+    "id": "doc-360",
+    "title": "Get a report about tags",
+    "path": "Extensions > Desk > Get a report about tags",
+    "url": "https://docs.blip.ai/#get-a-report-about-tags"
+  },
+  {
+    "id": "doc-361",
+    "title": "Get a report about teams",
+    "path": "Extensions > Desk > Get a report about teams",
+    "url": "https://docs.blip.ai/#get-a-report-about-teams"
+  },
+  {
+    "id": "doc-362",
+    "title": "Get a report about ticket timing",
+    "path": "Extensions > Desk > Get a report about ticket timing",
+    "url": "https://docs.blip.ai/#get-a-report-about-ticket-timing"
+  },
+  {
+    "id": "doc-363",
+    "title": "Get a report about tickets",
+    "path": "Extensions > Desk > Get a report about tickets",
+    "url": "https://docs.blip.ai/#get-a-report-about-tickets"
+  },
+  {
+    "id": "doc-364",
+    "title": "Get a attendanceQueue",
+    "path": "Extensions > Desk > Get a attendanceQueue",
+    "url": "https://docs.blip.ai/#get-a-attendancequeue"
+  },
+  {
+    "id": "doc-365",
+    "title": "Get a rule",
+    "path": "Extensions > Desk > Get a rule",
+    "url": "https://docs.blip.ai/#get-a-rule"
+  },
+  {
+    "id": "doc-366",
+    "title": "Get a priority rule",
+    "path": "Extensions > Desk > Get a priority rule",
+    "url": "https://docs.blip.ai/#get-a-priority-rule"
+  },
+  {
+    "id": "doc-367",
+    "title": "Get a ticket",
+    "path": "Extensions > Desk > Get a ticket",
+    "url": "https://docs.blip.ai/#get-a-ticket"
+  },
+  {
+    "id": "doc-368",
+    "title": "Get agents metrics",
+    "path": "Extensions > Desk > Get agents metrics",
+    "url": "https://docs.blip.ai/#get-agents-metrics"
+  },
+  {
+    "id": "doc-369",
+    "title": "Get agents productivity",
+    "path": "Extensions > Desk > Get agents productivity",
+    "url": "https://docs.blip.ai/#get-agents-productivity"
+  },
+  {
+    "id": "doc-370",
+    "title": "Get all active tickets",
+    "path": "Extensions > Desk > Get all active tickets",
+    "url": "https://docs.blip.ai/#get-all-active-tickets"
+  },
+  {
+    "id": "doc-371",
+    "title": "Get all bot's agents",
+    "path": "Extensions > Desk > Get all bot's agents",
+    "url": "https://docs.blip.ai/#get-all-bot-39-s-agents"
+  },
+  {
+    "id": "doc-372",
+    "title": "Get all closed tickets",
+    "path": "Extensions > Desk > Get all closed tickets",
+    "url": "https://docs.blip.ai/#get-all-closed-tickets"
+  },
+  {
+    "id": "doc-373",
+    "title": "Get all messages from a customer by a ticket",
+    "path": "Extensions > Desk > Get all messages from a customer by a ticket",
+    "url": "https://docs.blip.ai/#get-all-messages-from-a-customer-by-a-ticket"
+  },
+  {
+    "id": "doc-374",
+    "title": "Get all teams",
+    "path": "Extensions > Desk > Get all teams",
+    "url": "https://docs.blip.ai/#get-all-teams"
+  },
+  {
+    "id": "doc-375",
+    "title": "Get all tickets of a bot",
+    "path": "Extensions > Desk > Get all tickets of a bot",
+    "url": "https://docs.blip.ai/#get-all-tickets-of-a-bot"
+  },
+  {
+    "id": "doc-376",
+    "title": "Get attendance rules",
+    "path": "Extensions > Desk > Get attendance rules",
+    "url": "https://docs.blip.ai/#get-attendance-rules"
+  },
+  {
+    "id": "doc-377",
+    "title": "Get attendance priority rules",
+    "path": "Extensions > Desk > Get attendance priority rules",
+    "url": "https://docs.blip.ai/#get-attendance-priority-rules"
+  },
+  {
+    "id": "doc-378",
+    "title": "Get custom replies",
+    "path": "Extensions > Desk > Get custom replies",
+    "url": "https://docs.blip.ai/#get-custom-replies"
+  },
+  {
+    "id": "doc-379",
+    "title": "Get online agents",
+    "path": "Extensions > Desk > Get online agents",
+    "url": "https://docs.blip.ai/#get-online-agents"
+  },
+  {
+    "id": "doc-380",
+    "title": "Get open tickets metrics",
+    "path": "Extensions > Desk > Get open tickets metrics",
+    "url": "https://docs.blip.ai/#get-open-tickets-metrics"
+  },
+  {
+    "id": "doc-381",
+    "title": "Get teams metrics",
+    "path": "Extensions > Desk > Get teams metrics",
+    "url": "https://docs.blip.ai/#get-teams-metrics"
+  },
+  {
+    "id": "doc-382",
+    "title": "Get tickets metrics",
+    "path": "Extensions > Desk > Get tickets metrics",
+    "url": "https://docs.blip.ai/#get-tickets-metrics"
+  },
+  {
+    "id": "doc-383",
+    "title": "Get tickets counters",
+    "path": "Extensions > Desk > Get tickets counters",
+    "url": "https://docs.blip.ai/#get-tickets-counters"
+  },
+  {
+    "id": "doc-384",
+    "title": "Get tickets per hour",
+    "path": "Extensions > Desk > Get tickets per hour",
+    "url": "https://docs.blip.ai/#get-tickets-per-hour"
+  },
+  {
+    "id": "doc-385",
+    "title": "Get waiting tickets",
+    "path": "Extensions > Desk > Get waiting tickets",
+    "url": "https://docs.blip.ai/#get-waiting-tickets"
+  },
+  {
+    "id": "doc-386",
+    "title": "Get waiting tickets metrics",
+    "path": "Extensions > Desk > Get waiting tickets metrics",
+    "url": "https://docs.blip.ai/#get-waiting-tickets-metrics"
+  },
+  {
+    "id": "doc-387",
+    "title": "Handling the end of an attendance",
+    "path": "Extensions > Desk > Handling the end of an attendance",
+    "url": "https://docs.blip.ai/#handling-the-end-of-an-attendance"
+  },
+  {
+    "id": "doc-388",
+    "title": "Send attendance history by email",
+    "path": "Extensions > Desk > Send attendance history by email",
+    "url": "https://docs.blip.ai/#send-attendance-history-by-email"
+  },
+  {
+    "id": "doc-389",
+    "title": "Transfer a ticket to another team",
+    "path": "Extensions > Desk > Transfer a ticket to another team",
+    "url": "https://docs.blip.ai/#transfer-a-ticket-to-another-team"
+  },
+  {
+    "id": "doc-390",
+    "title": "Transfer a ticket directly to an agent and team",
+    "path": "Extensions > Desk > Transfer a ticket directly to an agent and team",
+    "url": "https://docs.blip.ai/#transfer-a-ticket-directly-to-an-agent-and-team"
+  },
+  {
+    "id": "doc-391",
+    "title": "Get tickets history metadata",
+    "path": "Extensions > Desk > Get tickets history metadata",
+    "url": "https://docs.blip.ai/#get-tickets-history-metadata"
+  },
+  {
+    "id": "doc-392",
+    "title": "Media",
+    "path": "Extensions > Media",
+    "url": "https://docs.blip.ai/#media"
+  },
+  {
+    "id": "doc-393",
+    "title": "Refresh a media expired link",
+    "path": "Extensions > Media > Refresh a media expired link",
+    "url": "https://docs.blip.ai/#refresh-a-media-expired-link"
+  },
+  {
+    "id": "doc-394",
+    "title": "Get Upload Token",
+    "path": "Extensions > Media > Get Upload Token",
+    "url": "https://docs.blip.ai/#get-upload-token"
+  },
+  {
+    "id": "doc-395",
+    "title": "Resources",
+    "path": "Extensions > Resources",
+    "url": "https://docs.blip.ai/#resources"
+  },
+  {
+    "id": "doc-396",
+    "title": "Add a media link resource",
+    "path": "Extensions > Resources > Add a media link resource",
+    "url": "https://docs.blip.ai/#add-a-media-link-resource"
+  },
+  {
+    "id": "doc-397",
+    "title": "Add a text/plain resource",
+    "path": "Extensions > Resources > Add a text/plain resource",
+    "url": "https://docs.blip.ai/#add-a-text-plain-resource"
+  },
+  {
+    "id": "doc-398",
+    "title": "Delete a specific resource",
+    "path": "Extensions > Resources > Delete a specific resource",
+    "url": "https://docs.blip.ai/#delete-a-specific-resource"
+  },
+  {
+    "id": "doc-399",
+    "title": "Get a specific resource",
+    "path": "Extensions > Resources > Get a specific resource",
+    "url": "https://docs.blip.ai/#get-a-specific-resource"
+  },
+  {
+    "id": "doc-400",
+    "title": "Get all Resources",
+    "path": "Extensions > Resources > Get all Resources",
+    "url": "https://docs.blip.ai/#get-all-resources"
+  },
+  {
+    "id": "doc-401",
+    "title": "Store a text/plain resource with replacement variable",
+    "path": "Extensions > Resources > Store a text/plain resource with replacement variable",
+    "url": "https://docs.blip.ai/#store-a-text-plain-resource-with-replacement-variable"
+  },
+  {
+    "id": "doc-402",
+    "title": "Schedule",
+    "path": "Extensions > Schedule",
+    "url": "https://docs.blip.ai/#schedule"
+  },
+  {
+    "id": "doc-403",
+    "title": "Cancel a scheduling",
+    "path": "Extensions > Schedule > Cancel a scheduling",
+    "url": "https://docs.blip.ai/#cancel-a-scheduling"
+  },
+  {
+    "id": "doc-404",
+    "title": "Create a scheduling",
+    "path": "Extensions > Schedule > Create a scheduling",
+    "url": "https://docs.blip.ai/#create-a-scheduling"
+  },
+  {
+    "id": "doc-405",
+    "title": "Get a scheduled message",
+    "path": "Extensions > Schedule > Get a scheduled message",
+    "url": "https://docs.blip.ai/#get-a-scheduled-message"
+  },
+  {
+    "id": "doc-406",
+    "title": "Get all schedules",
+    "path": "Extensions > Schedule > Get all schedules",
+    "url": "https://docs.blip.ai/#get-all-schedules"
+  },
+  {
+    "id": "doc-407",
+    "title": "Security",
+    "path": "Extensions > Security",
+    "url": "https://docs.blip.ai/#security"
+  },
+  {
+    "id": "doc-408",
+    "title": "Get a permission",
+    "path": "Extensions > Security > Get a permission",
+    "url": "https://docs.blip.ai/#get-a-permission"
+  },
+  {
+    "id": "doc-409",
+    "title": "Get all account keys",
+    "path": "Extensions > Security > Get all account keys",
+    "url": "https://docs.blip.ai/#get-all-account-keys"
+  },
+  {
+    "id": "doc-410",
+    "title": "Give permissions",
+    "path": "Extensions > Security > Give permissions",
+    "url": "https://docs.blip.ai/#give-permissions"
+  },
+  {
+    "id": "doc-411",
+    "title": "Revoke permissions",
+    "path": "Extensions > Security > Revoke permissions",
+    "url": "https://docs.blip.ai/#revoke-permissions"
+  },
+  {
+    "id": "doc-412",
+    "title": "Set an account key",
+    "path": "Extensions > Security > Set an account key",
+    "url": "https://docs.blip.ai/#set-an-account-key"
+  },
+  {
+    "id": "doc-413",
+    "title": "Payments (Stripe)",
+    "path": "Extensions > Payments (Stripe)",
+    "url": "https://docs.blip.ai/#payments-stripe"
+  },
+  {
+    "id": "doc-414",
+    "title": "Create a session",
+    "path": "Extensions > Payments (Stripe) > Create a session",
+    "url": "https://docs.blip.ai/#create-a-session"
+  },
+  {
+    "id": "doc-415",
+    "title": "Create a Payment Intent",
+    "path": "Extensions > Payments (Stripe) > Create a Payment Intent",
+    "url": "https://docs.blip.ai/#create-a-payment-intent"
+  },
+  {
+    "id": "doc-416",
+    "title": "Confirm Payment Intent",
+    "path": "Extensions > Payments (Stripe) > Confirm Payment Intent",
+    "url": "https://docs.blip.ai/#confirm-payment-intent"
+  },
+  {
+    "id": "doc-417",
+    "title": "Payment Methods",
+    "path": "Extensions > Payments (Stripe) > Payment Methods",
+    "url": "https://docs.blip.ai/#payment-methods"
+  },
+  {
+    "id": "doc-418",
+    "title": "Payment Intent History",
+    "path": "Extensions > Payments (Stripe) > Payment Intent History",
+    "url": "https://docs.blip.ai/#payment-intent-history"
+  },
+  {
+    "id": "doc-419",
+    "title": "Session History",
+    "path": "Extensions > Payments (Stripe) > Session History",
+    "url": "https://docs.blip.ai/#session-history"
+  },
+  {
+    "id": "doc-420",
+    "title": "Payment Intent Events",
+    "path": "Extensions > Payments (Stripe) > Payment Intent Events",
+    "url": "https://docs.blip.ai/#payment-intent-events"
+  },
+  {
+    "id": "doc-421",
+    "title": "Session Events",
+    "path": "Extensions > Payments (Stripe) > Session Events",
+    "url": "https://docs.blip.ai/#session-events"
+  },
+  {
+    "id": "doc-422",
+    "title": "Tunnel",
+    "path": "Extensions > Tunnel",
+    "url": "https://docs.blip.ai/#tunnel"
+  },
+  {
+    "id": "doc-423",
+    "title": "Creating Flow Bot(5 steps)",
+    "path": "Extensions > Tunnel > Creating Flow Bot(5 steps)",
+    "url": "https://docs.blip.ai/#creating-flow-bot-5-steps"
+  },
+  {
+    "id": "doc-424",
+    "title": "Get a tunnel info",
+    "path": "Extensions > Tunnel > Get a tunnel info",
+    "url": "https://docs.blip.ai/#get-a-tunnel-info"
+  },
+  {
+    "id": "doc-425",
+    "title": "Querying information",
+    "path": "Extensions > Tunnel > Querying information",
+    "url": "https://docs.blip.ai/#querying-information"
+  },
+  {
+    "id": "doc-426",
+    "title": "User info",
+    "path": "Extensions > User info",
+    "url": "https://docs.blip.ai/#user-info"
+  },
+  {
+    "id": "doc-427",
+    "title": "Create an alternative address",
+    "path": "Extensions > User info > Create an alternative address",
+    "url": "https://docs.blip.ai/#create-an-alternative-address"
+  },
+  {
+    "id": "doc-428",
+    "title": "Get client info (Messenger)",
+    "path": "Extensions > User info > Get client info (Messenger)",
+    "url": "https://docs.blip.ai/#get-client-info-messenger"
+  },
+  {
+    "id": "doc-429",
+    "title": "Get client info ( Telegram )",
+    "path": "Extensions > User info > Get client info ( Telegram )",
+    "url": "https://docs.blip.ai/#get-client-info-telegram"
+  },
+  {
+    "id": "doc-430",
+    "title": "Integrations",
+    "path": "Integrations",
+    "url": "https://docs.blip.ai/#integrations"
+  },
+  {
+    "id": "doc-431",
+    "title": "Blip Chat",
+    "path": "Integrations > Blip Chat",
+    "url": "https://docs.blip.ai/#blip-chat"
+  },
+  {
+    "id": "doc-432",
+    "title": "E-mail",
+    "path": "Integrations > E-mail",
+    "url": "https://docs.blip.ai/#e-mail"
+  },
+  {
+    "id": "doc-433",
+    "title": "Send e-mail",
+    "path": "Integrations > E-mail > Send e-mail",
+    "url": "https://docs.blip.ai/#send-e-mail"
+  },
+  {
+    "id": "doc-434",
+    "title": "Facebook",
+    "path": "Integrations > Facebook",
+    "url": "https://docs.blip.ai/#facebook"
+  },
+  {
+    "id": "doc-435",
+    "title": "Skype",
+    "path": "Integrations > Skype",
+    "url": "https://docs.blip.ai/#skype"
+  },
+  {
+    "id": "doc-436",
+    "title": "Take.io (SMS)",
+    "path": "Integrations > Take.io (SMS)",
+    "url": "https://docs.blip.ai/#take-io-sms"
+  },
+  {
+    "id": "doc-437",
+    "title": "Tangram (SMS)",
+    "path": "Integrations > Tangram (SMS)",
+    "url": "https://docs.blip.ai/#tangram-sms"
+  },
+  {
+    "id": "doc-438",
+    "title": "Telegram",
+    "path": "Integrations > Telegram",
+    "url": "https://docs.blip.ai/#telegram"
+  },
+  {
+    "id": "doc-439",
+    "title": "WhatsApp",
+    "path": "Integrations > WhatsApp",
+    "url": "https://docs.blip.ai/#whatsapp"
+  },
+  {
+    "id": "doc-440",
+    "title": "Sending a notification (active message)",
+    "path": "Integrations > WhatsApp > Sending a notification (active message)",
+    "url": "https://docs.blip.ai/#sending-a-notification-active-message"
+  },
+  {
+    "id": "doc-441",
+    "title": "Sending a welcome notification (Text)",
+    "path": "Integrations > WhatsApp > Sending a notification (active message) > Sending a welcome notification (Text)",
+    "url": "https://docs.blip.ai/#sending-a-welcome-notification-text"
+  }
+]

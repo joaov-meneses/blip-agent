@@ -1,0 +1,25 @@
+{
+  "$id": "96697bf9-5ff0-4568-865c-26216b6a9091",
+  "$typeOfContent": "",
+  "$description": "",
+  "$inputSchema": {
+    "type": "object",
+    "properties": {},
+    "required": []
+  },
+  "type": "ExecuteScriptV2",
+  "$title": "Track \"Exibicao\"",
+  "$invalid": false,
+  "settings": {
+    "function": "run",
+    "source": "async function run(routerKey, guid, stateName, blipUrl) {\n    try {\n        const commandsUrl = `${blipUrl}/commands`\n        const response = request.fetchAsync(commandsUrl, {\n            method: 'POST',\n            headers: {\n                'Authorization': routerKey,\n                'Content-Type': 'application/json'\n            },\n            body: JSON.stringify({\n                id: guid,\n                to: 'postmaster@analytics.msging.net',\n                method: 'set',\n                type: 'application/vnd.iris.eventTrack+json',\n                uri: '/event-track',\n                resource: {\n                    category: `${formatText(stateName)} exibicao`,\n                    action: 'Exibicao'\n                }\n            })\n        });\n\n        return true\n\n    } catch (e) {\n        return JSON.stringify({\n            success: false,\n            error: e.message\n        });\n    }\n}\n\nfunction formatText(text) {\n    return String(text || '')\n        .normalize('NFD')\n        .replace(/[\\u0300-\\u036f]/g, '')\n        .replace(/[^a-zA-Z0-9]+/g, ' ')\n        .replace(/\\s+/g, ' ')\n        .trim()\n        .toLowerCase()\n        .replace(/^./, function (char) {\n            return char.toUpperCase();\n        });\n}",
+    "inputVariables": [
+      "resource.routerKey",
+      "random.guid",
+      "state.name",
+      "resource.blipUrl"
+    ],
+    "outputVariable": "exhibitionTracking"
+  },
+  "conditions": []
+}

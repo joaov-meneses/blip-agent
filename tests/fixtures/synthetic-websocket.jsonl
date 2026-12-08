@@ -1,0 +1,2 @@
+{"connection":"synthetic-A","url":"wss://example.invalid/socket","timestamp":"2026-09-21T00:00:00Z","direction":"out","opcode":1,"action":"SYNTHETIC TEST ONLY","data":{"id":"test-1","to":"postmaster@msging.net","method":"get","uri":"/buckets"}}
+{"connection":"synthetic-A","url":"wss://example.invalid/socket","timestamp":"2026-09-21T00:00:01Z","direction":"in","opcode":1,"data":{"id":"test-1","method":"get","status":"success","resource":{"items":["not-real-data"]}}}

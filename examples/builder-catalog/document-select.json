@@ -1,0 +1,137 @@
+{
+  "action": {
+    "$id": "a19a3ad8-0a6d-4b75-913b-d41770ded3ee",
+    "$typeOfContent": "document-select",
+    "$description": "",
+    "$inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    },
+    "type": "SendMessage",
+    "settings": {
+      "id": "e014c029-9e74-4092-a8ae-03a93eacec95",
+      "type": "application/vnd.lime.collection+json",
+      "content": {
+        "itemType": "application/vnd.lime.document-select+json",
+        "items": [
+          {
+            "header": {
+              "type": "application/vnd.lime.media-link+json",
+              "value": {
+                "title": "First title",
+                "text": "First subtitle",
+                "type": "image/png",
+                "uri": "https://example.invalid/replace-before-use"
+              }
+            },
+            "options": [
+              {
+                "label": {
+                  "type": "text/plain",
+                  "value": "First option"
+                }
+              },
+              {
+                "label": {
+                  "type": "text/plain",
+                  "value": "Second option"
+                }
+              }
+            ]
+          },
+          {
+            "header": {
+              "type": "application/vnd.lime.media-link+json",
+              "value": {
+                "title": "Second title",
+                "text": "Second subtitle",
+                "type": "image/png",
+                "uri": "https://example.invalid/replace-before-use"
+              }
+            },
+            "options": [
+              {
+                "label": {
+                  "type": "text/plain",
+                  "value": "First option"
+                }
+              },
+              {
+                "label": {
+                  "type": "text/plain",
+                  "value": "Second option"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "$cardContent": {
+      "document": {
+        "id": "e014c029-9e74-4092-a8ae-03a93eacec95",
+        "type": "application/vnd.lime.collection+json",
+        "content": {
+          "itemType": "application/vnd.lime.document-select+json",
+          "items": [
+            {
+              "header": {
+                "type": "application/vnd.lime.media-link+json",
+                "value": {
+                  "title": "First title",
+                  "text": "First subtitle",
+                  "type": "image/png",
+                  "uri": "https://example.invalid/replace-before-use"
+                }
+              },
+              "options": [
+                {
+                  "label": {
+                    "type": "text/plain",
+                    "value": "First option"
+                  }
+                },
+                {
+                  "label": {
+                    "type": "text/plain",
+                    "value": "Second option"
+                  }
+                }
+              ]
+            },
+            {
+              "header": {
+                "type": "application/vnd.lime.media-link+json",
+                "value": {
+                  "title": "Second title",
+                  "text": "Second subtitle",
+                  "type": "image/png",
+                  "uri": "https://example.invalid/replace-before-use"
+                }
+              },
+              "options": [
+                {
+                  "label": {
+                    "type": "text/plain",
+                    "value": "First option"
+                  }
+                },
+                {
+                  "label": {
+                    "type": "text/plain",
+                    "value": "Second option"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "editable": true,
+      "deletable": true,
+      "position": "left"
+    }
+  },
+  "$invalid": false
+}

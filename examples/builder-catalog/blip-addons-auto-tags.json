@@ -1,0 +1,77 @@
+{
+  "source": "Blip Addons 1.3.9 - analise estatica local, 2026-10-06 UTC",
+  "idPrefix": "blip-tag-",
+  "canChangeBackground": false,
+  "tags": [
+    {
+      "label": "ExecuteScript",
+      "background": "#FF961E",
+      "isActive": true
+    },
+    {
+      "label": "ExecuteScriptV2",
+      "background": "#FFB74D",
+      "isActive": true
+    },
+    {
+      "label": "TrackEvent",
+      "background": "#61D36F",
+      "isActive": true
+    },
+    {
+      "label": "ManageList",
+      "background": "#1EDEFF",
+      "isActive": true
+    },
+    {
+      "label": "Redirect",
+      "background": "#1EA1FF",
+      "isActive": true
+    },
+    {
+      "label": "MergeContact",
+      "background": "#FF1E90",
+      "isActive": true
+    },
+    {
+      "label": "ProcessHttp",
+      "background": "#7762E3",
+      "isActive": true
+    },
+    {
+      "label": "SetVariable",
+      "background": "#FF4A1E",
+      "isActive": true
+    },
+    {
+      "label": "ProcessCommand",
+      "background": "#FC91AE",
+      "isActive": true
+    },
+    {
+      "label": "ProcessContentAssistant",
+      "background": "#6B6B6B",
+      "isActive": true
+    },
+    {
+      "label": "UserInput",
+      "background": "#000000",
+      "isActive": true
+    },
+    {
+      "label": "SendMessage",
+      "background": "#EE82EE",
+      "isActive": true
+    },
+    {
+      "label": "ForwardMessageToDesk",
+      "background": "#8AAC44",
+      "isActive": true
+    },
+    {
+      "label": "ForwardToDesk",
+      "background": "#5c9e70",
+      "isActive": true
+    }
+  ]
+}

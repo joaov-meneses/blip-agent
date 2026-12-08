@@ -1,0 +1,47 @@
+{
+  "action": {
+    "$id": "e6f88eb2-a61a-49b1-b78a-d8dd6acb2e65",
+    "$typeOfContent": "ask-location",
+    "$description": "",
+    "$inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    },
+    "type": "SendMessage",
+    "settings": {
+      "id": "9f88ce8b-a1f1-4aa0-b5f1-b1cf3659da69",
+      "type": "application/vnd.lime.input+json",
+      "content": {
+        "label": {
+          "type": "text/plain",
+          "value": "Please share your location"
+        },
+        "validation": {
+          "rule": "type",
+          "type": "application/vnd.lime.location+json"
+        }
+      }
+    },
+    "$cardContent": {
+      "document": {
+        "id": "9f88ce8b-a1f1-4aa0-b5f1-b1cf3659da69",
+        "type": "application/vnd.lime.input+json",
+        "content": {
+          "label": {
+            "type": "text/plain",
+            "value": "Please share your location"
+          },
+          "validation": {
+            "rule": "type",
+            "type": "application/vnd.lime.location+json"
+          }
+        }
+      },
+      "editable": true,
+      "deletable": true,
+      "position": "left"
+    }
+  },
+  "$invalid": false
+}

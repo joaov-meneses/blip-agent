@@ -1,0 +1,19 @@
+{
+  "action": {
+    "$id": "bbcb6449-7db7-4ae9-bc73-0e52ad12b435",
+    "$typeOfContent": "raw-content",
+    "$description": "",
+    "$inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    },
+    "type": "SendRawMessage",
+    "settings": {
+      "metadata": {},
+      "type": "text/plain",
+      "rawContent": "{{labScriptResult}}"
+    }
+  },
+  "$invalid": false
+}

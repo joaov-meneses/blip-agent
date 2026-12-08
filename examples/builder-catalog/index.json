@@ -1,0 +1,160 @@
+{
+  "evidence": "observed-ui + validated-api",
+  "examples_are_incomplete": true,
+  "items": [
+    {
+      "file": "ask-location.json",
+      "kind": "ask-location",
+      "action": "SendMessage",
+      "settings_fields": [
+        "id",
+        "type",
+        "content"
+      ]
+    },
+    {
+      "file": "chat-state.json",
+      "kind": "chat-state",
+      "action": "SendMessage",
+      "settings_fields": [
+        "id",
+        "type",
+        "content"
+      ]
+    },
+    {
+      "file": "document-select.json",
+      "kind": "document-select",
+      "action": "SendMessage",
+      "settings_fields": [
+        "id",
+        "type",
+        "content"
+      ]
+    },
+    {
+      "file": "http-content.json",
+      "kind": "http-content",
+      "action": "SendMessageFromHttp",
+      "settings_fields": [
+        "headers",
+        "$builderType",
+        "type",
+        "uri",
+        "metadata"
+      ]
+    },
+    {
+      "file": "human-block.json",
+      "kind": "special-block",
+      "action": null,
+      "settings_fields": []
+    },
+    {
+      "file": "media-audio.json",
+      "kind": "media-audio",
+      "action": "SendMessage",
+      "settings_fields": [
+        "id",
+        "type",
+        "content"
+      ]
+    },
+    {
+      "file": "media-document.json",
+      "kind": "media-document",
+      "action": "SendMessage",
+      "settings_fields": [
+        "id",
+        "type",
+        "content"
+      ]
+    },
+    {
+      "file": "media-sticker.json",
+      "kind": "media-sticker",
+      "action": "SendMessage",
+      "settings_fields": [
+        "id",
+        "type",
+        "content"
+      ]
+    },
+    {
+      "file": "media-video.json",
+      "kind": "media-video",
+      "action": "SendMessage",
+      "settings_fields": [
+        "id",
+        "type",
+        "content"
+      ]
+    },
+    {
+      "file": "media.json",
+      "kind": "media",
+      "action": "SendMessage",
+      "settings_fields": [
+        "id",
+        "type",
+        "content"
+      ]
+    },
+    {
+      "file": "raw-content.json",
+      "kind": "raw-content",
+      "action": "SendRawMessage",
+      "settings_fields": [
+        "metadata",
+        "type",
+        "rawContent"
+      ]
+    },
+    {
+      "file": "select-immediate.json",
+      "kind": "select-immediate",
+      "action": "SendMessage",
+      "settings_fields": [
+        "id",
+        "type",
+        "content"
+      ]
+    },
+    {
+      "file": "select.json",
+      "kind": "select",
+      "action": "SendMessage",
+      "settings_fields": [
+        "id",
+        "type",
+        "content"
+      ]
+    },
+    {
+      "file": "send-location.json",
+      "kind": "send-location",
+      "action": "SendMessage",
+      "settings_fields": [
+        "id",
+        "type",
+        "content"
+      ]
+    },
+    {
+      "file": "subflow-block.json",
+      "kind": "special-block",
+      "action": null,
+      "settings_fields": []
+    },
+    {
+      "file": "web-link.json",
+      "kind": "web-link",
+      "action": "SendMessage",
+      "settings_fields": [
+        "id",
+        "type",
+        "content"
+      ]
+    }
+  ]
+}

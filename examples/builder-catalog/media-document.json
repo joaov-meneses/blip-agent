@@ -1,0 +1,37 @@
+{
+  "action": {
+    "$id": "e2b9006a-7c6f-40dd-9e3a-ef3b47a9dfc2",
+    "$typeOfContent": "media-document",
+    "$description": "",
+    "$inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    },
+    "type": "SendMessage",
+    "settings": {
+      "id": "1f74339b-458c-414f-baa3-40dee5292ab1",
+      "type": "application/vnd.lime.media-link+json",
+      "content": {
+        "title": "pdf_open_parameters.pdf",
+        "type": "application/pdf",
+        "uri": "https://example.invalid/replace-before-use"
+      }
+    },
+    "$cardContent": {
+      "document": {
+        "id": "1f74339b-458c-414f-baa3-40dee5292ab1",
+        "type": "application/vnd.lime.media-link+json",
+        "content": {
+          "title": "pdf_open_parameters.pdf",
+          "type": "application/pdf",
+          "uri": "https://example.invalid/replace-before-use"
+        }
+      },
+      "editable": true,
+      "deletable": true,
+      "position": "left"
+    }
+  },
+  "$invalid": false
+}

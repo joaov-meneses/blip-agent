@@ -1,0 +1,155 @@
+{
+  "evidence": "validated-api",
+  "counting": "Action slots and content.action only; excludes mirrored $cardContent and global actions",
+  "exports": 14,
+  "blocks": 319,
+  "node_fields": {
+    "$afterStateChangedActions": 2,
+    "$conditionOutputs": 319,
+    "$contentActions": 319,
+    "$defaultOutput": 319,
+    "$enteringCustomActions": 319,
+    "$imageUri": 25,
+    "$inputSuggestions": 319,
+    "$invalid": 319,
+    "$invalidContentActions": 319,
+    "$invalidCustomActions": 319,
+    "$invalidOutputs": 319,
+    "$leavingCustomActions": 319,
+    "$localCustomActions": 254,
+    "$position": 319,
+    "$tags": 319,
+    "$title": 319,
+    "$whiteWallIntegration": 1,
+    "addonsSettings": 14,
+    "deskStateVersion": 2,
+    "id": 319,
+    "invalidOutputs": 2,
+    "isAiGenerated": 286,
+    "root": 299,
+    "shortNameOfSubflow": 25
+  },
+  "actions": {
+    "ExecuteScript": {
+      "count": 165,
+      "settings_fields": [
+        "LocalTimeZoneEnabled",
+        "function",
+        "inputVariables",
+        "outputVariable",
+        "source"
+      ]
+    },
+    "ExecuteScriptV2": {
+      "count": 219,
+      "settings_fields": [
+        "function",
+        "inputVariables",
+        "outputVariable",
+        "source"
+      ]
+    },
+    "ForwardToDesk": {
+      "count": 2,
+      "settings_fields": []
+    },
+    "LeavingFromDesk": {
+      "count": 2,
+      "settings_fields": []
+    },
+    "MergeContact": {
+      "count": 100,
+      "settings_fields": [
+        "email",
+        "extras",
+        "subflowDefaultAction"
+      ]
+    },
+    "ProcessCommand": {
+      "count": 6,
+      "settings_fields": [
+        "from",
+        "method",
+        "resource",
+        "to",
+        "type",
+        "uri",
+        "variable"
+      ]
+    },
+    "ProcessHttp": {
+      "count": 43,
+      "settings_fields": [
+        "body",
+        "headers",
+        "method",
+        "responseBodyVariable",
+        "responseStatusVariable",
+        "uri"
+      ]
+    },
+    "Redirect": {
+      "count": 60,
+      "settings_fields": [
+        "address",
+        "context"
+      ]
+    },
+    "SendMessage": {
+      "count": 226,
+      "settings_fields": [
+        "content",
+        "id",
+        "metadata",
+        "type"
+      ]
+    },
+    "SendRawMessage": {
+      "count": 5,
+      "settings_fields": [
+        "metadata",
+        "rawContent",
+        "type"
+      ]
+    },
+    "SetVariable": {
+      "count": 167,
+      "settings_fields": [
+        "expiration",
+        "value",
+        "variable"
+      ]
+    },
+    "TrackEvent": {
+      "count": 183,
+      "settings_fields": [
+        "action",
+        "category",
+        "extras",
+        "subflowDefaultAction"
+      ]
+    }
+  },
+  "message_mime_types": {
+    "application/vnd.lime.chatstate+json": 115,
+    "text/plain": 78,
+    "application/vnd.lime.select+json": 32,
+    "application/json": 4,
+    "application/vnd.lime.media-link+json": 2
+  },
+  "condition_sources": {
+    "context": 320,
+    "input": 181
+  },
+  "condition_comparisons": {
+    "exists": 168,
+    "equals": 270,
+    "greaterThanOrEquals": 2,
+    "notExists": 18,
+    "greaterThan": 1,
+    "contains": 8,
+    "notEquals": 34
+  },
+  "referenced_subflows_count": 25,
+  "subflow_contents_included": false
+}

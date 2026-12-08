@@ -1,0 +1,55 @@
+{
+  "action": {
+    "$id": "a4e0522c-bb4f-4e21-a69d-533b91e7fdfb",
+    "$typeOfContent": "select",
+    "$description": "",
+    "$inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    },
+    "type": "SendMessage",
+    "settings": {
+      "id": "ca736507-ff84-4d19-b25b-0d50da490a4e",
+      "type": "application/vnd.lime.select+json",
+      "content": {
+        "text": "Select text",
+        "options": [
+          {
+            "text": "First option"
+          },
+          {
+            "text": "Second option"
+          },
+          {
+            "text": "Third option"
+          }
+        ]
+      }
+    },
+    "$cardContent": {
+      "document": {
+        "id": "ca736507-ff84-4d19-b25b-0d50da490a4e",
+        "type": "application/vnd.lime.select+json",
+        "content": {
+          "text": "Select text",
+          "options": [
+            {
+              "text": "First option"
+            },
+            {
+              "text": "Second option"
+            },
+            {
+              "text": "Third option"
+            }
+          ]
+        }
+      },
+      "editable": true,
+      "deletable": true,
+      "position": "left"
+    }
+  },
+  "$invalid": false
+}

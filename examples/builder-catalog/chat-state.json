@@ -1,0 +1,35 @@
+{
+  "action": {
+    "$id": "2be19a48-9785-4077-980c-136ba7d7bd5e",
+    "$typeOfContent": "chat-state",
+    "$description": "",
+    "$inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    },
+    "type": "SendMessage",
+    "settings": {
+      "id": "562ff12d-954a-4c07-b3d7-5f01d986b2f4",
+      "type": "application/vnd.lime.chatstate+json",
+      "content": {
+        "state": "composing",
+        "interval": 1000
+      }
+    },
+    "$cardContent": {
+      "document": {
+        "id": "562ff12d-954a-4c07-b3d7-5f01d986b2f4",
+        "type": "application/vnd.lime.chatstate+json",
+        "content": {
+          "state": "composing",
+          "interval": 1000
+        }
+      },
+      "editable": true,
+      "deletable": true,
+      "position": "left"
+    }
+  },
+  "$invalid": false
+}

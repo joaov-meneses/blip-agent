@@ -1,0 +1,48 @@
+# Dados, credenciais, exports e capturas locais
+/.local/
+/Docs/
+/clients/
+/client-data/
+/deliverables/
+/output/
+/outputs/
+/tmp/
+/config/*
+!/config/environments.example.json
+/.aws/
+/.codex/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.har
+*.pcap
+*.pcapng
+*.postman_collection.json
+*.postman_environment.json
+
+# Notas, pesquisas e ocorrências operacionais de contas reais
+/knowledge/observations/*
+!/knowledge/observations/analytics-by-tab.json
+!/knowledge/observations/builder-schema-inventory.json
+/knowledge/research/
+/knowledge/postman/
+/knowledge/raw/
+/knowledge/docs/index.json
+/knowledge/docs/manifest.json
+/knowledge/docs/sections/
+/knowledge/search.sqlite3*
+
+# Caches e dependências
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+
+
+# Exports e scripts operacionais ficam no espaço privado de cada projeto
+/examples/flows/*
+!/examples/flows/demo-builder.json

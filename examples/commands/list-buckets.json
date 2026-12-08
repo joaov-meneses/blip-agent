@@ -1,0 +1,5 @@
+{
+  "to": "postmaster@msging.net",
+  "method": "get",
+  "uri": "/buckets"
+}

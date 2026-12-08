@@ -1,0 +1,1730 @@
+{
+  "evidence": "observed-network",
+  "note": "Request labels determine windows; background traffic is not proof of causality. Shapes are samples, never replay payloads. No bot-key replay performed.",
+  "tabs": {
+    "dashboard": {
+      "actions": [
+        "analytics-dashboard-reload"
+      ],
+      "operations": [
+        {
+          "action": "analytics-dashboard-reload",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/metrics/recurrence?startDate=<date>&endDate=<date>&take=10",
+          "request_type": null,
+          "response_type": "application/vnd.iris.analytics.metric-identities-recurrence+json",
+          "request_shape": {},
+          "response_shape": {
+            "intervalStart": "<string>",
+            "intervalEnd": "<string>",
+            "recurrentIdentitiesCount": "<number>",
+            "recurrentIdentitiesRate": "<number>",
+            "recurrentIdentitiesCountVariation": "<number>",
+            "recurrenceByDomain": [],
+            "mostRecurrentIdentities": []
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:20:20.520744+00:00",
+          "first_request_sequence": 593
+        },
+        {
+          "action": "analytics-dashboard-reload",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/metrics/messages?startDate=<date>&endDate=<date>",
+          "request_type": null,
+          "response_type": "application/vnd.iris.analytics.message-metrics+json",
+          "request_shape": {},
+          "response_shape": {
+            "intervalStart": "<string>",
+            "intervalEnd": "<string>",
+            "sentMessages": "<number>",
+            "receivedMessages": "<number>",
+            "totalMessages": "<number>",
+            "activeMessages": "<number>",
+            "sentRate": "<number>",
+            "receivedRate": "<number>",
+            "averageSentMessagesByContact": "<number>",
+            "averageReceivedMessagesByContact": "<number>",
+            "dailyMetrics": [
+              {
+                "date": "<string>",
+                "sentMessages": "<number>",
+                "receivedMessages": "<number>"
+              }
+            ],
+            "activeMessagesByDomain": [],
+            "previousPeriodDiff": {
+              "sentMessagesVariation": "<number>",
+              "receivedMessagesVariation": "<number>",
+              "totalMessagesVariation": "<number>",
+              "activeMessagesVariation": "<number>",
+              "averageSentMessagesByContactVariation": "<number>",
+              "averageReceivedMessagesByContactVariation": "<number>",
+              "activeMessagesVariationByDomain": []
+            }
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:20:20.520852+00:00",
+          "first_request_sequence": 594
+        },
+        {
+          "action": "analytics-dashboard-reload",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/flowmetrics?startDate=<date>&endDate=<date>",
+          "request_type": null,
+          "response_type": "application/vnd.iris.analytics.flow-metrics-indicators+json",
+          "request_shape": {},
+          "response_shape": {
+            "intervalStart": "<string>",
+            "intervalEnd": "<string>",
+            "usersInException": "<number>",
+            "exceptionUsersRate": "<number>",
+            "usersInAttendance": "<number>",
+            "attendanceUsersRate": "<number>",
+            "usersRetention": "<number>",
+            "retentionUsersRate": "<number>",
+            "totalUsers": "<number>",
+            "flowMetricsPreviousPeriodDiff": {
+              "UsersInExceptionVariation": "<number>",
+              "UsersInAttendanceVariation": "<number>",
+              "UsersRetentionVariation": "<number>",
+              "TotalUsersVariation": "<number>"
+            }
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:20:20.520934+00:00",
+          "first_request_sequence": 595
+        },
+        {
+          "action": "analytics-dashboard-reload",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/blocks/fallback?startDate=<date>&endDate=<date>&take=10",
+          "request_type": null,
+          "response_type": "application/vnd.lime.collection+json",
+          "request_shape": {},
+          "response_shape": {
+            "total": "<number>",
+            "itemType": "<string>",
+            "items": [
+              {
+                "count": "<number>",
+                "blockName": "<string>",
+                "blockId": "<string>",
+                "listType": "<string>"
+              }
+            ]
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:20:20.520979+00:00",
+          "first_request_sequence": 596
+        },
+        {
+          "action": "analytics-dashboard-reload",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/blocks/desk?startDate=<date>&endDate=<date>&take=10",
+          "request_type": null,
+          "response_type": "application/vnd.lime.collection+json",
+          "request_shape": {},
+          "response_shape": {
+            "itemType": "<string>",
+            "items": []
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:20:20.521017+00:00",
+          "first_request_sequence": 597
+        },
+        {
+          "action": "analytics-dashboard-reload",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/metrics/engaged-identity/D?startDate=<date>&endDate=<date>",
+          "request_type": null,
+          "response_type": "application/vnd.lime.collection+json",
+          "request_shape": {},
+          "response_shape": {
+            "total": "<number>",
+            "itemType": "<string>",
+            "items": [
+              {
+                "intervalStart": "<string>",
+                "intervalEnd": "<string>",
+                "count": "<number>"
+              }
+            ]
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:20:20.521050+00:00",
+          "first_request_sequence": 598
+        },
+        {
+          "action": "analytics-dashboard-reload",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/metrics/active-identity/D?startDate=<date>&endDate=<date>",
+          "request_type": null,
+          "response_type": "application/vnd.lime.collection+json",
+          "request_shape": {},
+          "response_shape": {
+            "total": "<number>",
+            "itemType": "<string>",
+            "items": [
+              {
+                "intervalStart": "<string>",
+                "intervalEnd": "<string>",
+                "count": "<number>"
+              }
+            ]
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:20:20.521082+00:00",
+          "first_request_sequence": 599
+        },
+        {
+          "action": "analytics-dashboard-reload",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/metrics/engaged-identity-quantity?startDate=<date>&endDate=<date>",
+          "request_type": null,
+          "response_type": "application/vnd.iris.analytics.metric-indicators+json",
+          "request_shape": {},
+          "response_shape": {
+            "intervalStart": "<string>",
+            "intervalEnd": "<string>",
+            "count": "<number>"
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:20:20.521117+00:00",
+          "first_request_sequence": 600
+        },
+        {
+          "action": "analytics-dashboard-reload",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/metrics/active-identity-quantity?startDate=<date>&endDate=<date>",
+          "request_type": null,
+          "response_type": "application/vnd.iris.analytics.metric-indicators+json",
+          "request_shape": {},
+          "response_shape": {
+            "intervalStart": "<string>",
+            "intervalEnd": "<string>",
+            "count": "<number>"
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:20:20.521149+00:00",
+          "first_request_sequence": 601
+        },
+        {
+          "action": "analytics-dashboard-reload",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/metrics/engaged-identity-quantity?startDate=<date>&endDate=<date>",
+          "request_type": null,
+          "response_type": "application/vnd.iris.analytics.metric-indicators+json",
+          "request_shape": {},
+          "response_shape": {
+            "intervalStart": "<string>",
+            "intervalEnd": "<string>",
+            "count": "<number>"
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:20:20.521187+00:00",
+          "first_request_sequence": 602
+        },
+        {
+          "action": "analytics-dashboard-reload",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/metrics/active-identity-quantity?startDate=<date>&endDate=<date>",
+          "request_type": null,
+          "response_type": "application/vnd.iris.analytics.metric-indicators+json",
+          "request_shape": {},
+          "response_shape": {
+            "intervalStart": "<string>",
+            "intervalEnd": "<string>",
+            "count": "<number>"
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:20:20.521407+00:00",
+          "first_request_sequence": 603
+        },
+        {
+          "action": "analytics-dashboard-reload",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/metrics/contacts-by-domain?startDate=<date>&endDate=<date>",
+          "request_type": null,
+          "response_type": "application/vnd.lime.collection+json",
+          "request_shape": {},
+          "response_shape": {
+            "total": "<number>",
+            "itemType": "<string>",
+            "items": [
+              {
+                "domain": "<string>",
+                "nonEngagedContacts": "<number>",
+                "engagedContacts": "<number>",
+                "engagementRate": "<number>",
+                "rejectionRate": "<number>"
+              }
+            ]
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:20:20.521587+00:00",
+          "first_request_sequence": 604
+        },
+        {
+          "action": "analytics-dashboard-reload",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/metrics/contacts-by-domain?startDate=<date>&endDate=<date>",
+          "request_type": null,
+          "response_type": "application/vnd.lime.collection+json",
+          "request_shape": {},
+          "response_shape": {
+            "total": "<number>",
+            "itemType": "<string>",
+            "items": [
+              {
+                "domain": "<string>",
+                "nonEngagedContacts": "<number>",
+                "engagedContacts": "<number>",
+                "engagementRate": "<number>",
+                "rejectionRate": "<number>"
+              }
+            ]
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:20:20.521687+00:00",
+          "first_request_sequence": 605
+        }
+      ],
+      "http": [
+        {
+          "action": "analytics-dashboard-reload",
+          "method": "GET",
+          "path": "/settings.json",
+          "query_keys": [
+            "nocache"
+          ],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        },
+        {
+          "action": "analytics-dashboard-reload",
+          "method": "GET",
+          "path": "/sdk/goals/{id}",
+          "query_keys": [],
+          "count": 4,
+          "statuses": {
+            "200": 4
+          }
+        },
+        {
+          "action": "analytics-dashboard-reload",
+          "method": "GET",
+          "path": "/sdk/evalx/{id}/contexts/{context}",
+          "query_keys": [],
+          "count": 6,
+          "statuses": {
+            "200": 6
+          }
+        },
+        {
+          "action": "analytics-dashboard-reload",
+          "method": "POST",
+          "path": "/events/bulk/{id}",
+          "query_keys": [],
+          "count": 5,
+          "statuses": {
+            "202": 5
+          }
+        },
+        {
+          "action": "analytics-dashboard-reload",
+          "method": "GET",
+          "path": "/take/portal-fragment-blip-status/ping",
+          "query_keys": [
+            "t"
+          ],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        }
+      ],
+      "markers": [
+        {
+          "action": "analytics-dashboard-reload",
+          "at": "<date>T03:20:13.467610+00:00"
+        }
+      ]
+    },
+    "activeMessages": {
+      "actions": [
+        "analytics-active-messages",
+        "analytics-active-migration",
+        "analytics-contract-open"
+      ],
+      "operations": [],
+      "http": [
+        {
+          "action": "analytics-active-messages",
+          "method": "GET",
+          "path": "/sdk/goals/{id}",
+          "query_keys": [],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        },
+        {
+          "action": "analytics-active-messages",
+          "method": "GET",
+          "path": "/sdk/evalx/{id}/contexts/{context}",
+          "query_keys": [],
+          "count": 2,
+          "statuses": {
+            "unmatched": 1,
+            "200": 1
+          }
+        },
+        {
+          "action": "analytics-active-messages",
+          "method": "POST",
+          "path": "/events/bulk/{id}",
+          "query_keys": [],
+          "count": 4,
+          "statuses": {
+            "202": 4
+          }
+        },
+        {
+          "action": "analytics-active-messages",
+          "method": "GET",
+          "path": "/take/portal-fragment-blip-status/ping",
+          "query_keys": [
+            "t"
+          ],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        },
+        {
+          "action": "analytics-active-migration",
+          "method": "GET",
+          "path": "/sdk/goals/{id}",
+          "query_keys": [],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        },
+        {
+          "action": "analytics-active-migration",
+          "method": "GET",
+          "path": "/sdk/evalx/{id}/contexts/{context}",
+          "query_keys": [],
+          "count": 2,
+          "statuses": {
+            "unmatched": 1,
+            "200": 1
+          }
+        },
+        {
+          "action": "analytics-active-migration",
+          "method": "POST",
+          "path": "/events/bulk/{id}",
+          "query_keys": [],
+          "count": 5,
+          "statuses": {
+            "202": 5
+          }
+        },
+        {
+          "action": "analytics-active-migration",
+          "method": "GET",
+          "path": "/store/recommendations",
+          "query_keys": [
+            "journey",
+            "lang"
+          ],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        },
+        {
+          "action": "analytics-active-migration",
+          "method": "GET",
+          "path": "/take/portal-fragment-blip-status/ping",
+          "query_keys": [
+            "t"
+          ],
+          "count": 2,
+          "statuses": {
+            "200": 2
+          }
+        },
+        {
+          "action": "analytics-contract-open",
+          "method": "GET",
+          "path": "/sdk/goals/{id}",
+          "query_keys": [],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        },
+        {
+          "action": "analytics-contract-open",
+          "method": "GET",
+          "path": "/sdk/evalx/{id}/contexts/{context}",
+          "query_keys": [],
+          "count": 2,
+          "statuses": {
+            "200": 2
+          }
+        },
+        {
+          "action": "analytics-contract-open",
+          "method": "GET",
+          "path": "/store/recommendations",
+          "query_keys": [
+            "journey",
+            "lang"
+          ],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        },
+        {
+          "action": "analytics-contract-open",
+          "method": "POST",
+          "path": "/events/bulk/{id}",
+          "query_keys": [],
+          "count": 5,
+          "statuses": {
+            "202": 5
+          }
+        },
+        {
+          "action": "analytics-contract-open",
+          "method": "GET",
+          "path": "/take/portal-fragment-blip-status/ping",
+          "query_keys": [
+            "t"
+          ],
+          "count": 2,
+          "statuses": {
+            "200": 2
+          }
+        }
+      ],
+      "markers": [
+        {
+          "action": "analytics-active-messages",
+          "at": "<date>T03:20:40.780500+00:00"
+        },
+        {
+          "action": "analytics-active-migration",
+          "at": "<date>T03:24:34.433868+00:00"
+        },
+        {
+          "action": "analytics-contract-open",
+          "at": "<date>T03:28:23.218807+00:00"
+        }
+      ]
+    },
+    "overview": {
+      "actions": [
+        "analytics-overview-open"
+      ],
+      "operations": [
+        {
+          "action": "analytics-overview-open",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/metrics/active-identity-quantity?startDate=<date>&endDate=<date>&dataSource=1",
+          "request_type": null,
+          "response_type": "application/vnd.iris.analytics.metric-indicators+json",
+          "request_shape": null,
+          "response_shape": {
+            "intervalStart": "<string>",
+            "intervalEnd": "<string>",
+            "count": "<number>"
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:21:31.003476+00:00",
+          "first_request_sequence": 944
+        },
+        {
+          "action": "analytics-overview-open",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/metrics/engaged-identity-quantity?startDate=<date>&endDate=<date>&dataSource=1",
+          "request_type": null,
+          "response_type": "application/vnd.iris.analytics.metric-indicators+json",
+          "request_shape": null,
+          "response_shape": {
+            "intervalStart": "<string>",
+            "intervalEnd": "<string>",
+            "count": "<number>"
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:21:31.003638+00:00",
+          "first_request_sequence": 945
+        },
+        {
+          "action": "analytics-overview-open",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/metrics/active-messages/NI?startDate=<date>&endDate=<date>",
+          "request_type": null,
+          "response_type": "application/vnd.lime.collection+json",
+          "request_shape": null,
+          "response_shape": {
+            "total": "<number>",
+            "itemType": "<string>",
+            "items": [
+              {
+                "intervalStart": "<string>",
+                "intervalEnd": "<string>",
+                "count": "<number>"
+              }
+            ]
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:21:31.003739+00:00",
+          "first_request_sequence": 946
+        },
+        {
+          "action": "analytics-overview-open",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/metrics/active-identity/D?startDate=<date>&endDate=<date>",
+          "request_type": null,
+          "response_type": "application/vnd.lime.collection+json",
+          "request_shape": null,
+          "response_shape": {
+            "total": "<number>",
+            "itemType": "<string>",
+            "items": [
+              {
+                "intervalStart": "<string>",
+                "intervalEnd": "<string>",
+                "count": "<number>"
+              },
+              {
+                "intervalStart": "<string>",
+                "intervalEnd": "<string>",
+                "count": "<number>"
+              }
+            ]
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:21:31.003822+00:00",
+          "first_request_sequence": 947
+        },
+        {
+          "action": "analytics-overview-open",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/metrics/engaged-identity/D?startDate=<date>&endDate=<date>",
+          "request_type": null,
+          "response_type": "application/vnd.lime.collection+json",
+          "request_shape": null,
+          "response_shape": {
+            "total": "<number>",
+            "itemType": "<string>",
+            "items": [
+              {
+                "intervalStart": "<string>",
+                "intervalEnd": "<string>",
+                "count": "<number>"
+              },
+              {
+                "intervalStart": "<string>",
+                "intervalEnd": "<string>",
+                "count": "<number>"
+              }
+            ]
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:21:31.003887+00:00",
+          "first_request_sequence": 948
+        },
+        {
+          "action": "analytics-overview-open",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/metrics/active-messages-per-domain/NI?startDate=<date>&endDate=<date>",
+          "request_type": null,
+          "response_type": "application/vnd.lime.collection+json",
+          "request_shape": null,
+          "response_shape": {
+            "total": "<number>",
+            "itemType": "<string>",
+            "items": [
+              {
+                "intervalStart": "<string>",
+                "intervalEnd": "<string>",
+                "count": "<number>",
+                "domain": "<string>"
+              }
+            ]
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:21:31.003936+00:00",
+          "first_request_sequence": 949
+        },
+        {
+          "action": "analytics-overview-open",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/metrics/received-messages/D?startDate=<date>&endDate=<date>",
+          "request_type": null,
+          "response_type": "application/vnd.lime.collection+json",
+          "request_shape": null,
+          "response_shape": {
+            "total": "<number>",
+            "itemType": "<string>",
+            "items": [
+              {
+                "intervalStart": "<string>",
+                "intervalEnd": "<string>",
+                "count": "<number>"
+              },
+              {
+                "intervalStart": "<string>",
+                "intervalEnd": "<string>",
+                "count": "<number>"
+              }
+            ]
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:21:31.004575+00:00",
+          "first_request_sequence": 950
+        },
+        {
+          "action": "analytics-overview-open",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/metrics/sent-messages/D?startDate=<date>&endDate=<date>",
+          "request_type": null,
+          "response_type": "application/vnd.lime.collection+json",
+          "request_shape": null,
+          "response_shape": {
+            "total": "<number>",
+            "itemType": "<string>",
+            "items": [
+              {
+                "intervalStart": "<string>",
+                "intervalEnd": "<string>",
+                "count": "<number>"
+              },
+              {
+                "intervalStart": "<string>",
+                "intervalEnd": "<string>",
+                "count": "<number>"
+              }
+            ]
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:21:31.004645+00:00",
+          "first_request_sequence": 951
+        }
+      ],
+      "http": [
+        {
+          "action": "analytics-overview-open",
+          "method": "GET",
+          "path": "/sdk/goals/{id}",
+          "query_keys": [],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        },
+        {
+          "action": "analytics-overview-open",
+          "method": "GET",
+          "path": "/sdk/evalx/{id}/contexts/{context}",
+          "query_keys": [],
+          "count": 2,
+          "statuses": {
+            "200": 2
+          }
+        },
+        {
+          "action": "analytics-overview-open",
+          "method": "POST",
+          "path": "/events/bulk/{id}",
+          "query_keys": [],
+          "count": 4,
+          "statuses": {
+            "202": 4
+          }
+        }
+      ],
+      "markers": [
+        {
+          "action": "analytics-overview-open",
+          "at": "<date>T03:21:30.215698+00:00"
+        }
+      ]
+    },
+    "reports": {
+      "actions": [
+        "analytics-custom-reports",
+        "analytics-custom-funnel-open",
+        "analytics-custom-ai-open"
+      ],
+      "operations": [
+        {
+          "action": "analytics-custom-reports",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/reports?ownerUser={user}&$skip=0&$take=100",
+          "request_type": null,
+          "response_type": "application/vnd.lime.collection+json",
+          "request_shape": null,
+          "response_shape": {
+            "total": "<number>",
+            "itemType": "<string>",
+            "items": [
+              {
+                "id": "<string>",
+                "name": "<string>",
+                "isPrivate": "<boolean>",
+                "modifiedAt": "<number>",
+                "ownerUserIdentity": "<string>"
+              },
+              {
+                "id": "<string>",
+                "name": "<string>",
+                "isPrivate": "<boolean>",
+                "modifiedAt": "<number>",
+                "ownerUserIdentity": "<string>"
+              }
+            ]
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:21:45.143842+00:00",
+          "first_request_sequence": 965
+        },
+        {
+          "action": "analytics-custom-funnel-open",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/reports/{uuid}",
+          "request_type": null,
+          "response_type": "application/vnd.iris.report+json",
+          "request_shape": null,
+          "response_shape": {
+            "id": "<string>",
+            "name": "<string>",
+            "isPrivate": "<boolean>",
+            "modifiedAt": "<number>",
+            "ownerUserIdentity": "<string>"
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:26:11.222236+00:00",
+          "first_request_sequence": 527
+        },
+        {
+          "action": "analytics-custom-funnel-open",
+          "to": "postmaster@msging.net",
+          "method": "get",
+          "uri": "/event-track?dataSource=lake&$take=1000",
+          "request_type": null,
+          "response_type": "application/vnd.lime.collection+json",
+          "request_shape": null,
+          "response_shape": {
+            "itemType": "<string>",
+            "items": [
+              {
+                "category": "<string>"
+              },
+              {
+                "category": "<string>"
+              }
+            ]
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:26:11.339445+00:00",
+          "first_request_sequence": 532
+        },
+        {
+          "action": "analytics-custom-funnel-open",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/reports/{uuid}/charts?$skip=0&$take=1000",
+          "request_type": null,
+          "response_type": "application/vnd.lime.collection+json",
+          "request_shape": null,
+          "response_shape": {
+            "total": "<number>",
+            "itemType": "<string>",
+            "items": [
+              {
+                "id": "<string>",
+                "name": "<string>",
+                "chartType": "<string>",
+                "dimension": "<string>",
+                "category": "<string>",
+                "order": "<number>"
+              },
+              {
+                "id": "<string>",
+                "name": "<string>",
+                "chartType": "<string>",
+                "dimension": "<string>",
+                "category": "<string>",
+                "order": "<number>"
+              }
+            ]
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:26:13.588301+00:00",
+          "first_request_sequence": 537
+        },
+        {
+          "action": "analytics-custom-funnel-open",
+          "to": "postmaster@msging.net",
+          "method": "get",
+          "uri": "/event-track/{category}?startDate=<date>&endDate=<date>&dataSource=lake&$take=10000&$skip=0",
+          "request_type": null,
+          "response_type": "application/vnd.lime.eventTrack.collection+json",
+          "request_shape": null,
+          "response_shape": {
+            "total": "<number>",
+            "itemType": "<string>",
+            "items": [
+              {
+                "storageDate": "<string>",
+                "category": "<string>",
+                "action": "<string>",
+                "count": "<number>"
+              },
+              {
+                "storageDate": "<string>",
+                "category": "<string>",
+                "action": "<string>",
+                "count": "<number>"
+              }
+            ],
+            "hasNextChunk": "<boolean>",
+            "requestId": "<string>"
+          },
+          "statuses": {
+            "success": 7
+          },
+          "count": 7,
+          "first_at": "<date>T03:26:13.729170+00:00",
+          "first_request_sequence": 539
+        },
+        {
+          "action": "analytics-custom-ai-open",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/reports/{uuid}",
+          "request_type": null,
+          "response_type": "application/vnd.iris.report+json",
+          "request_shape": null,
+          "response_shape": {
+            "id": "<string>",
+            "name": "<string>",
+            "isPrivate": "<boolean>",
+            "modifiedAt": "<number>",
+            "ownerUserIdentity": "<string>"
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:26:47.171000+00:00",
+          "first_request_sequence": 569
+        },
+        {
+          "action": "analytics-custom-ai-open",
+          "to": "postmaster@msging.net",
+          "method": "get",
+          "uri": "/event-track?dataSource=lake&$take=1000",
+          "request_type": null,
+          "response_type": "application/vnd.lime.collection+json",
+          "request_shape": null,
+          "response_shape": {
+            "itemType": "<string>",
+            "items": [
+              {
+                "category": "<string>"
+              },
+              {
+                "category": "<string>"
+              }
+            ]
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:26:47.268475+00:00",
+          "first_request_sequence": 574
+        },
+        {
+          "action": "analytics-custom-ai-open",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/reports/{uuid}/charts?$skip=0&$take=1000",
+          "request_type": null,
+          "response_type": "application/vnd.lime.collection+json",
+          "request_shape": null,
+          "response_shape": {
+            "total": "<number>",
+            "itemType": "<string>",
+            "items": [
+              {
+                "id": "<string>",
+                "name": "<string>",
+                "chartType": "<string>",
+                "dimension": "<string>",
+                "category": "<string>",
+                "order": "<number>"
+              },
+              {
+                "id": "<string>",
+                "name": "<string>",
+                "chartType": "<string>",
+                "dimension": "<string>",
+                "category": "<string>",
+                "order": "<number>"
+              }
+            ]
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:26:48.972506+00:00",
+          "first_request_sequence": 591
+        },
+        {
+          "action": "analytics-custom-ai-open",
+          "to": "postmaster@msging.net",
+          "method": "get",
+          "uri": "/event-track/{category}?startDate=<date>&endDate=<date>&dataSource=lake&$take=10000&$skip=0",
+          "request_type": null,
+          "response_type": "application/vnd.lime.eventTrack.collection+json",
+          "request_shape": null,
+          "response_shape": {
+            "total": "<number>",
+            "itemType": "<string>",
+            "items": [
+              {
+                "storageDate": "<string>",
+                "category": "<string>",
+                "action": "<string>",
+                "count": "<number>"
+              },
+              {
+                "storageDate": "<string>",
+                "category": "<string>",
+                "action": "<string>",
+                "count": "<number>"
+              }
+            ],
+            "hasNextChunk": "<boolean>",
+            "requestId": "<string>"
+          },
+          "statuses": {
+            "success": 4
+          },
+          "count": 4,
+          "first_at": "<date>T03:26:49.087177+00:00",
+          "first_request_sequence": 593
+        }
+      ],
+      "http": [
+        {
+          "action": "analytics-custom-reports",
+          "method": "GET",
+          "path": "/sdk/goals/{id}",
+          "query_keys": [],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        },
+        {
+          "action": "analytics-custom-reports",
+          "method": "GET",
+          "path": "/sdk/evalx/{id}/contexts/{context}",
+          "query_keys": [],
+          "count": 2,
+          "statuses": {
+            "200": 2
+          }
+        },
+        {
+          "action": "analytics-custom-reports",
+          "method": "POST",
+          "path": "/events/bulk/{id}",
+          "query_keys": [],
+          "count": 4,
+          "statuses": {
+            "202": 4
+          }
+        },
+        {
+          "action": "analytics-custom-reports",
+          "method": "GET",
+          "path": "/take/portal-fragment-blip-status/ping",
+          "query_keys": [
+            "t"
+          ],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        },
+        {
+          "action": "analytics-custom-funnel-open",
+          "method": "GET",
+          "path": "/sdk/goals/{id}",
+          "query_keys": [],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        },
+        {
+          "action": "analytics-custom-funnel-open",
+          "method": "GET",
+          "path": "/sdk/evalx/{id}/contexts/{context}",
+          "query_keys": [],
+          "count": 2,
+          "statuses": {
+            "200": 2
+          }
+        },
+        {
+          "action": "analytics-custom-funnel-open",
+          "method": "POST",
+          "path": "/events/bulk/{id}",
+          "query_keys": [],
+          "count": 7,
+          "statuses": {
+            "202": 7
+          }
+        },
+        {
+          "action": "analytics-custom-funnel-open",
+          "method": "GET",
+          "path": "/take/portal-fragment-blip-status/ping",
+          "query_keys": [
+            "t"
+          ],
+          "count": 2,
+          "statuses": {
+            "200": 2
+          }
+        },
+        {
+          "action": "analytics-custom-ai-open",
+          "method": "GET",
+          "path": "/sdk/goals/{id}",
+          "query_keys": [],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        },
+        {
+          "action": "analytics-custom-ai-open",
+          "method": "GET",
+          "path": "/sdk/evalx/{id}/contexts/{context}",
+          "query_keys": [],
+          "count": 3,
+          "statuses": {
+            "200": 3
+          }
+        },
+        {
+          "action": "analytics-custom-ai-open",
+          "method": "POST",
+          "path": "/events/bulk/{id}",
+          "query_keys": [],
+          "count": 7,
+          "statuses": {
+            "202": 7
+          }
+        },
+        {
+          "action": "analytics-custom-ai-open",
+          "method": "GET",
+          "path": "/take/portal-fragment-blip-status/ping",
+          "query_keys": [
+            "t"
+          ],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        }
+      ],
+      "markers": [
+        {
+          "action": "analytics-custom-reports",
+          "at": "<date>T03:21:44.099617+00:00"
+        },
+        {
+          "action": "analytics-custom-funnel-open",
+          "at": "<date>T03:26:10.518836+00:00"
+        },
+        {
+          "action": "analytics-custom-ai-open",
+          "at": "<date>T03:26:46.455972+00:00"
+        }
+      ]
+    },
+    "contactsJourney": {
+      "actions": [
+        "analytics-contact-journey"
+      ],
+      "operations": [
+        {
+          "action": "analytics-contact-journey",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/contacts-journey?startDate=<date>T00:00:00-03:00&endDate=<date>T23:59:00-03:00&dataSource=cassandra&timeout=300000&firstNode=onboarding",
+          "request_type": null,
+          "response_type": "application/vnd.lime.collection+json",
+          "request_shape": null,
+          "response_shape": {
+            "total": "<number>",
+            "itemType": "<string>",
+            "items": [
+              {
+                "from": "<string>",
+                "to": "<string>",
+                "fromStateId": "<string>",
+                "toStateId": "<string>",
+                "count": "<number>",
+                "step": "<number>",
+                "type": "<string>"
+              },
+              {
+                "from": "<string>",
+                "to": "<string>",
+                "fromStateId": "<string>",
+                "toStateId": "<string>",
+                "count": "<number>",
+                "step": "<number>",
+                "type": "<string>"
+              }
+            ]
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:22:48.577812+00:00",
+          "first_request_sequence": 1238
+        },
+        {
+          "action": "analytics-contact-journey",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/contacts-journey?startDate=<date>T00:00:00-03:00&endDate=<date>T23:59:00-03:00&dataSource=cassandra&timeout=300000&firstNode=onboarding&maxSteps=100&maxNodesPerStep=50",
+          "request_type": null,
+          "response_type": "application/vnd.lime.collection+json",
+          "request_shape": null,
+          "response_shape": {
+            "total": "<number>",
+            "itemType": "<string>",
+            "items": [
+              {
+                "from": "<string>",
+                "to": "<string>",
+                "fromStateId": "<string>",
+                "toStateId": "<string>",
+                "count": "<number>",
+                "step": "<number>",
+                "type": "<string>"
+              },
+              {
+                "from": "<string>",
+                "to": "<string>",
+                "fromStateId": "<string>",
+                "toStateId": "<string>",
+                "count": "<number>",
+                "step": "<number>",
+                "type": "<string>"
+              }
+            ]
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:22:48.577912+00:00",
+          "first_request_sequence": 1239
+        }
+      ],
+      "http": [
+        {
+          "action": "analytics-contact-journey",
+          "method": "GET",
+          "path": "/take/portal-fragment-blip-status/ping",
+          "query_keys": [
+            "t"
+          ],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        },
+        {
+          "action": "analytics-contact-journey",
+          "method": "GET",
+          "path": "/sdk/goals/{id}",
+          "query_keys": [],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        },
+        {
+          "action": "analytics-contact-journey",
+          "method": "GET",
+          "path": "/sdk/evalx/{id}/contexts/{context}",
+          "query_keys": [],
+          "count": 2,
+          "statuses": {
+            "200": 2
+          }
+        },
+        {
+          "action": "analytics-contact-journey",
+          "method": "POST",
+          "path": "/events/bulk/{id}",
+          "query_keys": [],
+          "count": 4,
+          "statuses": {
+            "202": 4
+          }
+        }
+      ],
+      "markers": [
+        {
+          "action": "analytics-contact-journey",
+          "at": "<date>T03:22:47.853758+00:00"
+        }
+      ]
+    },
+    "dataExtractor": {
+      "actions": [
+        "analytics-report-manager"
+      ],
+      "operations": [
+        {
+          "action": "analytics-report-manager",
+          "to": "postmaster@analytics.msging.net",
+          "method": "get",
+          "uri": "/event-track?$take=1000&$skip=0",
+          "request_type": null,
+          "response_type": "application/vnd.lime.collection+json",
+          "request_shape": null,
+          "response_shape": {
+            "itemType": "<string>",
+            "items": [
+              {
+                "category": "<string>"
+              },
+              {
+                "category": "<string>"
+              }
+            ]
+          },
+          "statuses": {
+            "success": 2
+          },
+          "count": 2,
+          "first_at": "<date>T03:23:02.859238+00:00",
+          "first_request_sequence": 1257
+        },
+        {
+          "action": "analytics-report-manager",
+          "to": "postmaster@msging.net",
+          "method": "get",
+          "uri": "/buckets/prd_data_extractor_reports-v2-show-billing-warning",
+          "request_type": null,
+          "response_type": null,
+          "request_shape": null,
+          "response_shape": null,
+          "statuses": {
+            "failure": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:23:02.859385+00:00",
+          "first_request_sequence": 1259,
+          "reason_code": 67
+        },
+        {
+          "action": "analytics-report-manager",
+          "to": "postmaster@portal.blip.ai",
+          "method": "get",
+          "uri": "/applications/{botIdentity}",
+          "request_type": null,
+          "response_type": "application/vnd.iris.portal.application-account+json",
+          "request_shape": null,
+          "response_shape": {
+            "shortName": "<string>",
+            "name": "<string>",
+            "description": "<string>",
+            "accessKey": "<string>",
+            "template": "<string>",
+            "tenantId": "<string>",
+            "created": "<string>",
+            "updated": "<string>",
+            "hasPermission": "<boolean>",
+            "emailOwner": "<string>"
+          },
+          "statuses": {
+            "success": 26
+          },
+          "count": 26,
+          "first_at": "<date>T03:23:02.859949+00:00",
+          "first_request_sequence": 1260
+        },
+        {
+          "action": "analytics-report-manager",
+          "to": "postmaster@msging.net",
+          "method": "get",
+          "uri": "/buckets/prd_data_extractor_reports-v2",
+          "request_type": null,
+          "response_type": "application/json",
+          "request_shape": null,
+          "response_shape": {
+            "reports": []
+          },
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:23:03.040893+00:00",
+          "first_request_sequence": 1315
+        },
+        {
+          "action": "analytics-report-manager",
+          "to": "postmaster@msging.net",
+          "method": "set",
+          "uri": "/buckets/prd_data_extractor_reports-v2",
+          "request_type": "application/json",
+          "response_type": null,
+          "request_shape": {
+            "reports": []
+          },
+          "response_shape": null,
+          "statuses": {
+            "success": 1
+          },
+          "count": 1,
+          "first_at": "<date>T03:23:03.104122+00:00",
+          "first_request_sequence": 1318
+        }
+      ],
+      "http": [
+        {
+          "action": "analytics-report-manager",
+          "method": "GET",
+          "path": "/sdk/goals/{id}",
+          "query_keys": [],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        },
+        {
+          "action": "analytics-report-manager",
+          "method": "GET",
+          "path": "/sdk/evalx/{id}/contexts/{context}",
+          "query_keys": [],
+          "count": 2,
+          "statuses": {
+            "200": 2
+          }
+        },
+        {
+          "action": "analytics-report-manager",
+          "method": "POST",
+          "path": "/events/bulk/{id}",
+          "query_keys": [],
+          "count": 4,
+          "statuses": {
+            "202": 4
+          }
+        },
+        {
+          "action": "analytics-report-manager",
+          "method": "GET",
+          "path": "/locales/pt/common.json",
+          "query_keys": [],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        },
+        {
+          "action": "analytics-report-manager",
+          "method": "GET",
+          "path": "/locales/pt/notification.json",
+          "query_keys": [],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        },
+        {
+          "action": "analytics-report-manager",
+          "method": "GET",
+          "path": "/locales/en/common.json",
+          "query_keys": [],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        },
+        {
+          "action": "analytics-report-manager",
+          "method": "GET",
+          "path": "/locales/en/notification.json",
+          "query_keys": [],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        },
+        {
+          "action": "analytics-report-manager",
+          "method": "GET",
+          "path": "/take/portal-fragment-blip-status/ping",
+          "query_keys": [
+            "t"
+          ],
+          "count": 2,
+          "statuses": {
+            "200": 2
+          }
+        }
+      ],
+      "markers": [
+        {
+          "action": "analytics-report-manager",
+          "at": "<date>T03:23:01.031240+00:00"
+        }
+      ]
+    },
+    "dataDictionary": {
+      "actions": [
+        "analytics-data-dictionary"
+      ],
+      "operations": [],
+      "http": [
+        {
+          "action": "analytics-data-dictionary",
+          "method": "GET",
+          "path": "/sdk/goals/{id}",
+          "query_keys": [],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        },
+        {
+          "action": "analytics-data-dictionary",
+          "method": "GET",
+          "path": "/sdk/evalx/{id}/contexts/{context}",
+          "query_keys": [],
+          "count": 3,
+          "statuses": {
+            "unmatched": 1,
+            "200": 2
+          }
+        },
+        {
+          "action": "analytics-data-dictionary",
+          "method": "POST",
+          "path": "/events/bulk/{id}",
+          "query_keys": [],
+          "count": 4,
+          "statuses": {
+            "202": 4
+          }
+        },
+        {
+          "action": "analytics-data-dictionary",
+          "method": "GET",
+          "path": "/take/portal-fragment-blip-status/ping",
+          "query_keys": [
+            "t"
+          ],
+          "count": 1,
+          "statuses": {
+            "200": 1
+          }
+        }
+      ],
+      "markers": [
+        {
+          "action": "analytics-data-dictionary",
+          "at": "<date>T03:23:30.485753+00:00"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "sha256": "fe8b5eab12510df21a466a098c1621e569c460ee8a8a230ebac502838a0bca71",
+      "frames": 1384,
+      "pairs": 564,
+      "unmatched_requests": 0,
+      "worker_events": 4,
+      "first_at": "<date>T03:19:57.175275+00:00",
+      "last_at": "<date>T03:23:47.203562+00:00"
+    },
+    {
+      "sha256": "cb2fdb42135351e84c9e471eb24ff44f013c4b2ec313fd1247f6c6e12f4fef4a",
+      "frames": 608,
+      "pairs": 251,
+      "unmatched_requests": 0,
+      "worker_events": 2,
+      "first_at": "<date>T03:23:55.427046+00:00",
+      "last_at": "<date>T03:26:55.710114+00:00"
+    },
+    {
+      "sha256": "6a15c3d913ad4ed1d740f669ae5d0b255bf657a3bd8de5e8c6defc2c6f7c3c51",
+      "frames": 722,
+      "pairs": 311,
+      "unmatched_requests": 0,
+      "worker_events": 2,
+      "first_at": "<date>T03:27:12.520075+00:00",
+      "last_at": "<date>T03:28:37.226859+00:00"
+    }
+  ],
+  "automatic_bucket_write": {
+    "at": "<date>T03:23:03.104122+00:00",
+    "uri": "/buckets/prd_data_extractor_reports-v2",
+    "read_resource_equals_set_resource": true,
+    "read_reports_length": 0,
+    "set_reports_length": 0,
+    "canonical_resource_sha256": "c71865b95ec5e42716e1a05f6e2e482e8854d881c87e69582259bdc3a8dff233",
+    "status": "success"
+  },
+  "non_get_commands": [
+    {
+      "method": "set",
+      "uri": "/presence",
+      "count": 59
+    },
+    {
+      "method": "set",
+      "uri": "/receipt",
+      "count": 59
+    },
+    {
+      "method": "set",
+      "uri": "/account",
+      "count": 19
+    },
+    {
+      "method": "set",
+      "uri": "/buckets/prd_data_extractor_reports-v2",
+      "count": 1
+    }
+  ]
+}

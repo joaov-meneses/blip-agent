@@ -1,0 +1,182 @@
+{
+  "$contentActions": [
+    {
+      "input": {
+        "bypass": false,
+        "conditions": [
+          {
+            "source": "context",
+            "variable": "desk_forwardToDeskState_status",
+            "comparison": "equals",
+            "values": [
+              "Success"
+            ]
+          }
+        ],
+        "$cardContent": {
+          "document": {
+            "id": "1ec0e692-c6dc-403d-935d-b8ab4ae1de07",
+            "type": "text/plain",
+            "textContent": "Entrada do usuário",
+            "content": "Entrada do usuário"
+          },
+          "editable": false,
+          "deletable": false,
+          "position": "right",
+          "editing": false
+        },
+        "$invalid": false
+      },
+      "$invalid": false
+    }
+  ],
+  "$conditionOutputs": [
+    {
+      "$isDeskOutput": true,
+      "conditions": [
+        {
+          "source": "context",
+          "variable": "input.type",
+          "comparison": "equals",
+          "values": [
+            "application/vnd.iris.ticket+json"
+          ]
+        },
+        {
+          "source": "context",
+          "variable": "input.content@status",
+          "comparison": "equals",
+          "values": [
+            "ClosedAttendant"
+          ]
+        }
+      ],
+      "$invalid": true
+    },
+    {
+      "$isDeskOutput": true,
+      "conditions": [
+        {
+          "source": "context",
+          "variable": "input.type",
+          "comparison": "equals",
+          "values": [
+            "application/vnd.iris.ticket+json"
+          ]
+        },
+        {
+          "source": "context",
+          "variable": "input.content@status",
+          "comparison": "equals",
+          "values": [
+            "ClosedClient"
+          ]
+        }
+      ],
+      "$invalid": true
+    },
+    {
+      "$isDeskOutput": true,
+      "conditions": [
+        {
+          "source": "context",
+          "variable": "input.type",
+          "comparison": "equals",
+          "values": [
+            "application/vnd.iris.ticket+json"
+          ]
+        },
+        {
+          "source": "context",
+          "variable": "input.content@status",
+          "comparison": "equals",
+          "values": [
+            "ClosedClientInactivity"
+          ]
+        }
+      ],
+      "$invalid": true
+    },
+    {
+      "$isDeskOutput": true,
+      "$isDeskDefaultOutput": true,
+      "conditions": [
+        {
+          "source": "context",
+          "variable": "desk_forwardToDeskState_status",
+          "comparison": "equals",
+          "values": [
+            "Error"
+          ]
+        }
+      ],
+      "stateId": "fallback",
+      "$invalid": false
+    }
+  ],
+  "$enteringCustomActions": [
+    {
+      "$id": "2e7c47ca-c581-412f-ba15-7653c8e16672",
+      "$typeOfContent": "",
+      "$description": "",
+      "$inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      },
+      "type": "ForwardToDesk",
+      "conditions": [],
+      "settings": {},
+      "$invalid": false
+    }
+  ],
+  "$leavingCustomActions": [],
+  "$inputSuggestions": [],
+  "$defaultOutput": {
+    "stateId": "desk:0b0725eb-5bff-468d-ba9b-4182e78ed0bf",
+    "$invalid": false
+  },
+  "$localCustomActions": [],
+  "isAiGenerated": false,
+  "$tags": [
+    {
+      "id": "blip-tag-a21ce761-6170-4522-89bf-c1260ca051ab",
+      "label": "ForwardToDesk",
+      "background": "#5c9e70",
+      "canChangeBackground": false
+    },
+    {
+      "id": "blip-tag-2b936adb-cc79-46da-9bd1-64fa77830b81",
+      "label": "UserInput",
+      "background": "#000000",
+      "canChangeBackground": false
+    }
+  ],
+  "id": "desk:0b0725eb-5bff-468d-ba9b-4182e78ed0bf",
+  "deskStateVersion": "3.0.0",
+  "root": false,
+  "$title": "Atendimento humano",
+  "$afterStateChangedActions": [
+    {
+      "$id": "7f824086-88de-448f-8504-6c2d4ab98b4a",
+      "$typeOfContent": "",
+      "$description": "",
+      "$inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      },
+      "type": "LeavingFromDesk",
+      "conditions": [],
+      "settings": {}
+    }
+  ],
+  "$position": {
+    "top": "176px",
+    "left": "110px"
+  },
+  "$invalidContentActions": false,
+  "$invalidOutputs": true,
+  "$invalidCustomActions": false,
+  "$invalid": true
+}

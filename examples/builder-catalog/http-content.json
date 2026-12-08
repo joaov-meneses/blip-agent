@@ -1,0 +1,21 @@
+{
+  "action": {
+    "$id": "0113d405-9d54-4cef-ab2a-00ffc9fbadc2",
+    "$typeOfContent": "http-content",
+    "$description": "",
+    "$inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    },
+    "type": "SendMessageFromHttp",
+    "settings": {
+      "headers": {},
+      "$builderType": "select-immediate",
+      "type": "application/vnd.lime.select+json",
+      "uri": "https://example.invalid/replace-before-use",
+      "metadata": {}
+    }
+  },
+  "$invalid": false
+}

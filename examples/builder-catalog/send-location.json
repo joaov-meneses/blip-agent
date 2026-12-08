@@ -1,0 +1,39 @@
+{
+  "action": {
+    "$id": "2e24a8a3-35ef-43b7-9448-fa0ccd3febde",
+    "$typeOfContent": "send-location",
+    "$description": "",
+    "$inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    },
+    "type": "SendMessage",
+    "settings": {
+      "id": "da70fbc6-4281-43f6-8ffb-fcec8156aacc",
+      "type": "application/vnd.lime.location+json",
+      "content": {
+        "latitude": -19.918899,
+        "longitude": -43.959275,
+        "altitude": 853,
+        "text": "Take's office"
+      }
+    },
+    "$cardContent": {
+      "document": {
+        "id": "da70fbc6-4281-43f6-8ffb-fcec8156aacc",
+        "type": "application/vnd.lime.location+json",
+        "content": {
+          "latitude": -19.918899,
+          "longitude": -43.959275,
+          "altitude": 853,
+          "text": "Take's office"
+        }
+      },
+      "editable": true,
+      "deletable": true,
+      "position": "left"
+    }
+  },
+  "$invalid": false
+}

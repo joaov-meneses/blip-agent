@@ -1,0 +1,874 @@
+{
+  "flow": {
+    "onboarding": {
+      "id": "onboarding",
+      "root": true,
+      "$title": "Início",
+      "$position": {
+        "left": "480px",
+        "top": "80px"
+      },
+      "$contentActions": [
+        {
+          "input": {
+            "bypass": false,
+            "$cardContent": {
+              "document": {
+                "id": "f7fa6e13-c091-5815-aaa7-0863b7dcd768",
+                "type": "text/plain",
+                "textContent": "Entrada do usuário",
+                "content": "Entrada do usuário"
+              },
+              "editable": false,
+              "deletable": true,
+              "position": "right",
+              "editing": false
+            },
+            "$invalid": false
+          },
+          "$invalid": false
+        }
+      ],
+      "$conditionOutputs": [
+        {
+          "stateId": "welcome",
+          "typeOfStateId": "state",
+          "$id": "0a51aa8d-d838-5afc-99da-2ed6d58e1197",
+          "$connId": "58fd7e0a-fdd0-5f21-9a4b-71a00647f4c7",
+          "conditions": [
+            {
+              "source": "input",
+              "comparison": "matches",
+              "values": [
+                ".*"
+              ]
+            }
+          ],
+          "$invalid": false
+        }
+      ],
+      "$defaultOutput": {
+        "stateId": "welcome",
+        "$invalid": false
+      },
+      "$enteringCustomActions": [],
+      "$leavingCustomActions": [],
+      "$localCustomActions": [],
+      "$inputSuggestions": [],
+      "$tags": [],
+      "isAiGenerated": false,
+      "$invalidContentActions": false,
+      "$invalidOutputs": false,
+      "$invalidCustomActions": false,
+      "$invalid": false
+    },
+    "fallback": {
+      "id": "fallback",
+      "root": false,
+      "$title": "Exceções",
+      "$position": {
+        "left": "900px",
+        "top": "80px"
+      },
+      "$contentActions": [],
+      "$conditionOutputs": [
+        {
+          "stateId": "error",
+          "typeOfStateId": "state",
+          "$id": "9b315ddd-894f-5595-9787-4059f975f805",
+          "$connId": "5759d7ed-611c-5226-a7c6-6fb5d906ccda",
+          "conditions": [
+            {
+              "source": "input",
+              "comparison": "matches",
+              "values": [
+                ".*"
+              ]
+            }
+          ],
+          "$invalid": false
+        }
+      ],
+      "$defaultOutput": {
+        "stateId": "error",
+        "$invalid": false
+      },
+      "$enteringCustomActions": [],
+      "$leavingCustomActions": [],
+      "$localCustomActions": [],
+      "$inputSuggestions": [],
+      "$tags": [],
+      "isAiGenerated": false,
+      "$invalidContentActions": false,
+      "$invalidOutputs": false,
+      "$invalidCustomActions": false,
+      "$invalid": false
+    },
+    "welcome": {
+      "id": "welcome",
+      "root": false,
+      "$title": "01 - Menu do laboratório",
+      "$position": {
+        "left": "480px",
+        "top": "250px"
+      },
+      "$contentActions": [
+        {
+          "action": {
+            "$id": "82e31a4b-cb68-5958-97a1-b56511ca3e32",
+            "$typeOfContent": "typing",
+            "$title": "welcome/typing/0",
+            "$invalid": false,
+            "type": "SendMessage",
+            "settings": {
+              "id": "1c265e2c-fb06-50c5-b906-7260fac1258f",
+              "type": "application/vnd.lime.chatstate+json",
+              "content": {
+                "state": "composing",
+                "interval": 1000
+              }
+            },
+            "conditions": [],
+            "$cardContent": {
+              "document": {
+                "id": "1c265e2c-fb06-50c5-b906-7260fac1258f",
+                "type": "application/vnd.lime.chatstate+json",
+                "content": {
+                  "state": "composing",
+                  "interval": 1000
+                }
+              },
+              "editable": true,
+              "deletable": true,
+              "position": "left"
+            }
+          },
+          "$invalid": false
+        },
+        {
+          "action": {
+            "$id": "e8522db5-18ec-5c59-bedd-1dfdadcef63f",
+            "$typeOfContent": "select-immediate",
+            "$title": "welcome/menu",
+            "$invalid": false,
+            "type": "SendMessage",
+            "settings": {
+              "id": "d47268eb-034c-5b41-885e-55273a957778",
+              "type": "application/vnd.lime.select+json",
+              "content": {
+                "text": "Laboratório Blip Agent — escolha um teste:",
+                "scope": "immediate",
+                "options": [
+                  {
+                    "text": "Script 2.0"
+                  },
+                  {
+                    "text": "Estrutura"
+                  },
+                  {
+                    "text": "Encerrar"
+                  }
+                ]
+              }
+            },
+            "conditions": [],
+            "$cardContent": {
+              "document": {
+                "id": "d47268eb-034c-5b41-885e-55273a957778",
+                "type": "application/vnd.lime.select+json",
+                "content": {
+                  "text": "Laboratório Blip Agent — escolha um teste:",
+                  "scope": "immediate",
+                  "options": [
+                    {
+                      "text": "Script 2.0"
+                    },
+                    {
+                      "text": "Estrutura"
+                    },
+                    {
+                      "text": "Encerrar"
+                    }
+                  ]
+                }
+              },
+              "editable": true,
+              "deletable": true,
+              "position": "left"
+            }
+          },
+          "$invalid": false
+        },
+        {
+          "input": {
+            "bypass": false,
+            "$cardContent": {
+              "document": {
+                "id": "fb429876-2656-51a3-9aa1-e97da2d0a7cf",
+                "type": "text/plain",
+                "textContent": "Entrada do usuário",
+                "content": "Entrada do usuário"
+              },
+              "editable": false,
+              "deletable": true,
+              "position": "right",
+              "editing": false
+            },
+            "$invalid": false
+          },
+          "$invalid": false
+        }
+      ],
+      "$conditionOutputs": [
+        {
+          "stateId": "script2",
+          "typeOfStateId": "state",
+          "$id": "ec1e5b51-ba32-596c-905f-4bbce5b90198",
+          "$connId": "07630e01-07b6-556b-acb4-064fe2a62f34",
+          "conditions": [
+            {
+              "source": "input",
+              "comparison": "equals",
+              "values": [
+                "Script 2.0",
+                "1"
+              ]
+            }
+          ],
+          "$invalid": false
+        },
+        {
+          "stateId": "structure",
+          "typeOfStateId": "state",
+          "$id": "56f05025-eddf-58eb-94d3-707dcef2a5ab",
+          "$connId": "2fa0c709-b86e-5998-87c9-df26aeb42db7",
+          "conditions": [
+            {
+              "source": "input",
+              "comparison": "equals",
+              "values": [
+                "Estrutura",
+                "2"
+              ]
+            }
+          ],
+          "$invalid": false
+        },
+        {
+          "stateId": "finish",
+          "typeOfStateId": "state",
+          "$id": "fb1120dd-729d-574b-92e8-fe083eb138cc",
+          "$connId": "0e2e4567-7937-566b-b94a-eb17a573cf37",
+          "conditions": [
+            {
+              "source": "input",
+              "comparison": "equals",
+              "values": [
+                "Encerrar",
+                "3"
+              ]
+            }
+          ],
+          "$invalid": false
+        }
+      ],
+      "$defaultOutput": {
+        "stateId": "error",
+        "$invalid": false
+      },
+      "$enteringCustomActions": [],
+      "$leavingCustomActions": [],
+      "$localCustomActions": [],
+      "$inputSuggestions": [
+        "Script 2.0",
+        "Estrutura",
+        "Encerrar"
+      ],
+      "$tags": [],
+      "isAiGenerated": false,
+      "$invalidContentActions": false,
+      "$invalidOutputs": false,
+      "$invalidCustomActions": false,
+      "$invalid": false
+    },
+    "script2": {
+      "id": "script2",
+      "root": false,
+      "$title": "02 - Script 2.0 e contexto",
+      "$position": {
+        "left": "160px",
+        "top": "460px"
+      },
+      "$contentActions": [
+        {
+          "action": {
+            "$id": "90c83606-1dbc-5d3b-8a31-7078936f7c95",
+            "$typeOfContent": "typing",
+            "$title": "script2/typing/0",
+            "$invalid": false,
+            "type": "SendMessage",
+            "settings": {
+              "id": "351f0ca1-3854-5ae9-8287-f499f878588d",
+              "type": "application/vnd.lime.chatstate+json",
+              "content": {
+                "state": "composing",
+                "interval": 1000
+              }
+            },
+            "conditions": [],
+            "$cardContent": {
+              "document": {
+                "id": "351f0ca1-3854-5ae9-8287-f499f878588d",
+                "type": "application/vnd.lime.chatstate+json",
+                "content": {
+                  "state": "composing",
+                  "interval": 1000
+                }
+              },
+              "editable": true,
+              "deletable": true,
+              "position": "left"
+            }
+          },
+          "$invalid": false
+        },
+        {
+          "action": {
+            "$id": "96847783-d59c-5ccb-8823-1e2e11209726",
+            "$typeOfContent": "text",
+            "$title": "script2/0",
+            "$invalid": false,
+            "type": "SendMessage",
+            "settings": {
+              "id": "3299ee24-cf6a-5384-936d-3d163e5c5aa4",
+              "type": "text/plain",
+              "content": "Script 2.0: {{labScriptResult}}"
+            },
+            "conditions": [],
+            "$cardContent": {
+              "document": {
+                "id": "3299ee24-cf6a-5384-936d-3d163e5c5aa4",
+                "type": "text/plain",
+                "content": "Script 2.0: {{labScriptResult}}"
+              },
+              "editable": true,
+              "deletable": true,
+              "position": "left"
+            }
+          },
+          "$invalid": false
+        },
+        {
+          "action": {
+            "$id": "ed41f195-23c1-5fdc-8a17-406a5aaa004a",
+            "$typeOfContent": "typing",
+            "$title": "script2/typing/1",
+            "$invalid": false,
+            "type": "SendMessage",
+            "settings": {
+              "id": "cb18a6ee-186c-5b58-b358-6473a37fd603",
+              "type": "application/vnd.lime.chatstate+json",
+              "content": {
+                "state": "composing",
+                "interval": 1000
+              }
+            },
+            "conditions": [],
+            "$cardContent": {
+              "document": {
+                "id": "cb18a6ee-186c-5b58-b358-6473a37fd603",
+                "type": "application/vnd.lime.chatstate+json",
+                "content": {
+                  "state": "composing",
+                  "interval": 1000
+                }
+              },
+              "editable": true,
+              "deletable": true,
+              "position": "left"
+            }
+          },
+          "$invalid": false
+        },
+        {
+          "action": {
+            "$id": "e60bc427-c46f-56ec-9b97-77227c403fcd",
+            "$typeOfContent": "text",
+            "$title": "script2/1",
+            "$invalid": false,
+            "type": "SendMessage",
+            "settings": {
+              "id": "6b7c5412-e8dc-5e6f-8c30-ff80a2dd42a8",
+              "type": "text/plain",
+              "content": "Envie menu para voltar."
+            },
+            "conditions": [],
+            "$cardContent": {
+              "document": {
+                "id": "6b7c5412-e8dc-5e6f-8c30-ff80a2dd42a8",
+                "type": "text/plain",
+                "content": "Envie menu para voltar."
+              },
+              "editable": true,
+              "deletable": true,
+              "position": "left"
+            }
+          },
+          "$invalid": false
+        },
+        {
+          "input": {
+            "bypass": false,
+            "$cardContent": {
+              "document": {
+                "id": "56fc5388-a471-5ae0-ab14-fe95812bc814",
+                "type": "text/plain",
+                "textContent": "Entrada do usuário",
+                "content": "Entrada do usuário"
+              },
+              "editable": false,
+              "deletable": true,
+              "position": "right",
+              "editing": false
+            },
+            "$invalid": false
+          },
+          "$invalid": false
+        }
+      ],
+      "$conditionOutputs": [],
+      "$defaultOutput": {
+        "stateId": "welcome",
+        "$invalid": false
+      },
+      "$enteringCustomActions": [
+        {
+          "$id": "e340701a-a3e5-5554-b2be-c0edde43dce2",
+          "$typeOfContent": "",
+          "$title": "Validar contexto assíncrono",
+          "$invalid": false,
+          "type": "ExecuteScriptV2",
+          "settings": {
+            "function": "run",
+            "source": "// ExecuteScriptV2; outputVariable: labScriptResult. No HTTP or external side effects.\nasync function run() {\n  const marker = { value: \"ok\", version: 2 };\n  await context.setVariableAsync(\"labScriptTemporary\", marker);\n  const stored = await context.getVariableAsync(\"labScriptTemporary\");\n  const parsed = JSON.parse(stored);\n  await context.deleteVariableAsync(\"labScriptTemporary\");\n  const deleted = await context.getVariableAsync(\"labScriptTemporary\");\n  const date = time.parseDate(\"2026-09-21T12:00:00\", { timeZone: \"America/Sao_Paulo\" });\n  return {\n    ok: parsed.value === \"ok\",\n    deleted: deleted === \"\" || deleted == null,\n    afterDeleteType: typeof deleted,\n    afterDeleteValue: String(deleted),\n    modernJs: [1, 2, 3].map(n => n * 2).join(\",\"),\n    day: time.dateToString(date, { format: \"yyyy-MM-dd\", timeZone: \"America/Sao_Paulo\" })\n  };\n}\n",
+            "inputVariables": [],
+            "outputVariable": "labScriptResult"
+          },
+          "conditions": []
+        }
+      ],
+      "$leavingCustomActions": [],
+      "$localCustomActions": [],
+      "$inputSuggestions": [],
+      "$tags": [],
+      "isAiGenerated": false,
+      "$invalidContentActions": false,
+      "$invalidOutputs": false,
+      "$invalidCustomActions": false,
+      "$invalid": false
+    },
+    "structure": {
+      "id": "structure",
+      "root": false,
+      "$title": "03 - Estrutura e conexões",
+      "$position": {
+        "left": "480px",
+        "top": "460px"
+      },
+      "$contentActions": [
+        {
+          "action": {
+            "$id": "7d6c8144-b640-5d4b-9000-be9cbbc4cf3d",
+            "$typeOfContent": "typing",
+            "$title": "structure/typing/0",
+            "$invalid": false,
+            "type": "SendMessage",
+            "settings": {
+              "id": "fbba2271-ceb9-5d31-aad8-bdbb98a06803",
+              "type": "application/vnd.lime.chatstate+json",
+              "content": {
+                "state": "composing",
+                "interval": 1000
+              }
+            },
+            "conditions": [],
+            "$cardContent": {
+              "document": {
+                "id": "fbba2271-ceb9-5d31-aad8-bdbb98a06803",
+                "type": "application/vnd.lime.chatstate+json",
+                "content": {
+                  "state": "composing",
+                  "interval": 1000
+                }
+              },
+              "editable": true,
+              "deletable": true,
+              "position": "left"
+            }
+          },
+          "$invalid": false
+        },
+        {
+          "action": {
+            "$id": "f254e806-f7c4-58dc-aa4f-d3ba39919c2c",
+            "$typeOfContent": "text",
+            "$title": "structure/0",
+            "$invalid": false,
+            "type": "SendMessage",
+            "settings": {
+              "id": "4dd3e078-9de7-5265-b54c-8ad2b9ebc58b",
+              "type": "text/plain",
+              "content": "Você está no bloco structure. As conexões usam stateId; as posições usam $position."
+            },
+            "conditions": [],
+            "$cardContent": {
+              "document": {
+                "id": "4dd3e078-9de7-5265-b54c-8ad2b9ebc58b",
+                "type": "text/plain",
+                "content": "Você está no bloco structure. As conexões usam stateId; as posições usam $position."
+              },
+              "editable": true,
+              "deletable": true,
+              "position": "left"
+            }
+          },
+          "$invalid": false
+        },
+        {
+          "action": {
+            "$id": "96ef780e-0623-5516-83f9-2f95848d525e",
+            "$typeOfContent": "typing",
+            "$title": "structure/typing/1",
+            "$invalid": false,
+            "type": "SendMessage",
+            "settings": {
+              "id": "7aad1d42-5ea9-5c8c-8cdf-3af4eb842e86",
+              "type": "application/vnd.lime.chatstate+json",
+              "content": {
+                "state": "composing",
+                "interval": 1000
+              }
+            },
+            "conditions": [],
+            "$cardContent": {
+              "document": {
+                "id": "7aad1d42-5ea9-5c8c-8cdf-3af4eb842e86",
+                "type": "application/vnd.lime.chatstate+json",
+                "content": {
+                  "state": "composing",
+                  "interval": 1000
+                }
+              },
+              "editable": true,
+              "deletable": true,
+              "position": "left"
+            }
+          },
+          "$invalid": false
+        },
+        {
+          "action": {
+            "$id": "9fad62db-f159-5d6c-9d40-28c6d6fbe8fa",
+            "$typeOfContent": "text",
+            "$title": "structure/1",
+            "$invalid": false,
+            "type": "SendMessage",
+            "settings": {
+              "id": "0e311b2e-a347-56df-b7f8-ea6ec7d83dbb",
+              "type": "text/plain",
+              "content": "Envie menu para voltar."
+            },
+            "conditions": [],
+            "$cardContent": {
+              "document": {
+                "id": "0e311b2e-a347-56df-b7f8-ea6ec7d83dbb",
+                "type": "text/plain",
+                "content": "Envie menu para voltar."
+              },
+              "editable": true,
+              "deletable": true,
+              "position": "left"
+            }
+          },
+          "$invalid": false
+        },
+        {
+          "input": {
+            "bypass": false,
+            "$cardContent": {
+              "document": {
+                "id": "d3db2e58-ed9e-5aa1-8c8f-8da05fb2cfda",
+                "type": "text/plain",
+                "textContent": "Entrada do usuário",
+                "content": "Entrada do usuário"
+              },
+              "editable": false,
+              "deletable": true,
+              "position": "right",
+              "editing": false
+            },
+            "$invalid": false
+          },
+          "$invalid": false
+        }
+      ],
+      "$conditionOutputs": [],
+      "$defaultOutput": {
+        "stateId": "welcome",
+        "$invalid": false
+      },
+      "$enteringCustomActions": [],
+      "$leavingCustomActions": [],
+      "$localCustomActions": [],
+      "$inputSuggestions": [],
+      "$tags": [],
+      "isAiGenerated": false,
+      "$invalidContentActions": false,
+      "$invalidOutputs": false,
+      "$invalidCustomActions": false,
+      "$invalid": false
+    },
+    "finish": {
+      "id": "finish",
+      "root": false,
+      "$title": "04 - Encerramento",
+      "$position": {
+        "left": "800px",
+        "top": "460px"
+      },
+      "$contentActions": [
+        {
+          "action": {
+            "$id": "5c649a62-9bcb-5dd7-9680-c71c579406f1",
+            "$typeOfContent": "typing",
+            "$title": "finish/typing/0",
+            "$invalid": false,
+            "type": "SendMessage",
+            "settings": {
+              "id": "94e674ef-c5a0-5b4b-b944-8451a9a7ebdc",
+              "type": "application/vnd.lime.chatstate+json",
+              "content": {
+                "state": "composing",
+                "interval": 1000
+              }
+            },
+            "conditions": [],
+            "$cardContent": {
+              "document": {
+                "id": "94e674ef-c5a0-5b4b-b944-8451a9a7ebdc",
+                "type": "application/vnd.lime.chatstate+json",
+                "content": {
+                  "state": "composing",
+                  "interval": 1000
+                }
+              },
+              "editable": true,
+              "deletable": true,
+              "position": "left"
+            }
+          },
+          "$invalid": false
+        },
+        {
+          "action": {
+            "$id": "ad703e4f-bad5-546f-ac34-f9d5c2b7ad37",
+            "$typeOfContent": "text",
+            "$title": "finish/0",
+            "$invalid": false,
+            "type": "SendMessage",
+            "settings": {
+              "id": "7d2c30fc-9ba1-5274-a026-2ec47a38db7d",
+              "type": "text/plain",
+              "content": "Teste encerrado. Envie qualquer mensagem para abrir o menu novamente."
+            },
+            "conditions": [],
+            "$cardContent": {
+              "document": {
+                "id": "7d2c30fc-9ba1-5274-a026-2ec47a38db7d",
+                "type": "text/plain",
+                "content": "Teste encerrado. Envie qualquer mensagem para abrir o menu novamente."
+              },
+              "editable": true,
+              "deletable": true,
+              "position": "left"
+            }
+          },
+          "$invalid": false
+        },
+        {
+          "input": {
+            "bypass": false,
+            "$cardContent": {
+              "document": {
+                "id": "26aed19e-6ddd-5382-9d4e-f748fcff8e24",
+                "type": "text/plain",
+                "textContent": "Entrada do usuário",
+                "content": "Entrada do usuário"
+              },
+              "editable": false,
+              "deletable": true,
+              "position": "right",
+              "editing": false
+            },
+            "$invalid": false
+          },
+          "$invalid": false
+        }
+      ],
+      "$conditionOutputs": [],
+      "$defaultOutput": {
+        "stateId": "welcome",
+        "$invalid": false
+      },
+      "$enteringCustomActions": [],
+      "$leavingCustomActions": [],
+      "$localCustomActions": [],
+      "$inputSuggestions": [],
+      "$tags": [],
+      "isAiGenerated": false,
+      "$invalidContentActions": false,
+      "$invalidOutputs": false,
+      "$invalidCustomActions": false,
+      "$invalid": false
+    },
+    "error": {
+      "id": "error",
+      "root": false,
+      "$title": "05 - Entrada inesperada",
+      "$position": {
+        "left": "1100px",
+        "top": "250px"
+      },
+      "$contentActions": [
+        {
+          "action": {
+            "$id": "d85cf7fd-0627-5015-94d4-972cf5d2c0cb",
+            "$typeOfContent": "typing",
+            "$title": "error/typing/0",
+            "$invalid": false,
+            "type": "SendMessage",
+            "settings": {
+              "id": "a0e0db68-e805-5b11-9526-402db252725a",
+              "type": "application/vnd.lime.chatstate+json",
+              "content": {
+                "state": "composing",
+                "interval": 1000
+              }
+            },
+            "conditions": [],
+            "$cardContent": {
+              "document": {
+                "id": "a0e0db68-e805-5b11-9526-402db252725a",
+                "type": "application/vnd.lime.chatstate+json",
+                "content": {
+                  "state": "composing",
+                  "interval": 1000
+                }
+              },
+              "editable": true,
+              "deletable": true,
+              "position": "left"
+            }
+          },
+          "$invalid": false
+        },
+        {
+          "action": {
+            "$id": "da671676-e312-5668-b677-700dcf16a209",
+            "$typeOfContent": "text",
+            "$title": "error/0",
+            "$invalid": false,
+            "type": "SendMessage",
+            "settings": {
+              "id": "4df82762-f611-5080-9593-a2a8c789a502",
+              "type": "text/plain",
+              "content": "Opção não reconhecida. Escolha uma opção do menu."
+            },
+            "conditions": [],
+            "$cardContent": {
+              "document": {
+                "id": "4df82762-f611-5080-9593-a2a8c789a502",
+                "type": "text/plain",
+                "content": "Opção não reconhecida. Escolha uma opção do menu."
+              },
+              "editable": true,
+              "deletable": true,
+              "position": "left"
+            }
+          },
+          "$invalid": false
+        },
+        {
+          "input": {
+            "bypass": true,
+            "$cardContent": {
+              "document": {
+                "id": "ee962075-af44-5fa5-85db-499369fffc3f",
+                "type": "text/plain",
+                "textContent": "Entrada do usuário",
+                "content": "Entrada do usuário"
+              },
+              "editable": false,
+              "deletable": true,
+              "position": "right",
+              "editing": false
+            },
+            "$invalid": false
+          },
+          "$invalid": false
+        }
+      ],
+      "$conditionOutputs": [
+        {
+          "stateId": "welcome",
+          "typeOfStateId": "state",
+          "$id": "7eba0ec4-8d0c-5dcd-84c6-9b6d3e201d78",
+          "$connId": "af549c5f-4f1f-5d04-99f7-38db5a9bce8d",
+          "conditions": [
+            {
+              "source": "input",
+              "comparison": "matches",
+              "values": [
+                ".*"
+              ]
+            }
+          ],
+          "$invalid": false
+        }
+      ],
+      "$defaultOutput": {
+        "stateId": "welcome",
+        "$invalid": false
+      },
+      "$enteringCustomActions": [],
+      "$leavingCustomActions": [],
+      "$localCustomActions": [],
+      "$inputSuggestions": [],
+      "$tags": [],
+      "isAiGenerated": false,
+      "$invalidContentActions": false,
+      "$invalidOutputs": false,
+      "$invalidCustomActions": false,
+      "$invalid": false
+    }
+  },
+  "configuration": {
+    "builder:minimumIntentScore": "0.5",
+    "builder:stateTrack": "false",
+    "builder:#localTimeZone": "E. South America Standard Time"
+  },
+  "globalActions": {
+    "id": "global-actions",
+    "$contentActions": [],
+    "$localCustomActions": [],
+    "isAiGenerated": false,
+    "$tags": [],
+    "$enteringCustomActions": [],
+    "$leavingCustomActions": [],
+    "$inputSuggestions": [],
+    "$defaultOutput": {
+      "stateId": "fallback"
+    },
+    "$conditionOutputs": []
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "profiles": {
+    "demo-read": {
+      "tenant": "example-tenant",
+      "bot_id": "example-bot",
+      "mode": "read-only",
+      "commands_url": "https://example-tenant.http.msging.net/commands",
+      "key_env": "BLIP_BOT_KEY"
+    },
+    "demo-lab": {
+      "tenant": "example-lab",
+      "bot_id": "example-lab-bot",
+      "mode": "lab-write",
+      "commands_url": "https://example-lab.http.msging.net/commands",
+      "key_env": "BLIP_BOT_KEY"
+    }
+  }
+}

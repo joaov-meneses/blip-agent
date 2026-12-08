@@ -1,0 +1,41 @@
+{
+  "action": {
+    "$id": "277b78b3-c2ba-46bd-824a-99b0dab201e8",
+    "$typeOfContent": "media",
+    "$description": "",
+    "$inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    },
+    "type": "SendMessage",
+    "settings": {
+      "id": "00134866-4a0f-44c3-ae5b-97fe6b0ab904",
+      "type": "application/vnd.lime.media-link+json",
+      "content": {
+        "title": "Media link title",
+        "text": "Media link subtitle",
+        "type": "image/png",
+        "uri": "https://example.invalid/replace-before-use",
+        "aspectRatio": "1:1"
+      }
+    },
+    "$cardContent": {
+      "document": {
+        "id": "00134866-4a0f-44c3-ae5b-97fe6b0ab904",
+        "type": "application/vnd.lime.media-link+json",
+        "content": {
+          "title": "Media link title",
+          "text": "Media link subtitle",
+          "type": "image/png",
+          "uri": "https://example.invalid/replace-before-use",
+          "aspectRatio": "1:1"
+        }
+      },
+      "editable": true,
+      "deletable": true,
+      "position": "left"
+    }
+  },
+  "$invalid": false
+}

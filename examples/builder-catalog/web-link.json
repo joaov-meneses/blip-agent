@@ -1,0 +1,39 @@
+{
+  "action": {
+    "$id": "e85d6527-aa58-4e63-8a49-8c56b1f4f05d",
+    "$typeOfContent": "web-link",
+    "$description": "",
+    "$inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    },
+    "type": "SendMessage",
+    "settings": {
+      "id": "a6054770-cc1b-40d6-92f2-a2cf4b8b98db",
+      "type": "application/vnd.lime.web-link+json",
+      "content": {
+        "uri": "https://example.invalid/replace-before-use",
+        "target": "blank",
+        "title": "Weblink title",
+        "text": "Weblink subtitle"
+      }
+    },
+    "$cardContent": {
+      "document": {
+        "id": "a6054770-cc1b-40d6-92f2-a2cf4b8b98db",
+        "type": "application/vnd.lime.web-link+json",
+        "content": {
+          "uri": "https://example.invalid/replace-before-use",
+          "target": "blank",
+          "title": "Weblink title",
+          "text": "Weblink subtitle"
+        }
+      },
+      "editable": true,
+      "deletable": true,
+      "position": "left"
+    }
+  },
+  "$invalid": false
+}

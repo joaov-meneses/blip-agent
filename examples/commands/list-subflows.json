@@ -1,0 +1,5 @@
+{
+  "to": "postmaster@builder.msging.net",
+  "method": "get",
+  "uri": "/subflows"
+}

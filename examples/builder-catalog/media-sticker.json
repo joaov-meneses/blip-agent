@@ -1,0 +1,35 @@
+{
+  "action": {
+    "$id": "4acdbe45-4b97-4da6-83d0-6ee2e1aeda05",
+    "$typeOfContent": "media-sticker",
+    "$description": "",
+    "$inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    },
+    "type": "SendMessage",
+    "settings": {
+      "id": "2c597c18-bf72-41bc-84d5-eae43580cada",
+      "type": "application/vnd.lime.media-link+json",
+      "content": {
+        "type": "sticker/webp",
+        "uri": "https://example.invalid/replace-before-use"
+      }
+    },
+    "$cardContent": {
+      "document": {
+        "id": "2c597c18-bf72-41bc-84d5-eae43580cada",
+        "type": "application/vnd.lime.media-link+json",
+        "content": {
+          "type": "sticker/webp",
+          "uri": "https://example.invalid/replace-before-use"
+        }
+      },
+      "editable": true,
+      "deletable": true,
+      "position": "left"
+    }
+  },
+  "$invalid": false
+}

@@ -1,0 +1,85 @@
+{
+  "$contentActions": [
+    {
+      "input": {
+        "bypass": false,
+        "$cardContent": {
+          "document": {
+            "id": "dc72fbcf-0f6b-4d1b-91b6-122c38a5deb3",
+            "type": "text/plain",
+            "textContent": "Entrada do usuário",
+            "content": "Entrada do usuário"
+          },
+          "editable": false,
+          "deletable": true,
+          "position": "right",
+          "editing": false
+        },
+        "$invalid": false
+      },
+      "$invalid": false
+    }
+  ],
+  "$conditionOutputs": [],
+  "$enteringCustomActions": [
+    {
+      "$id": "b6ee361f-3c6b-4122-814c-1c905d1748f7",
+      "$typeOfContent": "",
+      "$description": "",
+      "$inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      },
+      "type": "TrackEvent",
+      "$title": "TrackEvent",
+      "settings": {
+        "category": "subflow:6761ba41-de66-4ffb-80d7-19d0364d6bec",
+        "action": "Entering subflow - subflow:6761ba41-de66-4ffb-80d7-19d0364d6bec",
+        "subflowDefaultAction": true
+      },
+      "$invalid": false
+    },
+    {
+      "$id": "f319bf92-9b5b-4174-bfd4-fe4490d422e6",
+      "$typeOfContent": "",
+      "$description": "",
+      "$inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      },
+      "type": "MergeContact",
+      "$title": "MergeContact",
+      "settings": {
+        "extras": {
+          "subflowId": "subflow:6761ba41-de66-4ffb-80d7-19d0364d6bec"
+        },
+        "subflowDefaultAction": true
+      },
+      "$invalid": false
+    }
+  ],
+  "$leavingCustomActions": [],
+  "$inputSuggestions": [],
+  "$defaultOutput": {
+    "stateId": "fallback",
+    "$invalid": false
+  },
+  "$localCustomActions": [],
+  "isAiGenerated": false,
+  "$tags": [],
+  "id": "subflow:6761ba41-de66-4ffb-80d7-19d0364d6bec",
+  "root": false,
+  "shortNameOfSubflow": "labestruturadesubfluxo",
+  "$imageUri": "",
+  "$title": "LAB Estrutura de Subfluxo",
+  "$position": {
+    "top": "179px",
+    "left": "156px"
+  },
+  "$invalidContentActions": false,
+  "$invalidOutputs": false,
+  "$invalidCustomActions": false,
+  "$invalid": false
+}
